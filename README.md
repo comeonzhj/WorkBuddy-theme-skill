@@ -10,11 +10,11 @@
 
 ### 2026 AI 产品大会
 
-![2026 AI 产品大会主题设计预览](workbuddy-theme/assets/ai-product-conference-2026/preview.png)
+![2026 AI 产品大会主题设计预览](assets/ai-pm-local.png)
 
 ### 王者荣耀风格
 
-![王者荣耀风格主题设计预览](workbuddy-theme/assets/honor-of-kings/preview.png)
+![王者荣耀风格主题设计预览](assets/king-honor.png)
 
 ## 能做什么
 
