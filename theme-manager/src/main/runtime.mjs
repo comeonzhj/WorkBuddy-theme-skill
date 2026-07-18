@@ -1,14 +1,46 @@
 import { execFile, execFileSync, spawn } from "node:child_process";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, unlinkSync } from "node:fs";
+import { homedir } from "node:os";
 import path from "node:path";
 
 export const DEFAULT_PORT = 9339;
 const STYLE_ID = "workbuddy-theme-runtime";
 const RENDERER_FRAGMENT = "/resources/app.asar/renderer/index.html";
 const MAC_BUNDLE_ID = "com.workbuddy.workbuddy";
+const LEGACY_STATE_FILE = path.join(homedir(), ".workbuddy", "themes", "state", "runtime.json");
 
 function sleep(milliseconds) {
   return new Promise((resolve) => setTimeout(resolve, milliseconds));
+}
+
+function commandForPid(pid) {
+  if (process.platform === "win32") {
+    return execFileSync("powershell.exe", ["-NoProfile", "-Command", `(Get-CimInstance Win32_Process -Filter \"ProcessId = ${pid}\").CommandLine`], { encoding: "utf8" }).trim();
+  }
+  return execFileSync("ps", ["-p", String(pid), "-o", "command="], { encoding: "utf8" }).trim();
+}
+
+export function stopLegacyThemeGuard({
+  stateFile = LEGACY_STATE_FILE,
+  readProcessCommand = commandForPid,
+  killProcess = (pid) => process.kill(pid, "SIGTERM")
+} = {}) {
+  if (!existsSync(stateFile)) return { found: false, stopped: false };
+  let state = null;
+  try { state = JSON.parse(readFileSync(stateFile, "utf8")); } catch { /* Clear an unreadable stale state below. */ }
+  const pid = Number(state?.guardPid);
+  let stopped = false;
+  if (Number.isSafeInteger(pid) && pid > 1 && pid !== process.pid) {
+    try {
+      const command = readProcessCommand(pid);
+      if (/workbuddy-theme\.mjs\s+__guard(?:\s|$)/.test(command)) {
+        killProcess(pid);
+        stopped = true;
+      }
+    } catch { /* Missing, stale, or inaccessible process. */ }
+  }
+  try { unlinkSync(stateFile); } catch { /* Another process may already have cleared it. */ }
+  return { found: true, stopped, pid: Number.isSafeInteger(pid) ? pid : null };
 }
 
 function windowsCandidates() {
@@ -201,6 +233,7 @@ export async function inspectWorkBuddy({ appPath, port = DEFAULT_PORT } = {}) {
 }
 
 export async function applyTheme(themeDirectory, { appPath, port = DEFAULT_PORT, allowRestart = false } = {}) {
+  stopLegacyThemeGuard();
   const theme = readTheme(themeDirectory);
   let endpoint = false;
   try { endpoint = Boolean(await rendererTarget(port)); } catch { endpoint = false; }
@@ -210,6 +243,7 @@ export async function applyTheme(themeDirectory, { appPath, port = DEFAULT_PORT,
 }
 
 export async function reapplyTheme(themeDirectory, { port = DEFAULT_PORT } = {}) {
+  stopLegacyThemeGuard();
   const theme = readTheme(themeDirectory);
   return evaluate(port, injectionExpression(theme));
 }
@@ -220,6 +254,7 @@ export async function getThemeStatus({ port = DEFAULT_PORT } = {}) {
 }
 
 export async function restoreTheme({ port = DEFAULT_PORT } = {}) {
+  stopLegacyThemeGuard();
   try { return await evaluate(port, restoreExpression); }
   catch { return { active: false, endpoint: false }; }
 }

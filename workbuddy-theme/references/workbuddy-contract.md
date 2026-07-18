@@ -107,4 +107,6 @@ The CSS token, artwork embedding, CDP injection, validation, status, guard, and 
 
 Theme Manager implements a separate Windows adapter that resolves common `WorkBuddy.exe` locations or a user-selected executable, reads its file version through PowerShell, reuses a live endpoint, or uses `taskkill.exe` and relaunches WorkBuddy with `--remote-debugging-address=127.0.0.1 --remote-debugging-port=<port>` after confirmation. Manager state and imported themes live under Electron's per-user `userData` directory. The renderer match is case-insensitive so both macOS `Resources` and Windows `resources` paths work.
 
+Theme Manager owns the active runtime while it is open. It runs as a single instance and safely stops a legacy CLI guard only after verifying that the recorded PID command is `workbuddy-theme.mjs __guard`; stale or unrelated PIDs are never terminated. Apply, reapply, and restore repeat this takeover check so CLI and Manager guards cannot continuously overwrite each other.
+
 Windows installers are built on a native Windows GitHub Actions runner. This is implementation and packaging support, not evidence of a completed real-app QA pass: before claiming a specific WorkBuddy Windows version as visually verified, run the full matrix above on that installation and add it to `testedWorkBuddy`.

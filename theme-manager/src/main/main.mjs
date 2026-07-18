@@ -2,7 +2,7 @@ import { app, BrowserWindow, dialog, ipcMain, net, shell } from "electron";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { applyTheme, getThemeStatus, inspectWorkBuddy, reapplyTheme, resolveWorkBuddyPath, restoreTheme } from "./runtime.mjs";
+import { applyTheme, getThemeStatus, inspectWorkBuddy, reapplyTheme, resolveWorkBuddyPath, restoreTheme, stopLegacyThemeGuard } from "./runtime.mjs";
 import { importThemeArchive, mergeThemeCollections, removeUserThemeDirectory, scanThemeDirectory, syncThemesFromGitHub } from "./theme-library.mjs";
 
 const sourceDirectory = path.dirname(fileURLToPath(import.meta.url));
@@ -210,15 +210,27 @@ function createWindow() {
 }
 
 app.setName("WorkBuddy Theme Manager");
-app.whenReady().then(async () => {
-  app.on("web-contents-created", (_event, contents) => {
-    contents.session.setPermissionRequestHandler((_webContents, _permission, callback) => callback(false));
+const hasSingleInstanceLock = app.requestSingleInstanceLock();
+if (!hasSingleInstanceLock) {
+  app.quit();
+} else {
+  app.on("second-instance", () => {
+    if (!mainWindow) return;
+    if (mainWindow.isMinimized()) mainWindow.restore();
+    mainWindow.show();
+    mainWindow.focus();
   });
-  await loadConfig();
-  registerHandlers();
-  createWindow();
-  app.on("activate", () => { if (BrowserWindow.getAllWindows().length === 0) createWindow(); });
-});
+  app.whenReady().then(async () => {
+    app.on("web-contents-created", (_event, contents) => {
+      contents.session.setPermissionRequestHandler((_webContents, _permission, callback) => callback(false));
+    });
+    stopLegacyThemeGuard();
+    await loadConfig();
+    registerHandlers();
+    createWindow();
+    app.on("activate", () => { if (BrowserWindow.getAllWindows().length === 0) createWindow(); });
+  });
+}
 
 app.on("window-all-closed", () => {
   stopGuard();

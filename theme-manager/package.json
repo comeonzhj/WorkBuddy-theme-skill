@@ -1,6 +1,6 @@
 {
   "name": "workbuddy-theme-manager",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "A visual, cross-platform theme manager for the WorkBuddy Electron desktop app.",
   "author": "comeonzhj",
   "license": "MIT",

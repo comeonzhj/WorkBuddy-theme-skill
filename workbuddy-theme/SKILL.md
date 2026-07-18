@@ -88,6 +88,8 @@ node scripts/workbuddy-theme.mjs apply /absolute/theme-directory --launch
 
 If WorkBuddy already exposes the configured local port, omit `--launch`. The runtime injects one owned `<style>` element, marks the body with the theme id, and starts a small local guard process to re-inject after renderer reloads. It does not alter the signed bundle.
 
+Do not leave a CLI guard running alongside WorkBuddy Theme Manager. Theme Manager is the runtime owner while it is open: it runs as a single instance and safely takes over a recorded CLI guard before apply, reapply, or restore. Prefer Theme Manager for subsequent switching once it has been opened; competing guards will otherwise overwrite the same owned style.
+
 Check:
 
 ```bash
