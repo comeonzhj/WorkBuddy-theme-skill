@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>WorkBuddy Theme Manager</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <img src="icon.png" alt="" class="brand-icon">
+        <div><strong>WorkBuddy Theme Manager</strong><span>让换皮肤变成一件简单的事</span></div>
+      </div>
+      <div class="top-actions">
+        <button class="button secondary" id="repositoryButton">共建主题</button>
+        <button class="button secondary" id="importButton">导入主题包</button>
+        <button class="button primary" id="syncButton"><span class="sync-symbol">↻</span> 同步 GitHub</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">THEME LIBRARY</p>
+          <h1>今天想让 WorkBuddy<br>穿什么衣服？</h1>
+          <p class="hero-copy">选择主题，一键应用。不会修改安装包，也不会碰你的任务和账号数据。</p>
+        </div>
+        <div class="status-card" id="statusCard">
+          <span class="status-dot" id="statusDot"></span>
+          <div><strong id="statusTitle">正在检查 WorkBuddy…</strong><span id="statusDetail">请稍候</span></div>
+          <button class="text-button" id="chooseWorkBuddyButton" hidden>选择应用</button>
+        </div>
+      </section>
+
+      <section class="library-heading">
+        <div><h2>主题库</h2><p id="themeCount">加载中…</p></div>
+        <button class="text-button" id="refreshButton">刷新</button>
+      </section>
+      <section class="theme-grid" id="themeGrid" aria-live="polite"></section>
+      <section class="empty-state" id="emptyState" hidden>
+        <div class="empty-icon">✦</div><h3>还没有主题</h3><p>导入一个主题压缩包，或者从 GitHub 同步社区主题。</p>
+      </section>
+    </main>
+
+    <footer>
+      <span id="footerMeta">WorkBuddy Theme Manager</span>
+      <button class="button ghost-danger" id="restoreButton">恢复原生主题</button>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="restartModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="restartTitle">
+      <div class="modal-mark">↻</div>
+      <h2 id="restartTitle">需要重启一次 WorkBuddy</h2>
+      <p>为了开启本机主题通道，WorkBuddy 会退出并重新打开。正在运行的任务可能会被打断。</p>
+      <div class="modal-actions"><button class="button secondary" id="cancelRestartButton">取消</button><button class="button primary" id="confirmRestartButton">重启并应用</button></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+name: Validate themes
+
+on:
+  pull_request:
+    paths:
+      - "workbuddy-theme/**"
+      - "theme-manager/**"
+      - ".github/workflows/theme-validation.yml"
+  push:
+    branches: [main]
+    paths:
+      - "workbuddy-theme/**"
+      - "theme-manager/**"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: theme-manager/package-lock.json
+      - run: npm ci
+        working-directory: theme-manager
+      - run: npm test
+        working-directory: theme-manager
+      - run: node workbuddy-theme/scripts/build-registry.mjs --check
+      - name: Validate every canonical theme
+        shell: bash
+        run: |
+          for manifest in workbuddy-theme/assets/*/theme.json; do
+            node workbuddy-theme/scripts/validate-theme.mjs "$(dirname "$manifest")"
+            node workbuddy-theme/scripts/workbuddy-theme.mjs dry-run "$(dirname "$manifest")"
+          done

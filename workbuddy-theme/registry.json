@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-18T08:23:24.691Z",
+  "repository": {
+    "owner": "comeonzhj",
+    "name": "WorkBuddy-theme-skill",
+    "branch": "main",
+    "rawBaseUrl": "https://raw.githubusercontent.com/comeonzhj/WorkBuddy-theme-skill/main/"
+  },
+  "themes": [
+    {
+      "id": "ai-product-conference-2026",
+      "displayName": "2026 AI 产品大会",
+      "description": "蓝紫洋红科技会场风格，在首页持续展示 2026 AI 产品大会主视觉、日期与地点。",
+      "version": "0.2.3",
+      "mode": "light",
+      "path": "workbuddy-theme/assets/ai-product-conference-2026",
+      "preview": "preview.png",
+      "files": [
+        {
+          "path": "conference-bg.png",
+          "size": 1919435,
+          "sha256": "28d9dde9a9696569d2187d031ed1561a4bd1f4bb0bdbd596db496d4f3d83a010"
+        },
+        {
+          "path": "preview.html",
+          "size": 5110,
+          "sha256": "fc991ab85250f00b335592d425d77d62fd3d32bbba758d6304d8a7c4a0f8e6e3"
+        },
+        {
+          "path": "preview.png",
+          "size": 866943,
+          "sha256": "5a485c022868908bd1b7d06d1e48fd8292f61d00dc814810246682a92d6204d0"
+        },
+        {
+          "path": "theme.css",
+          "size": 11388,
+          "sha256": "ea33837eef299fe855f0812cab5ec03cf9c9f0325dd6db092e2ca5c7413cdb77"
+        },
+        {
+          "path": "theme.json",
+          "size": 1675,
+          "sha256": "38142406f0fcca59da2f8b2932650e68962d4ff6b49455c8dc009206c4bc53e0"
+        }
+      ]
+    },
+    {
+      "id": "honor-of-kings",
+      "displayName": "王者荣耀",
+      "description": "电影感午夜蓝与鎏金视觉，配合五位热门英雄群像和沉浸式深色界面。",
+      "version": "0.1.6",
+      "mode": "dark",
+      "path": "workbuddy-theme/assets/honor-of-kings",
+      "preview": "preview.png",
+      "files": [
+        {
+          "path": "DESIGN-CONTRACT.md",
+          "size": 767,
+          "sha256": "2d50cf1e3e27dec9adab2a78d66d862b5a0bde18ddfc586ed79e9910969615aa"
+        },
+        {
+          "path": "honor-of-kings-bg.png",
+          "size": 2221398,
+          "sha256": "e35c8f2ef15469f0ab625e2ee9cef8fac67796c0caa164bdd1cb4ba016ab2920"
+        },
+        {
+          "path": "IMAGEGEN-PROMPT.md",
+          "size": 2014,
+          "sha256": "795adedbbdaf7aa05188aee1941c886ec6c80ac43b118cc8507e8651e3ab3388"
+        },
+        {
+          "path": "preview.html",
+          "size": 5574,
+          "sha256": "bb8a9f75673fa532eb2efec00568372b46b89696025541fd700e3ece15300510"
+        },
+        {
+          "path": "preview.png",
+          "size": 1084569,
+          "sha256": "a42d9960f2f6fe6e4108026b7f865c906a51cec0114db9a4a9e9659ec9bd00b2"
+        },
+        {
+          "path": "theme.css",
+          "size": 13364,
+          "sha256": "a3dbc5abb31c2610e627da2861aedb6f92b111817886ddc09835721fd4a4ae9d"
+        },
+        {
+          "path": "theme.json",
+          "size": 1522,
+          "sha256": "2fc434716ef9c2941cbba76610f1e5613b9e25d314aac8332aa1936a951b8def"
+        }
+      ]
+    }
+  ]
+}

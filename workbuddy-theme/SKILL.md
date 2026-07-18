@@ -1,6 +1,6 @@
 ---
 name: workbuddy-theme
-description: Create, inspect, validate, preview, apply, and restore reversible CSS skins for the WorkBuddy Electron desktop app on macOS. Use when a user asks to reskin WorkBuddy, adapt a visual reference or Figma CSS into a WorkBuddy theme, diagnose theme compatibility after a WorkBuddy update, preview a theme, or safely inject and remove a runtime theme without modifying app.asar or the signed application bundle.
+description: Create, inspect, validate, preview, package, publish, apply, and restore reversible CSS skins for the WorkBuddy Electron desktop app on macOS and Windows. Use when a user asks to reskin WorkBuddy, adapt a visual reference or Figma CSS into a WorkBuddy theme, prepare a Theme Manager ZIP, contribute a theme to the GitHub community registry, diagnose compatibility after a WorkBuddy update, or safely inject and remove a runtime theme without modifying app.asar or the signed application bundle.
 ---
 
 # Theme WorkBuddy safely
@@ -17,6 +17,7 @@ Read [references/workbuddy-contract.md](references/workbuddy-contract.md) before
 - For compatibility work, run `node scripts/workbuddy-theme.mjs inspect`, then `node scripts/workbuddy-theme.mjs probe` on an authorized themed session, and compare the reported version, renderer URL, stable roots, tokens, geometry, and overflow with the reference contract.
 - For validation, run `node scripts/validate-theme.mjs /absolute/theme-directory`.
 - For preview, open the theme's `preview.html`; label it as a design preview, never a verified WorkBuddy screenshot.
+- For a Theme Manager ZIP or community contribution, follow [references/community-publishing.md](references/community-publishing.md) after validation.
 - For applying or restoring, follow the explicit-permission gate below.
 
 ## Write the design contract before CSS
@@ -104,6 +105,10 @@ Restoring removes the owned style and stops the guard. The debugging port itself
 
 ## Switch installed themes
 
+For non-developers on macOS or Windows, prefer the visual `theme-manager` application. It previews bundled and imported themes, safely imports ZIP packages, verifies and synchronizes the GitHub registry, applies themes, requests confirmation before the one required WorkBuddy restart, and restores the native theme. Installing this Skill gives an Agent both authoring instructions and the operational workflow: when the user asks the Agent to apply a theme, continue through validation, permission, application, status verification, and restoration readiness rather than stopping after CSS generation.
+
+For command-line users, use the bundled cross-theme launcher:
+
 Use the bundled cross-theme launcher when the user wants to choose an existing theme rather than author a new one:
 
 ```bash
@@ -113,7 +118,20 @@ node scripts/switch-theme.mjs --status
 node scripts/switch-theme.mjs --restore
 ```
 
-Running it without an argument opens an interactive numbered menu. On macOS, `switch-theme.command` at the project root provides the same menu by double-click. If the debugging endpoint is absent, the switcher relaunches WorkBuddy through the same loopback-only runtime after the user has authorized application restart. The current launcher adapter is macOS-only; theme source and validation remain portable, but do not claim Windows application support until a Windows launcher has been implemented and tested.
+Running it without an argument opens an interactive numbered menu. On macOS, `switch-theme.command` at the project root provides the same menu by double-click. If the debugging endpoint is absent, the switcher relaunches WorkBuddy through the same loopback-only runtime after the user has authorized application restart. The legacy command-line launcher remains macOS-only; on Windows, use Theme Manager's Windows adapter and installer.
+
+## Package or publish a theme
+
+For a local ZIP, include one theme directory containing `theme.json`, scoped CSS, `preview.png`, and declared local artwork. Do not include scripts or runtime captures.
+
+For a repository contribution, read [references/community-publishing.md](references/community-publishing.md), then regenerate and verify the signed-content index:
+
+```bash
+node workbuddy-theme/scripts/build-registry.mjs
+node workbuddy-theme/scripts/build-registry.mjs --check
+```
+
+Creating a theme never grants permission to commit, push, or open a Pull Request. Follow the user's request and the host Agent's source-control authorization rules.
 
 ## Real-app acceptance
 
