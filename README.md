@@ -10,7 +10,7 @@
 
 ### 2026 AI 产品大会
 
-![2026 AI 产品大会主题设计预览](assets/ai-pm-local.png)
+![2026 AI 产品大会主题设计预览](assets/ai-pm.png)
 
 ### 王者荣耀风格
 
