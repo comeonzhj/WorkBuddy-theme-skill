@@ -1,0 +1,326 @@
+/* 负鼠 · 子夜窗语 — WorkBuddy immersive theme */
+body[data-workbuddy-theme="fushu"] {
+  color-scheme: dark;
+  --fs-canvas: #0a1220;
+  --fs-surface: rgba(16, 27, 44, 0.92);
+  --fs-raised: rgba(22, 36, 56, 0.96);
+  --fs-input: rgba(19, 31, 50, 0.94);
+  --fs-text: #eaf2fc;
+  --fs-muted: #93a9c2;
+  --fs-crimson: #6fa8ff;
+  --fs-crimson-bright: #8fbeff;
+  --fs-teal: #e8c26a;
+  --fs-border: #2d4c6e;
+  --fs-focus: #8fbeff;
+  --fs-shadow: 0 18px 44px rgba(2, 6, 14, 0.5);
+
+  --vscode-foreground: var(--fs-text);
+  --vscode-descriptionForeground: var(--fs-muted);
+  --vscode-disabledForeground: rgba(176, 142, 150, 0.5);
+  --vscode-icon-foreground: #c2d4e8;
+  --vscode-focusBorder: var(--fs-focus);
+  --vscode-errorForeground: #ff7a70;
+  --vscode-textLink-foreground: var(--fs-teal);
+  --vscode-textLink-activeForeground: #f2d98f;
+  --vscode-textPreformat-foreground: #e7effa;
+  --vscode-textPreformat-background: #131f33;
+  --vscode-textCodeBlock-background: #0d1626;
+  --vscode-textBlockQuote-background: rgba(22, 36, 56, 0.94);
+  --vscode-textBlockQuote-border: var(--fs-crimson);
+
+  --vscode-editor-background: rgba(22, 10, 16, 0.94);
+  --vscode-editor-foreground: #e7effa;
+  --vscode-editorWidget-background: #1c2e49;
+  --vscode-editorWidget-foreground: var(--fs-text);
+  --vscode-editorWidget-border: var(--fs-border);
+  --vscode-editorHoverWidget-background: #1c2e49;
+  --vscode-editorHoverWidget-foreground: var(--fs-text);
+  --vscode-editorHoverWidget-border: var(--fs-border);
+  --vscode-editor-selectionBackground: rgba(232, 194, 106, 0.3);
+  --vscode-editor-inactiveSelectionBackground: rgba(232, 194, 106, 0.16);
+  --vscode-editorCursor-foreground: var(--fs-crimson-bright);
+
+  --vscode-input-background: var(--fs-input);
+  --vscode-input-foreground: var(--fs-text);
+  --vscode-input-border: #38597e;
+  --vscode-input-placeholderForeground: #839ab4;
+  --vscode-inputOption-activeBorder: var(--fs-crimson);
+  --vscode-inputOption-activeBackground: rgba(111, 168, 255, 0.16);
+  --vscode-inputOption-activeForeground: #d2e4ff;
+
+  --vscode-button-foreground: #0a1424;
+  --vscode-button-background: var(--fs-crimson);
+  --vscode-button-hoverBackground: #7fb2ff;
+  --vscode-button-border: rgba(168, 204, 255, 0.22);
+  --vscode-button-secondaryForeground: #dce8f6;
+  --vscode-button-secondaryBackground: #22385a;
+  --vscode-button-secondaryHoverBackground: #2c4770;
+
+  --vscode-list-activeSelectionBackground: rgba(111, 168, 255, 0.2);
+  --vscode-list-activeSelectionForeground: #d8e8ff;
+  --vscode-list-inactiveSelectionBackground: rgba(232, 194, 106, 0.12);
+  --vscode-list-hoverBackground: rgba(232, 194, 106, 0.1);
+  --vscode-list-focusOutline: var(--fs-crimson);
+  --vscode-list-highlightForeground: var(--fs-teal);
+  --vscode-tree-indentGuidesStroke: #264561;
+
+  --vscode-menu-background: #1c2e49;
+  --vscode-menu-foreground: var(--fs-text);
+  --vscode-menu-border: #38597e;
+  --vscode-menu-selectionBackground: rgba(111, 168, 255, 0.2);
+  --vscode-menu-selectionForeground: #d8e8ff;
+  --vscode-menu-separatorBackground: #24405f;
+  --vscode-dropdown-background: #182839;
+  --vscode-dropdown-listBackground: #1c2e49;
+  --vscode-dropdown-foreground: var(--fs-text);
+  --vscode-dropdown-border: #38597e;
+  --vscode-widget-shadow: rgba(2, 6, 14, 0.6);
+  --vscode-widget-border: #38597e;
+  --vscode-toolbar-hoverBackground: rgba(111, 168, 255, 0.15);
+  --vscode-toolbar-activeBackground: rgba(111, 168, 255, 0.24);
+
+  --vscode-sideBar-background: rgba(12, 21, 35, 0.96);
+  --vscode-sideBar-foreground: var(--fs-text);
+  --vscode-sideBar-border: #1f3a58;
+  --vscode-sideBarTitle-foreground: var(--fs-crimson-bright);
+  --vscode-panel-background: rgba(13, 22, 36, 0.96);
+  --vscode-panel-border: #2d4c6e;
+  --vscode-panelTitle-activeForeground: var(--fs-crimson-bright);
+  --vscode-panelTitle-inactiveForeground: var(--fs-muted);
+  --vscode-tab-activeBackground: #1c2e49;
+  --vscode-tab-activeForeground: #d8e8ff;
+  --vscode-tab-activeBorderTop: var(--fs-crimson);
+  --vscode-tab-inactiveBackground: #142233;
+  --vscode-tab-inactiveForeground: var(--fs-muted);
+  --vscode-titleBar-activeBackground: #101b2d;
+  --vscode-titleBar-activeForeground: var(--fs-text);
+
+  --vscode-badge-background: var(--fs-crimson);
+  --vscode-badge-foreground: #0a1424;
+  --vscode-progressBar-background: var(--fs-teal);
+  --vscode-charts-blue: #6fa8ff;
+  --vscode-charts-purple: #9f8cf0;
+  --vscode-charts-red: #ff7a70;
+  --vscode-charts-green: #5fc9a0;
+  --vscode-charts-yellow: #e8c26a;
+
+  --vscode-diffEditor-insertedTextBackground: rgba(79, 201, 154, 0.22);
+  --vscode-diffEditor-removedTextBackground: rgba(255, 90, 90, 0.2);
+  --vscode-diffEditor-insertedLineBackground: rgba(79, 201, 154, 0.12);
+  --vscode-diffEditor-removedLineBackground: rgba(255, 90, 90, 0.11);
+
+  --vscode-terminal-background: #0a1220;
+  --vscode-terminal-foreground: #e3edf8;
+  --vscode-terminal-selectionBackground: rgba(232, 194, 106, 0.3);
+  --vscode-terminalCursor-foreground: var(--fs-crimson-bright);
+  --vscode-terminal-ansiBlue: #6fa8ff;
+  --vscode-terminal-ansiMagenta: #b39df2;
+  --vscode-terminal-ansiGreen: #5fc9a0;
+  --vscode-terminal-ansiYellow: #e8c26a;
+  --vscode-terminal-ansiRed: #ff7a70;
+
+  --vscode-scrollbar-shadow: rgba(2, 5, 12, 0.24);
+  --vscode-scrollbarSlider-background: rgba(111, 168, 255, 0.22);
+  --vscode-scrollbarSlider-hoverBackground: rgba(111, 168, 255, 0.38);
+  --vscode-scrollbarSlider-activeBackground: rgba(232, 194, 106, 0.5);
+
+  color: var(--fs-text);
+  background: var(--fs-canvas);
+  font-family: "HarmonyOS Sans SC", "OPPO Sans", "PingFang SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body[data-workbuddy-theme="fushu"] #root { background: transparent; }
+
+body[data-workbuddy-theme="fushu"] .conversation-list {
+  color: var(--fs-text);
+  background:
+    radial-gradient(circle at 18% 0%, rgba(232, 194, 106, 0.1), transparent 32%),
+    linear-gradient(180deg, rgba(14, 24, 40, 0.98), rgba(10, 17, 29, 0.97));
+  border-right: 1px solid #264561;
+  box-shadow: 12px 0 34px rgba(2, 6, 14, 0.3);
+}
+
+body[data-workbuddy-theme="fushu"] .main-content {
+  color: var(--fs-text);
+  background-image:
+    linear-gradient(90deg, rgba(8, 15, 26, 0.97) 0%, rgba(11, 19, 33, 0.88) 37%, rgba(9, 16, 28, 0.24) 66%, rgba(9, 16, 28, 0.05) 100%),
+    url("__WORKBUDDY_THEME_ART__") !important;
+  background-position: center, 75% 55% !important;
+  background-size: cover, cover !important;
+  background-repeat: no-repeat !important;
+  background-color: var(--fs-canvas) !important;
+}
+
+body[data-workbuddy-theme="fushu"] .conversation-list-tab-button.active {
+  color: #d8e8ff !important;
+  background: linear-gradient(90deg, rgba(111, 168, 255, 0.21), rgba(232, 194, 106, 0.08));
+  box-shadow: inset 3px 0 0 var(--fs-crimson);
+}
+
+body[data-workbuddy-theme="fushu"] .conversation-list-tab-button:hover {
+  color: #cfe0ff !important;
+  background: rgba(232, 194, 106, 0.1);
+}
+
+body[data-workbuddy-theme="fushu"] .conversation-list :is(button, [role="button"]) {
+  color: #dce8f6 !important;
+}
+
+body[data-workbuddy-theme="fushu"] .conversation-list :is(button, [role="button"]) :is(span, svg) {
+  color: inherit !important;
+}
+
+body[data-workbuddy-theme="fushu"] .conversation-list-tab-button.active :is(span, svg) {
+  color: #d8e8ff !important;
+}
+
+body[data-workbuddy-theme="fushu"] :is(.logo-workbuddy-title, .conversation-list-version-badge, .conversation-list-tab-button-sub, .conversation-section-label-text) {
+  color: #7e95ae !important;
+}
+
+body[data-workbuddy-theme="fushu"] .conversation-list :is([class*="_title_"], .collapsible-section-label) {
+  color: #e3edfa !important;
+}
+
+body[data-workbuddy-theme="fushu"] .conversation-list span[class*="_title_"] {
+  color: #e3edfa !important;
+}
+
+body[data-workbuddy-theme="fushu"] #root .conversation-list span[class*="_title_"] {
+  color: #e3edfa !important;
+  -webkit-text-fill-color: #e3edfa !important;
+}
+
+body[data-workbuddy-theme="fushu"] .conversation-list [class*="_time_"] {
+  color: #7289a1 !important;
+}
+
+body[data-workbuddy-theme="fushu"] #root .conversation-list [class*="_time_"] {
+  color: #7289a1 !important;
+  -webkit-text-fill-color: #7289a1 !important;
+}
+
+body[data-workbuddy-theme="fushu"] .collapsible-section-header {
+  color: #dce8f6 !important;
+  background: linear-gradient(90deg, rgba(26, 41, 63, 0.96), rgba(19, 31, 50, 0.94)) !important;
+  border: 1px solid rgba(56, 89, 126, 0.72) !important;
+  box-shadow: inset 2px 0 0 rgba(111, 168, 255, 0.58);
+}
+
+body[data-workbuddy-theme="fushu"] .collapsible-section-header :is(span, svg) {
+  color: inherit !important;
+}
+
+body[data-workbuddy-theme="fushu"] .wb-scene-tabs {
+  color: var(--fs-text);
+  background: rgba(14, 24, 40, 0.9);
+  border: 1px solid rgba(111, 168, 255, 0.38);
+  box-shadow: 0 10px 28px rgba(2, 6, 14, 0.38);
+  backdrop-filter: blur(14px) saturate(116%);
+}
+
+body[data-workbuddy-theme="fushu"] .wb-scene-tabs__pill--active {
+  color: #0a1424 !important;
+  background: linear-gradient(135deg, #a8ccff, #6fa8ff 72%, #2f5bb3);
+  box-shadow: 0 4px 14px rgba(111, 168, 255, 0.32);
+}
+
+body[data-workbuddy-theme="fushu"] .wb-scene-tabs__pill--active :is(span, svg) { color: #0a1424 !important; }
+
+body[data-workbuddy-theme="fushu"] .wb-home-page button:not(.wb-scene-tabs__pill--active) {
+  color: #e3edfa !important;
+  background: rgba(19, 31, 50, 0.9) !important;
+  border-color: rgba(56, 89, 126, 0.76) !important;
+}
+
+body[data-workbuddy-theme="fushu"] .wb-home-page button:not(.wb-scene-tabs__pill--active):hover {
+  color: #d8e8ff !important;
+  background: rgba(66, 28, 45, 0.95) !important;
+  border-color: rgba(111, 168, 255, 0.64) !important;
+}
+
+body[data-workbuddy-theme="fushu"] .wb-home-composer {
+  color: var(--fs-text) !important;
+  background: linear-gradient(180deg, rgba(26, 41, 63, 0.97), rgba(14, 24, 40, 0.98)) !important;
+  border-color: transparent !important;
+  border-radius: 16px !important;
+  box-shadow: var(--fs-shadow) !important;
+}
+
+body[data-workbuddy-theme="fushu"] .wb-home-composer__input-slot,
+body[data-workbuddy-theme="fushu"] .wb-home-composer [class*="_content_"] {
+  color: var(--fs-text) !important;
+  background: transparent !important;
+}
+
+body[data-workbuddy-theme="fushu"] .wb-home-composer :is([contenteditable="true"], textarea, input) {
+  color: var(--fs-text) !important;
+  caret-color: var(--fs-crimson-bright) !important;
+}
+
+body[data-workbuddy-theme="fushu"] .wb-home-composer :is([class*="_placeholder_"], [data-placeholder]) {
+  color: var(--fs-muted) !important;
+}
+
+body[data-workbuddy-theme="fushu"] .wb-home-composer :is(button, [role="button"], [role="combobox"]) {
+  color: #e3edfa !important;
+}
+
+body[data-workbuddy-theme="fushu"] :is(.growth-plan-entry, [class*="_mainArea_"]) {
+  color: var(--fs-text);
+  background:
+    linear-gradient(135deg, rgba(26, 41, 63, 0.96), rgba(14, 24, 40, 0.94)),
+    radial-gradient(circle at 95% 0%, rgba(111, 168, 255, 0.11), transparent 38%);
+  border-color: transparent;
+  box-shadow: var(--fs-shadow), inset 0 0 0 1px rgba(143, 190, 255, 0.6);
+  backdrop-filter: blur(18px) saturate(118%);
+}
+
+body[data-workbuddy-theme="fushu"] [class*="_mainArea_"]:focus-within {
+  border-color: transparent;
+  box-shadow: inset 0 0 0 1px var(--fs-crimson-bright), 0 0 0 2px rgba(143, 190, 255, 0.18), 0 20px 46px rgba(2, 6, 14, 0.52);
+}
+
+body[data-workbuddy-theme="fushu"] :is(.teams-main-content, .cbChat, .claw-agent-chat-pane) {
+  color: var(--fs-text);
+  background:
+    radial-gradient(circle at 86% 12%, rgba(232, 194, 106, 0.07), transparent 32%),
+    linear-gradient(180deg, rgba(14, 24, 40, 0.98), rgba(10, 17, 29, 0.98));
+}
+
+body[data-workbuddy-theme="fushu"] :is(.detail-layout, .detail-sidebar, .sidebar-next-main-header, .detail-panel-container, .claw-agent-chat-topbar) {
+  color: var(--fs-text);
+  background: rgba(13, 22, 36, 0.96);
+  border-color: var(--fs-border);
+}
+
+body[data-workbuddy-theme="fushu"] :is(.codebuddy-menu-container, [role="dialog"], [role="menu"]) {
+  color: var(--fs-text);
+  background: #1c2e49;
+  border-color: #38597e;
+  box-shadow: var(--fs-shadow);
+  backdrop-filter: blur(18px) saturate(116%);
+}
+
+body[data-workbuddy-theme="fushu"] :is(textarea, input, [contenteditable="true"]):focus-visible {
+  outline: 2px solid var(--fs-focus);
+  outline-offset: 1px;
+}
+
+body[data-workbuddy-theme="fushu"] :is([role="tab"][aria-selected="true"], [aria-current="page"]) { color: var(--fs-crimson-bright); }
+body[data-workbuddy-theme="fushu"] ::selection { color: #eaf2fc; background: rgba(232, 194, 106, 0.34); }
+
+@media (max-width: 1100px) {
+  body[data-workbuddy-theme="fushu"] .main-content { background-position: center, 80% 55% !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-workbuddy-theme="fushu"] *,
+  body[data-workbuddy-theme="fushu"] *::before,
+  body[data-workbuddy-theme="fushu"] *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

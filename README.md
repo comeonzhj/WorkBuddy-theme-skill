@@ -14,6 +14,16 @@ Theme Manager 提供主题预览、ZIP 导入、GitHub 在线同步、一键应�
 
 ![王者荣耀风格主题设计预览](assets/king-honor.png)
 
+### 英雄与萌宠主题
+
+| 阿轲 · 绯青之刃 | 安琪拉 · 烈焰魔导 |
+| --- | --- |
+| ![阿轲主题预览](workbuddy-theme/assets/a-ke/preview.png) | ![安琪拉主题预览](workbuddy-theme/assets/angle/preview.png) |
+| 负鼠 · 子夜窗语 | 孙悟空 · 凌霄圣影 |
+| ![负鼠主题预览](workbuddy-theme/assets/fushu/preview.png) | ![孙悟空主题预览](workbuddy-theme/assets/wukong/preview.png) |
+| 小乔 · 糖果物语 | 瑶 · 林间秘境 |
+| ![小乔主题预览](workbuddy-theme/assets/xiaoqiao/preview.png) | ![瑶主题预览](workbuddy-theme/assets/yao/preview.png) |
+
 ## 普通用户：可视化换肤
 
 从 [GitHub Releases](https://github.com/comeonzhj/WorkBuddy-theme-skill/releases) 下载：
@@ -53,12 +63,15 @@ npm run dist
 
 ### macOS 签名与公证
 
-本地钥匙串需要安装 `Developer ID Application` 证书，并通过环境变量提供 Apple 公证凭据：
+本地钥匙串需要安装 `Developer ID Application` 证书。推荐把公证凭据保存在钥匙串 Profile；以下命令会安全提示输入 App 专用密码，不要把密码写进命令：
 
 ```bash
-export APPLE_ID="你的 Apple ID"
-export APPLE_APP_SPECIFIC_PASSWORD="App 专用密码"
-export APPLE_TEAM_ID="Team ID"
+xcrun notarytool store-credentials "workbuddy-notary" \
+  --apple-id "你的 Apple ID" \
+  --team-id "你的 Team ID"
+
+export APPLE_KEYCHAIN="$HOME/Library/Keychains/login.keychain-db"
+export APPLE_KEYCHAIN_PROFILE="workbuddy-notary"
 cd theme-manager
 npm run dist:mac -- --universal
 ```

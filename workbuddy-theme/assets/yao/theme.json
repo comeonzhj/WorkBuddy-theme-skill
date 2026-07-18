@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "yao",
+  "displayName": "瑶 · 林间秘境",
+  "description": "以瑶主视觉打造的森林夜色主题，搭配深靛画布、萤火金和灵蝶紫。",
+  "version": "0.1.0",
+  "mode": "dark",
+  "css": "theme.css",
+  "art": "theme-art.webp",
+  "testedWorkBuddy": [],
+  "design": {
+    "layoutMode": "native-immersive",
+    "backgroundScope": "workspace",
+    "decorDensity": "rich",
+    "modeReason": "The artwork is a moonlit violet-blue forest; a deep indigo canvas preserves its mystery while firefly gold marks the interactive path.",
+    "artFocalPoint": "50% 45%",
+    "textSafeRegion": "left 42%",
+    "allowedChanges": [
+      "semantic colors",
+      "home and workspace artwork",
+      "surface materials",
+      "borders",
+      "shadows",
+      "interaction states",
+      "non-interactive decoration"
+    ],
+    "preserve": [
+      "native geometry",
+      "native controls",
+      "native visibility",
+      "native hit targets",
+      "native routes",
+      "user data"
+    ],
+    "verificationViewports": [
+      "1600x874",
+      "980x760"
+    ]
+  },
+  "hero": "瑶",
+  "palette": {
+    "canvas": "#0c1420",
+    "surface": "#0e1826",
+    "raised": "#1e3149",
+    "input": "#16253a",
+    "text": "#ecf3f8",
+    "muted": "#96acc0",
+    "accent": "#e8c860",
+    "secondary": "#9f8cf0",
+    "border": "#30506e",
+    "focus": "#f2d98a",
+    "success": "#5fc9a0",
+    "warning": "#e8c860",
+    "danger": "#ff7a70",
+    "terminalBackground": "#0c1420",
+    "terminalForeground": "#e4eef5"
+  },
+  "noEmbedArt": true
+}

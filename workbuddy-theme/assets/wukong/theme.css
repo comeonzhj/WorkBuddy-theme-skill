@@ -1,0 +1,326 @@
+/* 孙悟空 · 凌霄圣影 — WorkBuddy immersive theme */
+body[data-workbuddy-theme="wukong"] {
+  color-scheme: dark;
+  --wk-canvas: #131019;
+  --wk-surface: rgba(28, 22, 38, 0.92);
+  --wk-raised: rgba(36, 29, 48, 0.96);
+  --wk-input: rgba(32, 26, 43, 0.94);
+  --wk-text: #f5f1e4;
+  --wk-muted: #a9a191;
+  --wk-crimson: #e3c069;
+  --wk-crimson-bright: #f2d98c;
+  --wk-teal: #b79cf2;
+  --wk-border: #3f3452;
+  --wk-focus: #f2d98c;
+  --wk-shadow: 0 18px 44px rgba(6, 4, 12, 0.5);
+
+  --vscode-foreground: var(--wk-text);
+  --vscode-descriptionForeground: var(--wk-muted);
+  --vscode-disabledForeground: rgba(176, 142, 150, 0.5);
+  --vscode-icon-foreground: #d5cdb8;
+  --vscode-focusBorder: var(--wk-focus);
+  --vscode-errorForeground: #ff7a70;
+  --vscode-textLink-foreground: var(--wk-teal);
+  --vscode-textLink-activeForeground: #d0bff8;
+  --vscode-textPreformat-foreground: #f3efe6;
+  --vscode-textPreformat-background: #1e1829;
+  --vscode-textCodeBlock-background: #171320;
+  --vscode-textBlockQuote-background: rgba(36, 29, 48, 0.94);
+  --vscode-textBlockQuote-border: var(--wk-crimson);
+
+  --vscode-editor-background: rgba(22, 10, 16, 0.94);
+  --vscode-editor-foreground: #f3efe6;
+  --vscode-editorWidget-background: #2e2538;
+  --vscode-editorWidget-foreground: var(--wk-text);
+  --vscode-editorWidget-border: var(--wk-border);
+  --vscode-editorHoverWidget-background: #2e2538;
+  --vscode-editorHoverWidget-foreground: var(--wk-text);
+  --vscode-editorHoverWidget-border: var(--wk-border);
+  --vscode-editor-selectionBackground: rgba(183, 156, 242, 0.3);
+  --vscode-editor-inactiveSelectionBackground: rgba(183, 156, 242, 0.16);
+  --vscode-editorCursor-foreground: var(--wk-crimson-bright);
+
+  --vscode-input-background: var(--wk-input);
+  --vscode-input-foreground: var(--wk-text);
+  --vscode-input-border: #4b3e60;
+  --vscode-input-placeholderForeground: #988f7f;
+  --vscode-inputOption-activeBorder: var(--wk-crimson);
+  --vscode-inputOption-activeBackground: rgba(227, 192, 105, 0.16);
+  --vscode-inputOption-activeForeground: #ffefc4;
+
+  --vscode-button-foreground: #1f1a0e;
+  --vscode-button-background: var(--wk-crimson);
+  --vscode-button-hoverBackground: #ebcb78;
+  --vscode-button-border: rgba(246, 226, 162, 0.22);
+  --vscode-button-secondaryForeground: #ede7d8;
+  --vscode-button-secondaryBackground: #372c46;
+  --vscode-button-secondaryHoverBackground: #453857;
+
+  --vscode-list-activeSelectionBackground: rgba(227, 192, 105, 0.2);
+  --vscode-list-activeSelectionForeground: #fff3ce;
+  --vscode-list-inactiveSelectionBackground: rgba(183, 156, 242, 0.12);
+  --vscode-list-hoverBackground: rgba(183, 156, 242, 0.1);
+  --vscode-list-focusOutline: var(--wk-crimson);
+  --vscode-list-highlightForeground: var(--wk-teal);
+  --vscode-tree-indentGuidesStroke: #372d49;
+
+  --vscode-menu-background: #2e2538;
+  --vscode-menu-foreground: var(--wk-text);
+  --vscode-menu-border: #4b3e60;
+  --vscode-menu-selectionBackground: rgba(227, 192, 105, 0.2);
+  --vscode-menu-selectionForeground: #fff3ce;
+  --vscode-menu-separatorBackground: #3a2f4b;
+  --vscode-dropdown-background: #241d31;
+  --vscode-dropdown-listBackground: #2e2538;
+  --vscode-dropdown-foreground: var(--wk-text);
+  --vscode-dropdown-border: #4b3e60;
+  --vscode-widget-shadow: rgba(6, 4, 12, 0.6);
+  --vscode-widget-border: #4b3e60;
+  --vscode-toolbar-hoverBackground: rgba(227, 192, 105, 0.15);
+  --vscode-toolbar-activeBackground: rgba(227, 192, 105, 0.24);
+
+  --vscode-sideBar-background: rgba(22, 17, 30, 0.96);
+  --vscode-sideBar-foreground: var(--wk-text);
+  --vscode-sideBar-border: #2f2740;
+  --vscode-sideBarTitle-foreground: var(--wk-crimson-bright);
+  --vscode-panel-background: rgba(23, 18, 31, 0.96);
+  --vscode-panel-border: #3f3452;
+  --vscode-panelTitle-activeForeground: var(--wk-crimson-bright);
+  --vscode-panelTitle-inactiveForeground: var(--wk-muted);
+  --vscode-tab-activeBackground: #2e2538;
+  --vscode-tab-activeForeground: #fff3ce;
+  --vscode-tab-activeBorderTop: var(--wk-crimson);
+  --vscode-tab-inactiveBackground: #201a2c;
+  --vscode-tab-inactiveForeground: var(--wk-muted);
+  --vscode-titleBar-activeBackground: #1b1626;
+  --vscode-titleBar-activeForeground: var(--wk-text);
+
+  --vscode-badge-background: var(--wk-crimson);
+  --vscode-badge-foreground: #1f1a0e;
+  --vscode-progressBar-background: var(--wk-teal);
+  --vscode-charts-blue: #6a9fe8;
+  --vscode-charts-purple: #b79cf2;
+  --vscode-charts-red: #ff7a70;
+  --vscode-charts-green: #5fc9a0;
+  --vscode-charts-yellow: #e3c069;
+
+  --vscode-diffEditor-insertedTextBackground: rgba(79, 201, 154, 0.22);
+  --vscode-diffEditor-removedTextBackground: rgba(255, 90, 90, 0.2);
+  --vscode-diffEditor-insertedLineBackground: rgba(79, 201, 154, 0.12);
+  --vscode-diffEditor-removedLineBackground: rgba(255, 90, 90, 0.11);
+
+  --vscode-terminal-background: #131019;
+  --vscode-terminal-foreground: #efeada;
+  --vscode-terminal-selectionBackground: rgba(183, 156, 242, 0.3);
+  --vscode-terminalCursor-foreground: var(--wk-crimson-bright);
+  --vscode-terminal-ansiBlue: #6a9fe8;
+  --vscode-terminal-ansiMagenta: #c9b3f5;
+  --vscode-terminal-ansiGreen: #5fc9a0;
+  --vscode-terminal-ansiYellow: #e3c069;
+  --vscode-terminal-ansiRed: #ff7a70;
+
+  --vscode-scrollbar-shadow: rgba(5, 3, 10, 0.24);
+  --vscode-scrollbarSlider-background: rgba(227, 192, 105, 0.22);
+  --vscode-scrollbarSlider-hoverBackground: rgba(227, 192, 105, 0.38);
+  --vscode-scrollbarSlider-activeBackground: rgba(183, 156, 242, 0.5);
+
+  color: var(--wk-text);
+  background: var(--wk-canvas);
+  font-family: "HarmonyOS Sans SC", "OPPO Sans", "PingFang SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body[data-workbuddy-theme="wukong"] #root { background: transparent; }
+
+body[data-workbuddy-theme="wukong"] .conversation-list {
+  color: var(--wk-text);
+  background:
+    radial-gradient(circle at 18% 0%, rgba(183, 156, 242, 0.1), transparent 32%),
+    linear-gradient(180deg, rgba(25, 20, 34, 0.98), rgba(18, 14, 24, 0.97));
+  border-right: 1px solid #372d49;
+  box-shadow: 12px 0 34px rgba(6, 4, 12, 0.3);
+}
+
+body[data-workbuddy-theme="wukong"] .main-content {
+  color: var(--wk-text);
+  background-image:
+    linear-gradient(90deg, rgba(16, 12, 22, 0.97) 0%, rgba(20, 16, 27, 0.88) 37%, rgba(17, 13, 23, 0.24) 66%, rgba(17, 13, 23, 0.05) 100%),
+    url("__WORKBUDDY_THEME_ART__") !important;
+  background-position: center, 52% 38% !important;
+  background-size: cover, cover !important;
+  background-repeat: no-repeat !important;
+  background-color: var(--wk-canvas) !important;
+}
+
+body[data-workbuddy-theme="wukong"] .conversation-list-tab-button.active {
+  color: #fff3ce !important;
+  background: linear-gradient(90deg, rgba(227, 192, 105, 0.21), rgba(183, 156, 242, 0.08));
+  box-shadow: inset 3px 0 0 var(--wk-crimson);
+}
+
+body[data-workbuddy-theme="wukong"] .conversation-list-tab-button:hover {
+  color: #ffedbe !important;
+  background: rgba(183, 156, 242, 0.1);
+}
+
+body[data-workbuddy-theme="wukong"] .conversation-list :is(button, [role="button"]) {
+  color: #ede7d8 !important;
+}
+
+body[data-workbuddy-theme="wukong"] .conversation-list :is(button, [role="button"]) :is(span, svg) {
+  color: inherit !important;
+}
+
+body[data-workbuddy-theme="wukong"] .conversation-list-tab-button.active :is(span, svg) {
+  color: #fff3ce !important;
+}
+
+body[data-workbuddy-theme="wukong"] :is(.logo-workbuddy-title, .conversation-list-version-badge, .conversation-list-tab-button-sub, .conversation-section-label-text) {
+  color: #8e8676 !important;
+}
+
+body[data-workbuddy-theme="wukong"] .conversation-list :is([class*="_title_"], .collapsible-section-label) {
+  color: #f0ebe0 !important;
+}
+
+body[data-workbuddy-theme="wukong"] .conversation-list span[class*="_title_"] {
+  color: #f0ebe0 !important;
+}
+
+body[data-workbuddy-theme="wukong"] #root .conversation-list span[class*="_title_"] {
+  color: #f0ebe0 !important;
+  -webkit-text-fill-color: #f0ebe0 !important;
+}
+
+body[data-workbuddy-theme="wukong"] .conversation-list [class*="_time_"] {
+  color: #837b6c !important;
+}
+
+body[data-workbuddy-theme="wukong"] #root .conversation-list [class*="_time_"] {
+  color: #837b6c !important;
+  -webkit-text-fill-color: #837b6c !important;
+}
+
+body[data-workbuddy-theme="wukong"] .collapsible-section-header {
+  color: #ede7d8 !important;
+  background: linear-gradient(90deg, rgba(40, 32, 53, 0.96), rgba(32, 26, 43, 0.94)) !important;
+  border: 1px solid rgba(75, 62, 96, 0.72) !important;
+  box-shadow: inset 2px 0 0 rgba(227, 192, 105, 0.58);
+}
+
+body[data-workbuddy-theme="wukong"] .collapsible-section-header :is(span, svg) {
+  color: inherit !important;
+}
+
+body[data-workbuddy-theme="wukong"] .wb-scene-tabs {
+  color: var(--wk-text);
+  background: rgba(25, 20, 34, 0.9);
+  border: 1px solid rgba(227, 192, 105, 0.38);
+  box-shadow: 0 10px 28px rgba(6, 4, 12, 0.38);
+  backdrop-filter: blur(14px) saturate(116%);
+}
+
+body[data-workbuddy-theme="wukong"] .wb-scene-tabs__pill--active {
+  color: #1f1a0e !important;
+  background: linear-gradient(135deg, #f6e2a2, #e3c069 72%, #9a7a2e);
+  box-shadow: 0 4px 14px rgba(227, 192, 105, 0.32);
+}
+
+body[data-workbuddy-theme="wukong"] .wb-scene-tabs__pill--active :is(span, svg) { color: #1f1a0e !important; }
+
+body[data-workbuddy-theme="wukong"] .wb-home-page button:not(.wb-scene-tabs__pill--active) {
+  color: #f0ebe0 !important;
+  background: rgba(32, 26, 43, 0.9) !important;
+  border-color: rgba(75, 62, 96, 0.76) !important;
+}
+
+body[data-workbuddy-theme="wukong"] .wb-home-page button:not(.wb-scene-tabs__pill--active):hover {
+  color: #fff3ce !important;
+  background: rgba(66, 28, 45, 0.95) !important;
+  border-color: rgba(227, 192, 105, 0.64) !important;
+}
+
+body[data-workbuddy-theme="wukong"] .wb-home-composer {
+  color: var(--wk-text) !important;
+  background: linear-gradient(180deg, rgba(40, 32, 53, 0.97), rgba(25, 20, 34, 0.98)) !important;
+  border-color: transparent !important;
+  border-radius: 16px !important;
+  box-shadow: var(--wk-shadow) !important;
+}
+
+body[data-workbuddy-theme="wukong"] .wb-home-composer__input-slot,
+body[data-workbuddy-theme="wukong"] .wb-home-composer [class*="_content_"] {
+  color: var(--wk-text) !important;
+  background: transparent !important;
+}
+
+body[data-workbuddy-theme="wukong"] .wb-home-composer :is([contenteditable="true"], textarea, input) {
+  color: var(--wk-text) !important;
+  caret-color: var(--wk-crimson-bright) !important;
+}
+
+body[data-workbuddy-theme="wukong"] .wb-home-composer :is([class*="_placeholder_"], [data-placeholder]) {
+  color: var(--wk-muted) !important;
+}
+
+body[data-workbuddy-theme="wukong"] .wb-home-composer :is(button, [role="button"], [role="combobox"]) {
+  color: #f0ebe0 !important;
+}
+
+body[data-workbuddy-theme="wukong"] :is(.growth-plan-entry, [class*="_mainArea_"]) {
+  color: var(--wk-text);
+  background:
+    linear-gradient(135deg, rgba(40, 32, 53, 0.96), rgba(25, 20, 34, 0.94)),
+    radial-gradient(circle at 95% 0%, rgba(227, 192, 105, 0.11), transparent 38%);
+  border-color: transparent;
+  box-shadow: var(--wk-shadow), inset 0 0 0 1px rgba(242, 217, 140, 0.6);
+  backdrop-filter: blur(18px) saturate(118%);
+}
+
+body[data-workbuddy-theme="wukong"] [class*="_mainArea_"]:focus-within {
+  border-color: transparent;
+  box-shadow: inset 0 0 0 1px var(--wk-crimson-bright), 0 0 0 2px rgba(242, 217, 140, 0.18), 0 20px 46px rgba(6, 4, 12, 0.52);
+}
+
+body[data-workbuddy-theme="wukong"] :is(.teams-main-content, .cbChat, .claw-agent-chat-pane) {
+  color: var(--wk-text);
+  background:
+    radial-gradient(circle at 86% 12%, rgba(183, 156, 242, 0.07), transparent 32%),
+    linear-gradient(180deg, rgba(25, 20, 34, 0.98), rgba(18, 14, 24, 0.98));
+}
+
+body[data-workbuddy-theme="wukong"] :is(.detail-layout, .detail-sidebar, .sidebar-next-main-header, .detail-panel-container, .claw-agent-chat-topbar) {
+  color: var(--wk-text);
+  background: rgba(23, 18, 31, 0.96);
+  border-color: var(--wk-border);
+}
+
+body[data-workbuddy-theme="wukong"] :is(.codebuddy-menu-container, [role="dialog"], [role="menu"]) {
+  color: var(--wk-text);
+  background: #2e2538;
+  border-color: #4b3e60;
+  box-shadow: var(--wk-shadow);
+  backdrop-filter: blur(18px) saturate(116%);
+}
+
+body[data-workbuddy-theme="wukong"] :is(textarea, input, [contenteditable="true"]):focus-visible {
+  outline: 2px solid var(--wk-focus);
+  outline-offset: 1px;
+}
+
+body[data-workbuddy-theme="wukong"] :is([role="tab"][aria-selected="true"], [aria-current="page"]) { color: var(--wk-crimson-bright); }
+body[data-workbuddy-theme="wukong"] ::selection { color: #f5f1e4; background: rgba(183, 156, 242, 0.34); }
+
+@media (max-width: 1100px) {
+  body[data-workbuddy-theme="wukong"] .main-content { background-position: center, 56% 38% !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-workbuddy-theme="wukong"] *,
+  body[data-workbuddy-theme="wukong"] *::before,
+  body[data-workbuddy-theme="wukong"] *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

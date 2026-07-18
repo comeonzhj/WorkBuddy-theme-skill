@@ -12,8 +12,13 @@ const canonicalThemes = path.join(repositoryRoot, "workbuddy-theme", "assets");
 
 test("canonical themes are valid and discoverable", async () => {
   const themes = await scanThemeDirectory(canonicalThemes, "bundled");
-  assert.deepEqual(themes.map((theme) => theme.id).sort(), ["ai-product-conference-2026", "honor-of-kings"]);
-  for (const theme of themes) assert.equal((await validateThemeDirectory(theme.directory)).valid, true);
+  assert.deepEqual(themes.map((theme) => theme.id).sort(), [
+    "a-ke", "ai-product-conference-2026", "angle", "fushu", "honor-of-kings", "wukong", "xiaoqiao", "yao"
+  ]);
+  for (const theme of themes) {
+    assert.equal((await validateThemeDirectory(theme.directory)).valid, true);
+    assert.match(theme.preview, /^data:image\/png;base64,/);
+  }
 });
 
 test("imports a valid theme archive and rejects an older duplicate", async () => {

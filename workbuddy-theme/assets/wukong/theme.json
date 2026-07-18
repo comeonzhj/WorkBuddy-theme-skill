@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "wukong",
+  "displayName": "孙悟空 · 凌霄圣影",
+  "description": "以孙悟空主视觉打造的圣金主题，搭配深紫夜色画布、鎏金强调色和莲华紫辅色。",
+  "version": "0.1.0",
+  "mode": "dark",
+  "css": "theme.css",
+  "art": "theme-art.webp",
+  "testedWorkBuddy": [],
+  "design": {
+    "layoutMode": "native-immersive",
+    "backgroundScope": "workspace",
+    "decorDensity": "rich",
+    "modeReason": "The artwork radiates white-gold light from a dusky violet sky; a deep violet-night canvas keeps the glow luminous and the UI legible.",
+    "artFocalPoint": "52% 38%",
+    "textSafeRegion": "left 40%",
+    "allowedChanges": [
+      "semantic colors",
+      "home and workspace artwork",
+      "surface materials",
+      "borders",
+      "shadows",
+      "interaction states",
+      "non-interactive decoration"
+    ],
+    "preserve": [
+      "native geometry",
+      "native controls",
+      "native visibility",
+      "native hit targets",
+      "native routes",
+      "user data"
+    ],
+    "verificationViewports": [
+      "1600x874",
+      "980x760"
+    ]
+  },
+  "hero": "孙悟空",
+  "palette": {
+    "canvas": "#131019",
+    "surface": "#171320",
+    "raised": "#2e2538",
+    "input": "#201a2c",
+    "text": "#f5f1e4",
+    "muted": "#a9a191",
+    "accent": "#e3c069",
+    "secondary": "#b79cf2",
+    "border": "#3f3452",
+    "focus": "#f2d98c",
+    "success": "#5fc9a0",
+    "warning": "#e3c069",
+    "danger": "#ff7a70",
+    "terminalBackground": "#131019",
+    "terminalForeground": "#efeada"
+  },
+  "noEmbedArt": true
+}

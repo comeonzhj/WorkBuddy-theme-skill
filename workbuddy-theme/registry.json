@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-07-18T08:23:24.691Z",
+  "generatedAt": "2026-07-18T09:36:08.342Z",
   "repository": {
     "owner": "comeonzhj",
     "name": "WorkBuddy-theme-skill",
@@ -8,6 +8,52 @@
     "rawBaseUrl": "https://raw.githubusercontent.com/comeonzhj/WorkBuddy-theme-skill/main/"
   },
   "themes": [
+    {
+      "id": "a-ke",
+      "displayName": "阿轲 · 绯青之刃",
+      "description": "以阿轲主视觉打造的绯红与幽青深色主题，搭配深酒红画布和灵动青色光效。",
+      "version": "0.1.0",
+      "mode": "dark",
+      "path": "workbuddy-theme/assets/a-ke",
+      "preview": "preview.png",
+      "files": [
+        {
+          "path": "background.webp",
+          "size": 1176966,
+          "sha256": "922c716cdbe4285a7b87e5f5fac5b9f880a238437629edfae6bb7e20232c04df"
+        },
+        {
+          "path": "DESIGN-CONTRACT.md",
+          "size": 767,
+          "sha256": "36a4a3e4955c63205dee1cc002e28daca49b7fbe91b6538186564751e1d57795"
+        },
+        {
+          "path": "preview.html",
+          "size": 5604,
+          "sha256": "2398be6ccaa4cfee9cc5d29d7792854083ccd81ecd15f330a054a2254b4717be"
+        },
+        {
+          "path": "preview.png",
+          "size": 1040903,
+          "sha256": "bfd1d215b689962fb9fc831730aa8fb0956b67aa1af79822b6856179a5ce25d2"
+        },
+        {
+          "path": "theme-art.webp",
+          "size": 160828,
+          "sha256": "b4115c522784d696206e737fe00b20382bd8ce23c098bc7009191c9fdb46abab"
+        },
+        {
+          "path": "theme.css",
+          "size": 12886,
+          "sha256": "6721cb83f6e4175de2ef18d88c37b546bd0851422edfe17813e97b69efb758b4"
+        },
+        {
+          "path": "theme.json",
+          "size": 1568,
+          "sha256": "c091de1614c898a58e209eb302511059b60ae379059451061b9015fa4ca359db"
+        }
+      ]
+    },
     {
       "id": "ai-product-conference-2026",
       "displayName": "2026 AI 产品大会",
@@ -41,6 +87,98 @@
           "path": "theme.json",
           "size": 1675,
           "sha256": "38142406f0fcca59da2f8b2932650e68962d4ff6b49455c8dc009206c4bc53e0"
+        }
+      ]
+    },
+    {
+      "id": "angle",
+      "displayName": "安琪拉 · 烈焰魔导",
+      "description": "以安琪拉主视觉打造的烈焰橙深色主题，搭配炭黑画布和温暖火光强调色。",
+      "version": "0.1.0",
+      "mode": "dark",
+      "path": "workbuddy-theme/assets/angle",
+      "preview": "preview.png",
+      "files": [
+        {
+          "path": "background.webp",
+          "size": 832718,
+          "sha256": "b29482504bff18caf0f8b7c7137e9b6c60ffb884c8bbe97d1ee16ba0674ee414"
+        },
+        {
+          "path": "DESIGN-CONTRACT.md",
+          "size": 743,
+          "sha256": "9481106195b4adb16e72662ce6853929e029265d22137a33e24c208d0a1dcefe"
+        },
+        {
+          "path": "preview.html",
+          "size": 5612,
+          "sha256": "788ac948c803397b5a099c279fabdbcb53ceda535244fc1f3f4dddf561560803"
+        },
+        {
+          "path": "preview.png",
+          "size": 1022854,
+          "sha256": "db0e0c46d77595f1f1a1e4aa4ec23f52ee7b399f8eaea3dee527d56e1205ff2f"
+        },
+        {
+          "path": "theme-art.webp",
+          "size": 137168,
+          "sha256": "eff9c9149892fcead6b21da0f031cf53cf0328178dc114836d3de41b1fc97c71"
+        },
+        {
+          "path": "theme.css",
+          "size": 12938,
+          "sha256": "3e557b1a674e7d9bec28bd9be3853ef5543a3156fffd006c2df133a7515637aa"
+        },
+        {
+          "path": "theme.json",
+          "size": 1571,
+          "sha256": "2c5715c0ec7c50cb1afc0e43c47144b9b9cd4e0b25166e97e392dfd8c1e1b834"
+        }
+      ]
+    },
+    {
+      "id": "fushu",
+      "displayName": "负鼠 · 子夜窗语",
+      "description": "安静的午夜蓝负鼠主题，以窗边月光蓝为主色，点缀温暖琥珀高光。",
+      "version": "0.1.0",
+      "mode": "dark",
+      "path": "workbuddy-theme/assets/fushu",
+      "preview": "preview.png",
+      "files": [
+        {
+          "path": "background.png",
+          "size": 1723252,
+          "sha256": "d6d70b00cb93fde63e314779fa261b055ed546a416ffd99d20198fd7241b5c7e"
+        },
+        {
+          "path": "DESIGN-CONTRACT.md",
+          "size": 755,
+          "sha256": "da387ff49fb9661bd8fef4731dfc877388e4fc27c3396f1ba5e20da9fded7913"
+        },
+        {
+          "path": "preview.html",
+          "size": 5608,
+          "sha256": "48dbba4f50790f2e73b4f98743feb6653a45af2227587be3e10214353fb1379b"
+        },
+        {
+          "path": "preview.png",
+          "size": 803098,
+          "sha256": "e12f98ec71a78d3536e189a28b81f50d29cd0cd79e03dd233d946d635bd2cd89"
+        },
+        {
+          "path": "theme-art.webp",
+          "size": 39146,
+          "sha256": "db6b3f44645a325280e2d5d4e880b0f7614d1ef45f086ad7b399dde0898715ba"
+        },
+        {
+          "path": "theme.css",
+          "size": 12966,
+          "sha256": "5689c86de505f3fe9922f305503275f474b8ba62f1a4169fd54733c297ec51fd"
+        },
+        {
+          "path": "theme.json",
+          "size": 1565,
+          "sha256": "07fcc201d96767193449d08bcb94759aa2a79598ee00529717223d0eb6a5cc06"
         }
       ]
     },
@@ -87,6 +225,144 @@
           "path": "theme.json",
           "size": 1522,
           "sha256": "2fc434716ef9c2941cbba76610f1e5613b9e25d314aac8332aa1936a951b8def"
+        }
+      ]
+    },
+    {
+      "id": "wukong",
+      "displayName": "孙悟空 · 凌霄圣影",
+      "description": "以孙悟空主视觉打造的圣金主题，搭配深紫夜色画布、鎏金强调色和莲华紫辅色。",
+      "version": "0.1.0",
+      "mode": "dark",
+      "path": "workbuddy-theme/assets/wukong",
+      "preview": "preview.png",
+      "files": [
+        {
+          "path": "background.webp",
+          "size": 1249906,
+          "sha256": "f77a8ecaec1f84b46bdce80c60c0917877b2b6e19486560f3251a0e50ee68546"
+        },
+        {
+          "path": "DESIGN-CONTRACT.md",
+          "size": 737,
+          "sha256": "39fd37e00495a71df3390e9b87624965f24b1a462c127f3740298b5a3e839aa7"
+        },
+        {
+          "path": "preview.html",
+          "size": 5621,
+          "sha256": "a640ab8dc905563ea5b16e64aebe87f714d0eb8fefc83a7f6ba17299cafabb0b"
+        },
+        {
+          "path": "preview.png",
+          "size": 1034834,
+          "sha256": "90fed793f5a902339237f3f5c81e79e9213f067654689c25b223355679cab226"
+        },
+        {
+          "path": "theme-art.webp",
+          "size": 121554,
+          "sha256": "1ea0c709cb7f0f8ec583703e2ecf3e3b2c769dcc9d71ccbebf219330306314f3"
+        },
+        {
+          "path": "theme.css",
+          "size": 13010,
+          "sha256": "15706373cc413512228f980d57b721045097d3d89795e22695604745cfe65b2f"
+        },
+        {
+          "path": "theme.json",
+          "size": 1596,
+          "sha256": "a3328be5040e12a3342f3744f5b6ba7203dd8dab0e534fb0ae24193d25255edb"
+        }
+      ]
+    },
+    {
+      "id": "xiaoqiao",
+      "displayName": "小乔 · 糖果物语",
+      "description": "以小乔主视觉打造的明亮糖果主题，搭配草莓奶油画布、糖果粉与天空蓝。",
+      "version": "0.1.0",
+      "mode": "light",
+      "path": "workbuddy-theme/assets/xiaoqiao",
+      "preview": "preview.png",
+      "files": [
+        {
+          "path": "background.webp",
+          "size": 905962,
+          "sha256": "2174dc60ea91efd2753720d64cafa6cb367dda0ed212c6a32a58eb20d6356ef0"
+        },
+        {
+          "path": "DESIGN-CONTRACT.md",
+          "size": 938,
+          "sha256": "1ef1e2f9aaa5e70a311aaf67f4470c472410135ff0b666681b9c6bd178a94c30"
+        },
+        {
+          "path": "preview.html",
+          "size": 5635,
+          "sha256": "4dcd779760aff49b2d4d9dca82bec17690ff6aaf3ee4dbc0262c3f2f2ae76791"
+        },
+        {
+          "path": "preview.png",
+          "size": 1012279,
+          "sha256": "f0d43c182297a4537bd3d819ef9925550f4174c7faca9051821cf6bc3be3e836"
+        },
+        {
+          "path": "theme-art.webp",
+          "size": 137250,
+          "sha256": "1310171e1edaee21f75749a214a0561febcc26129f8a55778628078c5b1393a9"
+        },
+        {
+          "path": "theme.css",
+          "size": 13181,
+          "sha256": "d3004ab527dbe7d4e0896474c2cb91e4ec6fd81e60b4a07aa01266e389e1428d"
+        },
+        {
+          "path": "theme.json",
+          "size": 1599,
+          "sha256": "2c7adc332bffbd3cf97c5d5ad97a8daed5ff0c9506163d90836579ff5ad0158c"
+        }
+      ]
+    },
+    {
+      "id": "yao",
+      "displayName": "瑶 · 林间秘境",
+      "description": "以瑶主视觉打造的森林夜色主题，搭配深靛画布、萤火金和灵蝶紫。",
+      "version": "0.1.0",
+      "mode": "dark",
+      "path": "workbuddy-theme/assets/yao",
+      "preview": "preview.png",
+      "files": [
+        {
+          "path": "background.webp",
+          "size": 465584,
+          "sha256": "a439c2375ef22e53b9da7472f47d790f430aa54c750b7ab368855fcaab12b8e3"
+        },
+        {
+          "path": "DESIGN-CONTRACT.md",
+          "size": 719,
+          "sha256": "b96d51536eed07d4e2ad0b19f094b382962f9cf1e681ae20069e0f51de1a51c1"
+        },
+        {
+          "path": "preview.html",
+          "size": 5597,
+          "sha256": "a4bca59da5b04243289265567ee499544f2dc2d4175efb340b8e6f23e332cde6"
+        },
+        {
+          "path": "preview.png",
+          "size": 981060,
+          "sha256": "4b071287ea6799f939eecc8e4d13af9cefe065a388eb6166341d8e4d2580d12b"
+        },
+        {
+          "path": "theme-art.webp",
+          "size": 104452,
+          "sha256": "353de44aa3d1f08f4802be06b3e9669113075c953c6ba5b9f10fc21614bf223a"
+        },
+        {
+          "path": "theme.css",
+          "size": 12873,
+          "sha256": "f32731a80594a7faf3f64429a9a182baa290a7279c2b7985f48e8d5f06c0c87a"
+        },
+        {
+          "path": "theme.json",
+          "size": 1564,
+          "sha256": "2206b13affa466ebdbbfb713f9dc41e3033f51c915196cdffe8b9a4a13ca6f0a"
         }
       ]
     }

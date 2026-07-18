@@ -1,0 +1,326 @@
+/* 瑶 · 林间秘境 — WorkBuddy immersive theme */
+body[data-workbuddy-theme="yao"] {
+  color-scheme: dark;
+  --yo-canvas: #0c1420;
+  --yo-surface: rgba(18, 29, 45, 0.92);
+  --yo-raised: rgba(24, 37, 56, 0.96);
+  --yo-input: rgba(21, 33, 51, 0.94);
+  --yo-text: #ecf3f8;
+  --yo-muted: #96acc0;
+  --yo-crimson: #e8c860;
+  --yo-crimson-bright: #f2d98a;
+  --yo-teal: #9f8cf0;
+  --yo-border: #30506e;
+  --yo-focus: #f2d98a;
+  --yo-shadow: 0 18px 44px rgba(3, 7, 15, 0.5);
+
+  --vscode-foreground: var(--yo-text);
+  --vscode-descriptionForeground: var(--yo-muted);
+  --vscode-disabledForeground: rgba(176, 142, 150, 0.5);
+  --vscode-icon-foreground: #c0d2e2;
+  --vscode-focusBorder: var(--yo-focus);
+  --vscode-errorForeground: #ff7a70;
+  --vscode-textLink-foreground: var(--yo-teal);
+  --vscode-textLink-activeForeground: #bcaaf6;
+  --vscode-textPreformat-foreground: #eaf1f6;
+  --vscode-textPreformat-background: #152335;
+  --vscode-textCodeBlock-background: #0e1826;
+  --vscode-textBlockQuote-background: rgba(24, 37, 56, 0.94);
+  --vscode-textBlockQuote-border: var(--yo-crimson);
+
+  --vscode-editor-background: rgba(22, 10, 16, 0.94);
+  --vscode-editor-foreground: #eaf1f6;
+  --vscode-editorWidget-background: #1e3149;
+  --vscode-editorWidget-foreground: var(--yo-text);
+  --vscode-editorWidget-border: var(--yo-border);
+  --vscode-editorHoverWidget-background: #1e3149;
+  --vscode-editorHoverWidget-foreground: var(--yo-text);
+  --vscode-editorHoverWidget-border: var(--yo-border);
+  --vscode-editor-selectionBackground: rgba(159, 140, 240, 0.3);
+  --vscode-editor-inactiveSelectionBackground: rgba(159, 140, 240, 0.16);
+  --vscode-editorCursor-foreground: var(--yo-crimson-bright);
+
+  --vscode-input-background: var(--yo-input);
+  --vscode-input-foreground: var(--yo-text);
+  --vscode-input-border: #3a5e80;
+  --vscode-input-placeholderForeground: #869db2;
+  --vscode-inputOption-activeBorder: var(--yo-crimson);
+  --vscode-inputOption-activeBackground: rgba(232, 200, 96, 0.16);
+  --vscode-inputOption-activeForeground: #f9e9b8;
+
+  --vscode-button-foreground: #1c2410;
+  --vscode-button-background: var(--yo-crimson);
+  --vscode-button-hoverBackground: #edd074;
+  --vscode-button-border: rgba(245, 226, 160, 0.22);
+  --vscode-button-secondaryForeground: #dfeaf3;
+  --vscode-button-secondaryBackground: #243c59;
+  --vscode-button-secondaryHoverBackground: #2e4b6f;
+
+  --vscode-list-activeSelectionBackground: rgba(232, 200, 96, 0.2);
+  --vscode-list-activeSelectionForeground: #fceec0;
+  --vscode-list-inactiveSelectionBackground: rgba(159, 140, 240, 0.12);
+  --vscode-list-hoverBackground: rgba(159, 140, 240, 0.1);
+  --vscode-list-focusOutline: var(--yo-crimson);
+  --vscode-list-highlightForeground: var(--yo-teal);
+  --vscode-tree-indentGuidesStroke: #2a4763;
+
+  --vscode-menu-background: #1e3149;
+  --vscode-menu-foreground: var(--yo-text);
+  --vscode-menu-border: #3a5e80;
+  --vscode-menu-selectionBackground: rgba(232, 200, 96, 0.2);
+  --vscode-menu-selectionForeground: #fceec0;
+  --vscode-menu-separatorBackground: #274361;
+  --vscode-dropdown-background: #1a2a41;
+  --vscode-dropdown-listBackground: #1e3149;
+  --vscode-dropdown-foreground: var(--yo-text);
+  --vscode-dropdown-border: #3a5e80;
+  --vscode-widget-shadow: rgba(3, 7, 15, 0.6);
+  --vscode-widget-border: #3a5e80;
+  --vscode-toolbar-hoverBackground: rgba(232, 200, 96, 0.15);
+  --vscode-toolbar-activeBackground: rgba(232, 200, 96, 0.24);
+
+  --vscode-sideBar-background: rgba(13, 22, 35, 0.96);
+  --vscode-sideBar-foreground: var(--yo-text);
+  --vscode-sideBar-border: #234058;
+  --vscode-sideBarTitle-foreground: var(--yo-crimson-bright);
+  --vscode-panel-background: rgba(14, 23, 36, 0.96);
+  --vscode-panel-border: #30506e;
+  --vscode-panelTitle-activeForeground: var(--yo-crimson-bright);
+  --vscode-panelTitle-inactiveForeground: var(--yo-muted);
+  --vscode-tab-activeBackground: #1e3149;
+  --vscode-tab-activeForeground: #fceec0;
+  --vscode-tab-activeBorderTop: var(--yo-crimson);
+  --vscode-tab-inactiveBackground: #16253a;
+  --vscode-tab-inactiveForeground: var(--yo-muted);
+  --vscode-titleBar-activeBackground: #121e2e;
+  --vscode-titleBar-activeForeground: var(--yo-text);
+
+  --vscode-badge-background: var(--yo-crimson);
+  --vscode-badge-foreground: #1c2410;
+  --vscode-progressBar-background: var(--yo-teal);
+  --vscode-charts-blue: #6a9fe8;
+  --vscode-charts-purple: #9f8cf0;
+  --vscode-charts-red: #ff7a70;
+  --vscode-charts-green: #5fc9a0;
+  --vscode-charts-yellow: #e8c860;
+
+  --vscode-diffEditor-insertedTextBackground: rgba(79, 201, 154, 0.22);
+  --vscode-diffEditor-removedTextBackground: rgba(255, 90, 90, 0.2);
+  --vscode-diffEditor-insertedLineBackground: rgba(79, 201, 154, 0.12);
+  --vscode-diffEditor-removedLineBackground: rgba(255, 90, 90, 0.11);
+
+  --vscode-terminal-background: #0c1420;
+  --vscode-terminal-foreground: #e4eef5;
+  --vscode-terminal-selectionBackground: rgba(159, 140, 240, 0.3);
+  --vscode-terminalCursor-foreground: var(--yo-crimson-bright);
+  --vscode-terminal-ansiBlue: #6a9fe8;
+  --vscode-terminal-ansiMagenta: #b39df2;
+  --vscode-terminal-ansiGreen: #5fc9a0;
+  --vscode-terminal-ansiYellow: #e8c860;
+  --vscode-terminal-ansiRed: #ff7a70;
+
+  --vscode-scrollbar-shadow: rgba(3, 6, 13, 0.24);
+  --vscode-scrollbarSlider-background: rgba(232, 200, 96, 0.22);
+  --vscode-scrollbarSlider-hoverBackground: rgba(232, 200, 96, 0.38);
+  --vscode-scrollbarSlider-activeBackground: rgba(159, 140, 240, 0.5);
+
+  color: var(--yo-text);
+  background: var(--yo-canvas);
+  font-family: "HarmonyOS Sans SC", "OPPO Sans", "PingFang SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body[data-workbuddy-theme="yao"] #root { background: transparent; }
+
+body[data-workbuddy-theme="yao"] .conversation-list {
+  color: var(--yo-text);
+  background:
+    radial-gradient(circle at 18% 0%, rgba(159, 140, 240, 0.1), transparent 32%),
+    linear-gradient(180deg, rgba(15, 25, 39, 0.98), rgba(11, 18, 29, 0.97));
+  border-right: 1px solid #2a4763;
+  box-shadow: 12px 0 34px rgba(3, 7, 15, 0.3);
+}
+
+body[data-workbuddy-theme="yao"] .main-content {
+  color: var(--yo-text);
+  background-image:
+    linear-gradient(90deg, rgba(10, 17, 28, 0.97) 0%, rgba(13, 21, 34, 0.88) 37%, rgba(11, 18, 29, 0.24) 66%, rgba(11, 18, 29, 0.05) 100%),
+    url("__WORKBUDDY_THEME_ART__") !important;
+  background-position: center, 50% 45% !important;
+  background-size: cover, cover !important;
+  background-repeat: no-repeat !important;
+  background-color: var(--yo-canvas) !important;
+}
+
+body[data-workbuddy-theme="yao"] .conversation-list-tab-button.active {
+  color: #fceec0 !important;
+  background: linear-gradient(90deg, rgba(232, 200, 96, 0.21), rgba(159, 140, 240, 0.08));
+  box-shadow: inset 3px 0 0 var(--yo-crimson);
+}
+
+body[data-workbuddy-theme="yao"] .conversation-list-tab-button:hover {
+  color: #f8e6b0 !important;
+  background: rgba(159, 140, 240, 0.1);
+}
+
+body[data-workbuddy-theme="yao"] .conversation-list :is(button, [role="button"]) {
+  color: #dfeaf3 !important;
+}
+
+body[data-workbuddy-theme="yao"] .conversation-list :is(button, [role="button"]) :is(span, svg) {
+  color: inherit !important;
+}
+
+body[data-workbuddy-theme="yao"] .conversation-list-tab-button.active :is(span, svg) {
+  color: #fceec0 !important;
+}
+
+body[data-workbuddy-theme="yao"] :is(.logo-workbuddy-title, .conversation-list-version-badge, .conversation-list-tab-button-sub, .conversation-section-label-text) {
+  color: #7f96aa !important;
+}
+
+body[data-workbuddy-theme="yao"] .conversation-list :is([class*="_title_"], .collapsible-section-label) {
+  color: #e6eef5 !important;
+}
+
+body[data-workbuddy-theme="yao"] .conversation-list span[class*="_title_"] {
+  color: #e6eef5 !important;
+}
+
+body[data-workbuddy-theme="yao"] #root .conversation-list span[class*="_title_"] {
+  color: #e6eef5 !important;
+  -webkit-text-fill-color: #e6eef5 !important;
+}
+
+body[data-workbuddy-theme="yao"] .conversation-list [class*="_time_"] {
+  color: #748aa0 !important;
+}
+
+body[data-workbuddy-theme="yao"] #root .conversation-list [class*="_time_"] {
+  color: #748aa0 !important;
+  -webkit-text-fill-color: #748aa0 !important;
+}
+
+body[data-workbuddy-theme="yao"] .collapsible-section-header {
+  color: #dfeaf3 !important;
+  background: linear-gradient(90deg, rgba(28, 42, 62, 0.96), rgba(21, 33, 51, 0.94)) !important;
+  border: 1px solid rgba(58, 94, 128, 0.72) !important;
+  box-shadow: inset 2px 0 0 rgba(232, 200, 96, 0.58);
+}
+
+body[data-workbuddy-theme="yao"] .collapsible-section-header :is(span, svg) {
+  color: inherit !important;
+}
+
+body[data-workbuddy-theme="yao"] .wb-scene-tabs {
+  color: var(--yo-text);
+  background: rgba(15, 25, 39, 0.9);
+  border: 1px solid rgba(232, 200, 96, 0.38);
+  box-shadow: 0 10px 28px rgba(3, 7, 15, 0.38);
+  backdrop-filter: blur(14px) saturate(116%);
+}
+
+body[data-workbuddy-theme="yao"] .wb-scene-tabs__pill--active {
+  color: #1c2410 !important;
+  background: linear-gradient(135deg, #f5e2a0, #e8c860 72%, #9c7b24);
+  box-shadow: 0 4px 14px rgba(232, 200, 96, 0.32);
+}
+
+body[data-workbuddy-theme="yao"] .wb-scene-tabs__pill--active :is(span, svg) { color: #1c2410 !important; }
+
+body[data-workbuddy-theme="yao"] .wb-home-page button:not(.wb-scene-tabs__pill--active) {
+  color: #e6eef5 !important;
+  background: rgba(21, 33, 51, 0.9) !important;
+  border-color: rgba(58, 94, 128, 0.76) !important;
+}
+
+body[data-workbuddy-theme="yao"] .wb-home-page button:not(.wb-scene-tabs__pill--active):hover {
+  color: #fceec0 !important;
+  background: rgba(66, 28, 45, 0.95) !important;
+  border-color: rgba(232, 200, 96, 0.64) !important;
+}
+
+body[data-workbuddy-theme="yao"] .wb-home-composer {
+  color: var(--yo-text) !important;
+  background: linear-gradient(180deg, rgba(28, 42, 62, 0.97), rgba(15, 25, 39, 0.98)) !important;
+  border-color: transparent !important;
+  border-radius: 16px !important;
+  box-shadow: var(--yo-shadow) !important;
+}
+
+body[data-workbuddy-theme="yao"] .wb-home-composer__input-slot,
+body[data-workbuddy-theme="yao"] .wb-home-composer [class*="_content_"] {
+  color: var(--yo-text) !important;
+  background: transparent !important;
+}
+
+body[data-workbuddy-theme="yao"] .wb-home-composer :is([contenteditable="true"], textarea, input) {
+  color: var(--yo-text) !important;
+  caret-color: var(--yo-crimson-bright) !important;
+}
+
+body[data-workbuddy-theme="yao"] .wb-home-composer :is([class*="_placeholder_"], [data-placeholder]) {
+  color: var(--yo-muted) !important;
+}
+
+body[data-workbuddy-theme="yao"] .wb-home-composer :is(button, [role="button"], [role="combobox"]) {
+  color: #e6eef5 !important;
+}
+
+body[data-workbuddy-theme="yao"] :is(.growth-plan-entry, [class*="_mainArea_"]) {
+  color: var(--yo-text);
+  background:
+    linear-gradient(135deg, rgba(28, 42, 62, 0.96), rgba(15, 25, 39, 0.94)),
+    radial-gradient(circle at 95% 0%, rgba(232, 200, 96, 0.11), transparent 38%);
+  border-color: transparent;
+  box-shadow: var(--yo-shadow), inset 0 0 0 1px rgba(242, 217, 138, 0.6);
+  backdrop-filter: blur(18px) saturate(118%);
+}
+
+body[data-workbuddy-theme="yao"] [class*="_mainArea_"]:focus-within {
+  border-color: transparent;
+  box-shadow: inset 0 0 0 1px var(--yo-crimson-bright), 0 0 0 2px rgba(242, 217, 138, 0.18), 0 20px 46px rgba(3, 7, 15, 0.52);
+}
+
+body[data-workbuddy-theme="yao"] :is(.teams-main-content, .cbChat, .claw-agent-chat-pane) {
+  color: var(--yo-text);
+  background:
+    radial-gradient(circle at 86% 12%, rgba(159, 140, 240, 0.07), transparent 32%),
+    linear-gradient(180deg, rgba(15, 25, 39, 0.98), rgba(11, 18, 29, 0.98));
+}
+
+body[data-workbuddy-theme="yao"] :is(.detail-layout, .detail-sidebar, .sidebar-next-main-header, .detail-panel-container, .claw-agent-chat-topbar) {
+  color: var(--yo-text);
+  background: rgba(14, 23, 36, 0.96);
+  border-color: var(--yo-border);
+}
+
+body[data-workbuddy-theme="yao"] :is(.codebuddy-menu-container, [role="dialog"], [role="menu"]) {
+  color: var(--yo-text);
+  background: #1e3149;
+  border-color: #3a5e80;
+  box-shadow: var(--yo-shadow);
+  backdrop-filter: blur(18px) saturate(116%);
+}
+
+body[data-workbuddy-theme="yao"] :is(textarea, input, [contenteditable="true"]):focus-visible {
+  outline: 2px solid var(--yo-focus);
+  outline-offset: 1px;
+}
+
+body[data-workbuddy-theme="yao"] :is([role="tab"][aria-selected="true"], [aria-current="page"]) { color: var(--yo-crimson-bright); }
+body[data-workbuddy-theme="yao"] ::selection { color: #ecf3f8; background: rgba(159, 140, 240, 0.34); }
+
+@media (max-width: 1100px) {
+  body[data-workbuddy-theme="yao"] .main-content { background-position: center, 55% 45% !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-workbuddy-theme="yao"] *,
+  body[data-workbuddy-theme="yao"] *::before,
+  body[data-workbuddy-theme="yao"] *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

@@ -1,0 +1,326 @@
+/* 小乔 · 糖果物语 — WorkBuddy immersive theme */
+body[data-workbuddy-theme="xiaoqiao"] {
+  color-scheme: light;
+  --xq-canvas: #fff3f8;
+  --xq-surface: rgba(255, 255, 255, 0.92);
+  --xq-raised: rgba(255, 255, 255, 0.96);
+  --xq-input: rgba(255, 250, 252, 0.94);
+  --xq-text: #502638;
+  --xq-muted: #96707e;
+  --xq-crimson: #ff6fa5;
+  --xq-crimson-bright: #ff8fb8;
+  --xq-teal: #4fb8e8;
+  --xq-border: #efbbce;
+  --xq-focus: #ff8fb8;
+  --xq-shadow: 0 18px 44px rgba(214, 90, 140, 0.5);
+
+  --vscode-foreground: var(--xq-text);
+  --vscode-descriptionForeground: var(--xq-muted);
+  --vscode-disabledForeground: rgba(150, 112, 126, 0.5);
+  --vscode-icon-foreground: #b05a78;
+  --vscode-focusBorder: var(--xq-focus);
+  --vscode-errorForeground: #d63a50;
+  --vscode-textLink-foreground: var(--xq-teal);
+  --vscode-textLink-activeForeground: #7fcdee;
+  --vscode-textPreformat-foreground: #4e2436;
+  --vscode-textPreformat-background: #fff5f9;
+  --vscode-textCodeBlock-background: #fff0f6;
+  --vscode-textBlockQuote-background: rgba(255, 255, 255, 0.94);
+  --vscode-textBlockQuote-border: var(--xq-crimson);
+
+  --vscode-editor-background: rgba(22, 10, 16, 0.94);
+  --vscode-editor-foreground: #4e2436;
+  --vscode-editorWidget-background: #ffffff;
+  --vscode-editorWidget-foreground: var(--xq-text);
+  --vscode-editorWidget-border: var(--xq-border);
+  --vscode-editorHoverWidget-background: #ffffff;
+  --vscode-editorHoverWidget-foreground: var(--xq-text);
+  --vscode-editorHoverWidget-border: var(--xq-border);
+  --vscode-editor-selectionBackground: rgba(79, 184, 232, 0.3);
+  --vscode-editor-inactiveSelectionBackground: rgba(79, 184, 232, 0.16);
+  --vscode-editorCursor-foreground: var(--xq-crimson-bright);
+
+  --vscode-input-background: var(--xq-input);
+  --vscode-input-foreground: var(--xq-text);
+  --vscode-input-border: #e3a5be;
+  --vscode-input-placeholderForeground: #a98795;
+  --vscode-inputOption-activeBorder: var(--xq-crimson);
+  --vscode-inputOption-activeBackground: rgba(255, 111, 165, 0.16);
+  --vscode-inputOption-activeForeground: #a61c57;
+
+  --vscode-button-foreground: #ffffff;
+  --vscode-button-background: var(--xq-crimson);
+  --vscode-button-hoverBackground: #ff7dae;
+  --vscode-button-border: rgba(255, 168, 200, 0.22);
+  --vscode-button-secondaryForeground: #5e3042;
+  --vscode-button-secondaryBackground: #ffe3ee;
+  --vscode-button-secondaryHoverBackground: #ffd4e5;
+
+  --vscode-list-activeSelectionBackground: rgba(255, 111, 165, 0.2);
+  --vscode-list-activeSelectionForeground: #a61c57;
+  --vscode-list-inactiveSelectionBackground: rgba(79, 184, 232, 0.12);
+  --vscode-list-hoverBackground: rgba(79, 184, 232, 0.1);
+  --vscode-list-focusOutline: var(--xq-crimson);
+  --vscode-list-highlightForeground: var(--xq-teal);
+  --vscode-tree-indentGuidesStroke: #f0c6d4;
+
+  --vscode-menu-background: #ffffff;
+  --vscode-menu-foreground: var(--xq-text);
+  --vscode-menu-border: #e3a5be;
+  --vscode-menu-selectionBackground: rgba(255, 111, 165, 0.2);
+  --vscode-menu-selectionForeground: #a61c57;
+  --vscode-menu-separatorBackground: #f6ccdd;
+  --vscode-dropdown-background: #ffffff;
+  --vscode-dropdown-listBackground: #ffffff;
+  --vscode-dropdown-foreground: var(--xq-text);
+  --vscode-dropdown-border: #e3a5be;
+  --vscode-widget-shadow: rgba(214, 90, 140, 0.6);
+  --vscode-widget-border: #e3a5be;
+  --vscode-toolbar-hoverBackground: rgba(255, 111, 165, 0.15);
+  --vscode-toolbar-activeBackground: rgba(255, 111, 165, 0.24);
+
+  --vscode-sideBar-background: rgba(255, 235, 243, 0.96);
+  --vscode-sideBar-foreground: var(--xq-text);
+  --vscode-sideBar-border: #f4cbd9;
+  --vscode-sideBarTitle-foreground: var(--xq-crimson-bright);
+  --vscode-panel-background: rgba(255, 240, 246, 0.96);
+  --vscode-panel-border: #efbbce;
+  --vscode-panelTitle-activeForeground: var(--xq-crimson-bright);
+  --vscode-panelTitle-inactiveForeground: var(--xq-muted);
+  --vscode-tab-activeBackground: #ffffff;
+  --vscode-tab-activeForeground: #a61c57;
+  --vscode-tab-activeBorderTop: var(--xq-crimson);
+  --vscode-tab-inactiveBackground: #ffeff5;
+  --vscode-tab-inactiveForeground: var(--xq-muted);
+  --vscode-titleBar-activeBackground: #ffe9f2;
+  --vscode-titleBar-activeForeground: var(--xq-text);
+
+  --vscode-badge-background: var(--xq-crimson);
+  --vscode-badge-foreground: #ffffff;
+  --vscode-progressBar-background: var(--xq-teal);
+  --vscode-charts-blue: #4fb8e8;
+  --vscode-charts-purple: #b07ae8;
+  --vscode-charts-red: #ff5a6e;
+  --vscode-charts-green: #3fbf8f;
+  --vscode-charts-yellow: #f2b84b;
+
+  --vscode-diffEditor-insertedTextBackground: rgba(63, 191, 143, 0.22);
+  --vscode-diffEditor-removedTextBackground: rgba(255, 90, 110, 0.2);
+  --vscode-diffEditor-insertedLineBackground: rgba(63, 191, 143, 0.12);
+  --vscode-diffEditor-removedLineBackground: rgba(255, 90, 110, 0.11);
+
+  --vscode-terminal-background: #fff3f8;
+  --vscode-terminal-foreground: #f5e5ec;
+  --vscode-terminal-selectionBackground: rgba(79, 184, 232, 0.3);
+  --vscode-terminalCursor-foreground: var(--xq-crimson-bright);
+  --vscode-terminal-ansiBlue: #7fb8f0;
+  --vscode-terminal-ansiMagenta: #d19af0;
+  --vscode-terminal-ansiGreen: #3fbf8f;
+  --vscode-terminal-ansiYellow: #f2b84b;
+  --vscode-terminal-ansiRed: #ff7a8a;
+
+  --vscode-scrollbar-shadow: rgba(214, 90, 140, 0.24);
+  --vscode-scrollbarSlider-background: rgba(255, 111, 165, 0.22);
+  --vscode-scrollbarSlider-hoverBackground: rgba(255, 111, 165, 0.38);
+  --vscode-scrollbarSlider-activeBackground: rgba(79, 184, 232, 0.5);
+
+  color: var(--xq-text);
+  background: var(--xq-canvas);
+  font-family: "HarmonyOS Sans SC", "OPPO Sans", "PingFang SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body[data-workbuddy-theme="xiaoqiao"] #root { background: transparent; }
+
+body[data-workbuddy-theme="xiaoqiao"] .conversation-list {
+  color: var(--xq-text);
+  background:
+    radial-gradient(circle at 18% 0%, rgba(79, 184, 232, 0.1), transparent 32%),
+    linear-gradient(180deg, rgba(255, 238, 245, 0.98), rgba(255, 243, 248, 0.97));
+  border-right: 1px solid #f0c6d4;
+  box-shadow: 12px 0 34px rgba(214, 90, 140, 0.3);
+}
+
+body[data-workbuddy-theme="xiaoqiao"] .main-content {
+  color: var(--xq-text);
+  background-image:
+    linear-gradient(90deg, rgba(255, 240, 246, 0.97) 0%, rgba(255, 238, 245, 0.88) 37%, rgba(255, 240, 246, 0.24) 66%, rgba(255, 240, 246, 0.05) 100%),
+    url("__WORKBUDDY_THEME_ART__") !important;
+  background-position: center, 45% 42% !important;
+  background-size: cover, cover !important;
+  background-repeat: no-repeat !important;
+  background-color: var(--xq-canvas) !important;
+}
+
+body[data-workbuddy-theme="xiaoqiao"] .conversation-list-tab-button.active {
+  color: #a61c57 !important;
+  background: linear-gradient(90deg, rgba(255, 111, 165, 0.21), rgba(79, 184, 232, 0.08));
+  box-shadow: inset 3px 0 0 var(--xq-crimson);
+}
+
+body[data-workbuddy-theme="xiaoqiao"] .conversation-list-tab-button:hover {
+  color: #b02460 !important;
+  background: rgba(79, 184, 232, 0.1);
+}
+
+body[data-workbuddy-theme="xiaoqiao"] .conversation-list :is(button, [role="button"]) {
+  color: #5e3042 !important;
+}
+
+body[data-workbuddy-theme="xiaoqiao"] .conversation-list :is(button, [role="button"]) :is(span, svg) {
+  color: inherit !important;
+}
+
+body[data-workbuddy-theme="xiaoqiao"] .conversation-list-tab-button.active :is(span, svg) {
+  color: #a61c57 !important;
+}
+
+body[data-workbuddy-theme="xiaoqiao"] :is(.logo-workbuddy-title, .conversation-list-version-badge, .conversation-list-tab-button-sub, .conversation-section-label-text) {
+  color: #8a6472 !important;
+}
+
+body[data-workbuddy-theme="xiaoqiao"] .conversation-list :is([class*="_title_"], .collapsible-section-label) {
+  color: #5a2c3e !important;
+}
+
+body[data-workbuddy-theme="xiaoqiao"] .conversation-list span[class*="_title_"] {
+  color: #5a2c3e !important;
+}
+
+body[data-workbuddy-theme="xiaoqiao"] #root .conversation-list span[class*="_title_"] {
+  color: #5a2c3e !important;
+  -webkit-text-fill-color: #5a2c3e !important;
+}
+
+body[data-workbuddy-theme="xiaoqiao"] .conversation-list [class*="_time_"] {
+  color: #93707c !important;
+}
+
+body[data-workbuddy-theme="xiaoqiao"] #root .conversation-list [class*="_time_"] {
+  color: #93707c !important;
+  -webkit-text-fill-color: #93707c !important;
+}
+
+body[data-workbuddy-theme="xiaoqiao"] .collapsible-section-header {
+  color: #5e3042 !important;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.96), rgba(255, 250, 252, 0.94)) !important;
+  border: 1px solid rgba(227, 165, 190, 0.72) !important;
+  box-shadow: inset 2px 0 0 rgba(255, 111, 165, 0.58);
+}
+
+body[data-workbuddy-theme="xiaoqiao"] .collapsible-section-header :is(span, svg) {
+  color: inherit !important;
+}
+
+body[data-workbuddy-theme="xiaoqiao"] .wb-scene-tabs {
+  color: var(--xq-text);
+  background: rgba(255, 238, 245, 0.9);
+  border: 1px solid rgba(255, 111, 165, 0.38);
+  box-shadow: 0 10px 28px rgba(214, 90, 140, 0.38);
+  backdrop-filter: blur(14px) saturate(116%);
+}
+
+body[data-workbuddy-theme="xiaoqiao"] .wb-scene-tabs__pill--active {
+  color: #ffffff !important;
+  background: linear-gradient(135deg, #ffa8c8, #ff6fa5 72%, #d1477f);
+  box-shadow: 0 4px 14px rgba(255, 111, 165, 0.32);
+}
+
+body[data-workbuddy-theme="xiaoqiao"] .wb-scene-tabs__pill--active :is(span, svg) { color: #ffffff !important; }
+
+body[data-workbuddy-theme="xiaoqiao"] .wb-home-page button:not(.wb-scene-tabs__pill--active) {
+  color: #5a2c3e !important;
+  background: rgba(255, 250, 252, 0.9) !important;
+  border-color: rgba(227, 165, 190, 0.76) !important;
+}
+
+body[data-workbuddy-theme="xiaoqiao"] .wb-home-page button:not(.wb-scene-tabs__pill--active):hover {
+  color: #a61c57 !important;
+  background: rgba(255, 212, 229, 0.95) !important;
+  border-color: rgba(255, 111, 165, 0.64) !important;
+}
+
+body[data-workbuddy-theme="xiaoqiao"] .wb-home-composer {
+  color: var(--xq-text) !important;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.97), rgba(255, 238, 245, 0.98)) !important;
+  border-color: transparent !important;
+  border-radius: 16px !important;
+  box-shadow: var(--xq-shadow) !important;
+}
+
+body[data-workbuddy-theme="xiaoqiao"] .wb-home-composer__input-slot,
+body[data-workbuddy-theme="xiaoqiao"] .wb-home-composer [class*="_content_"] {
+  color: var(--xq-text) !important;
+  background: transparent !important;
+}
+
+body[data-workbuddy-theme="xiaoqiao"] .wb-home-composer :is([contenteditable="true"], textarea, input) {
+  color: var(--xq-text) !important;
+  caret-color: var(--xq-crimson-bright) !important;
+}
+
+body[data-workbuddy-theme="xiaoqiao"] .wb-home-composer :is([class*="_placeholder_"], [data-placeholder]) {
+  color: var(--xq-muted) !important;
+}
+
+body[data-workbuddy-theme="xiaoqiao"] .wb-home-composer :is(button, [role="button"], [role="combobox"]) {
+  color: #5a2c3e !important;
+}
+
+body[data-workbuddy-theme="xiaoqiao"] :is(.growth-plan-entry, [class*="_mainArea_"]) {
+  color: var(--xq-text);
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.96), rgba(255, 238, 245, 0.94)),
+    radial-gradient(circle at 95% 0%, rgba(255, 111, 165, 0.11), transparent 38%);
+  border-color: transparent;
+  box-shadow: var(--xq-shadow), inset 0 0 0 1px rgba(255, 143, 184, 0.6);
+  backdrop-filter: blur(18px) saturate(118%);
+}
+
+body[data-workbuddy-theme="xiaoqiao"] [class*="_mainArea_"]:focus-within {
+  border-color: transparent;
+  box-shadow: inset 0 0 0 1px var(--xq-crimson-bright), 0 0 0 2px rgba(255, 143, 184, 0.18), 0 20px 46px rgba(214, 90, 140, 0.52);
+}
+
+body[data-workbuddy-theme="xiaoqiao"] :is(.teams-main-content, .cbChat, .claw-agent-chat-pane) {
+  color: var(--xq-text);
+  background:
+    radial-gradient(circle at 86% 12%, rgba(79, 184, 232, 0.07), transparent 32%),
+    linear-gradient(180deg, rgba(255, 238, 245, 0.98), rgba(255, 243, 248, 0.98));
+}
+
+body[data-workbuddy-theme="xiaoqiao"] :is(.detail-layout, .detail-sidebar, .sidebar-next-main-header, .detail-panel-container, .claw-agent-chat-topbar) {
+  color: var(--xq-text);
+  background: rgba(255, 240, 246, 0.96);
+  border-color: var(--xq-border);
+}
+
+body[data-workbuddy-theme="xiaoqiao"] :is(.codebuddy-menu-container, [role="dialog"], [role="menu"]) {
+  color: var(--xq-text);
+  background: #ffffff;
+  border-color: #e3a5be;
+  box-shadow: var(--xq-shadow);
+  backdrop-filter: blur(18px) saturate(116%);
+}
+
+body[data-workbuddy-theme="xiaoqiao"] :is(textarea, input, [contenteditable="true"]):focus-visible {
+  outline: 2px solid var(--xq-focus);
+  outline-offset: 1px;
+}
+
+body[data-workbuddy-theme="xiaoqiao"] :is([role="tab"][aria-selected="true"], [aria-current="page"]) { color: var(--xq-crimson-bright); }
+body[data-workbuddy-theme="xiaoqiao"] ::selection { color: #502638; background: rgba(79, 184, 232, 0.34); }
+
+@media (max-width: 1100px) {
+  body[data-workbuddy-theme="xiaoqiao"] .main-content { background-position: center, 50% 42% !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-workbuddy-theme="xiaoqiao"] *,
+  body[data-workbuddy-theme="xiaoqiao"] *::before,
+  body[data-workbuddy-theme="xiaoqiao"] *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
