@@ -1,0 +1,77 @@
+{
+  "name": "workbuddy-theme-manager",
+  "version": "0.1.0",
+  "description": "A visual, cross-platform theme manager for the WorkBuddy Electron desktop app.",
+  "author": "comeonzhj",
+  "license": "MIT",
+  "homepage": "https://github.com/comeonzhj/WorkBuddy-theme-skill",
+  "type": "module",
+  "main": "src/main/main.mjs",
+  "scripts": {
+    "prepare:assets": "node scripts/prepare-assets.mjs",
+    "start": "npm run prepare:assets && electron .",
+    "test": "node --test test/*.test.mjs",
+    "pack": "npm run prepare:assets && electron-builder --dir --publish never",
+    "dist": "npm run prepare:assets && electron-builder --publish never",
+    "dist:mac": "npm run prepare:assets && electron-builder --mac --publish never",
+    "dist:win": "npm run prepare:assets && electron-builder --win --publish never",
+    "notarize:dmg": "node scripts/notarize-dmg.mjs"
+  },
+  "dependencies": {
+    "adm-zip": "0.6.0"
+  },
+  "devDependencies": {
+    "electron": "43.1.1",
+    "electron-builder": "26.15.3"
+  },
+  "build": {
+    "appId": "ai.workbuddy.theme-manager",
+    "productName": "WorkBuddy Theme Manager",
+    "asar": true,
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "build/themes",
+        "to": "themes"
+      }
+    ],
+    "afterAllArtifactBuild": "scripts/notarize-dmg.mjs",
+    "mac": {
+      "target": ["dmg", "zip"],
+      "category": "public.app-category.utilities",
+      "icon": "build/icon.png",
+      "hardenedRuntime": true,
+      "notarize": true,
+      "entitlements": "config/entitlements.mac.plist",
+      "entitlementsInherit": "config/entitlements.mac.plist"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        },
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "WorkBuddy Theme Manager"
+    },
+    "artifactName": "${productName}-${version}-${os}-${arch}.${ext}"
+  }
+}

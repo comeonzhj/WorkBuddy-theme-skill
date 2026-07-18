@@ -1,0 +1,326 @@
+/* 阿轲 · 绯青之刃 — WorkBuddy immersive theme */
+body[data-workbuddy-theme="a-ke"] {
+  color-scheme: dark;
+  --ak-canvas: #160a10;
+  --ak-surface: rgba(30, 14, 22, 0.92);
+  --ak-raised: rgba(44, 19, 32, 0.96);
+  --ak-input: rgba(38, 16, 27, 0.94);
+  --ak-text: #f8e9e4;
+  --ak-muted: #b08e96;
+  --ak-crimson: #e8394f;
+  --ak-crimson-bright: #ff6b7e;
+  --ak-teal: #3fd9c6;
+  --ak-border: #5c2e3c;
+  --ak-focus: #ff6b7e;
+  --ak-shadow: 0 18px 44px rgba(10, 0, 6, 0.5);
+
+  --vscode-foreground: var(--ak-text);
+  --vscode-descriptionForeground: var(--ak-muted);
+  --vscode-disabledForeground: rgba(176, 142, 150, 0.5);
+  --vscode-icon-foreground: #e2c4cb;
+  --vscode-focusBorder: var(--ak-focus);
+  --vscode-errorForeground: #ff7a70;
+  --vscode-textLink-foreground: var(--ak-teal);
+  --vscode-textLink-activeForeground: #8ff0e2;
+  --vscode-textPreformat-foreground: #f6ede9;
+  --vscode-textPreformat-background: #200d17;
+  --vscode-textCodeBlock-background: #180811;
+  --vscode-textBlockQuote-background: rgba(44, 19, 32, 0.94);
+  --vscode-textBlockQuote-border: var(--ak-crimson);
+
+  --vscode-editor-background: rgba(22, 10, 16, 0.94);
+  --vscode-editor-foreground: #f6ede9;
+  --vscode-editorWidget-background: #321624;
+  --vscode-editorWidget-foreground: var(--ak-text);
+  --vscode-editorWidget-border: var(--ak-border);
+  --vscode-editorHoverWidget-background: #321624;
+  --vscode-editorHoverWidget-foreground: var(--ak-text);
+  --vscode-editorHoverWidget-border: var(--ak-border);
+  --vscode-editor-selectionBackground: rgba(63, 217, 198, 0.3);
+  --vscode-editor-inactiveSelectionBackground: rgba(63, 217, 198, 0.16);
+  --vscode-editorCursor-foreground: var(--ak-crimson-bright);
+
+  --vscode-input-background: var(--ak-input);
+  --vscode-input-foreground: var(--ak-text);
+  --vscode-input-border: #6e3a4a;
+  --vscode-input-placeholderForeground: #a67f89;
+  --vscode-inputOption-activeBorder: var(--ak-crimson);
+  --vscode-inputOption-activeBackground: rgba(232, 57, 79, 0.16);
+  --vscode-inputOption-activeForeground: #ffd0d7;
+
+  --vscode-button-foreground: #1a0a10;
+  --vscode-button-background: var(--ak-crimson);
+  --vscode-button-hoverBackground: #f25168;
+  --vscode-button-border: rgba(255, 160, 172, 0.22);
+  --vscode-button-secondaryForeground: #f0dde1;
+  --vscode-button-secondaryBackground: #421c2d;
+  --vscode-button-secondaryHoverBackground: #552438;
+
+  --vscode-list-activeSelectionBackground: rgba(232, 57, 79, 0.2);
+  --vscode-list-activeSelectionForeground: #ffd6db;
+  --vscode-list-inactiveSelectionBackground: rgba(63, 217, 198, 0.12);
+  --vscode-list-hoverBackground: rgba(63, 217, 198, 0.1);
+  --vscode-list-focusOutline: var(--ak-crimson);
+  --vscode-list-highlightForeground: var(--ak-teal);
+  --vscode-tree-indentGuidesStroke: #542836;
+
+  --vscode-menu-background: #321624;
+  --vscode-menu-foreground: var(--ak-text);
+  --vscode-menu-border: #6e3a4a;
+  --vscode-menu-selectionBackground: rgba(232, 57, 79, 0.2);
+  --vscode-menu-selectionForeground: #ffd6db;
+  --vscode-menu-separatorBackground: #4a2433;
+  --vscode-dropdown-background: #2c1320;
+  --vscode-dropdown-listBackground: #321624;
+  --vscode-dropdown-foreground: var(--ak-text);
+  --vscode-dropdown-border: #6e3a4a;
+  --vscode-widget-shadow: rgba(10, 0, 6, 0.6);
+  --vscode-widget-border: #6e3a4a;
+  --vscode-toolbar-hoverBackground: rgba(232, 57, 79, 0.15);
+  --vscode-toolbar-activeBackground: rgba(232, 57, 79, 0.24);
+
+  --vscode-sideBar-background: rgba(24, 11, 18, 0.96);
+  --vscode-sideBar-foreground: var(--ak-text);
+  --vscode-sideBar-border: #4c2434;
+  --vscode-sideBarTitle-foreground: var(--ak-crimson-bright);
+  --vscode-panel-background: rgba(26, 12, 20, 0.96);
+  --vscode-panel-border: #5c2e3c;
+  --vscode-panelTitle-activeForeground: var(--ak-crimson-bright);
+  --vscode-panelTitle-inactiveForeground: var(--ak-muted);
+  --vscode-tab-activeBackground: #321624;
+  --vscode-tab-activeForeground: #ffd6db;
+  --vscode-tab-activeBorderTop: var(--ak-crimson);
+  --vscode-tab-inactiveBackground: #241019;
+  --vscode-tab-inactiveForeground: var(--ak-muted);
+  --vscode-titleBar-activeBackground: #1e0d16;
+  --vscode-titleBar-activeForeground: var(--ak-text);
+
+  --vscode-badge-background: var(--ak-crimson);
+  --vscode-badge-foreground: #1a0a10;
+  --vscode-progressBar-background: var(--ak-teal);
+  --vscode-charts-blue: #5b8fe0;
+  --vscode-charts-purple: #b07ae8;
+  --vscode-charts-red: #ff5a5a;
+  --vscode-charts-green: #4fc99a;
+  --vscode-charts-yellow: #e8c05a;
+
+  --vscode-diffEditor-insertedTextBackground: rgba(79, 201, 154, 0.22);
+  --vscode-diffEditor-removedTextBackground: rgba(255, 90, 90, 0.2);
+  --vscode-diffEditor-insertedLineBackground: rgba(79, 201, 154, 0.12);
+  --vscode-diffEditor-removedLineBackground: rgba(255, 90, 90, 0.11);
+
+  --vscode-terminal-background: #160a10;
+  --vscode-terminal-foreground: #f2e0db;
+  --vscode-terminal-selectionBackground: rgba(63, 217, 198, 0.3);
+  --vscode-terminalCursor-foreground: var(--ak-crimson-bright);
+  --vscode-terminal-ansiBlue: #6a9fe8;
+  --vscode-terminal-ansiMagenta: #d183f0;
+  --vscode-terminal-ansiGreen: #4fc99a;
+  --vscode-terminal-ansiYellow: #e8c05a;
+  --vscode-terminal-ansiRed: #ff6b6b;
+
+  --vscode-scrollbar-shadow: rgba(8, 0, 5, 0.24);
+  --vscode-scrollbarSlider-background: rgba(232, 57, 79, 0.22);
+  --vscode-scrollbarSlider-hoverBackground: rgba(232, 57, 79, 0.38);
+  --vscode-scrollbarSlider-activeBackground: rgba(63, 217, 198, 0.5);
+
+  color: var(--ak-text);
+  background: var(--ak-canvas);
+  font-family: "HarmonyOS Sans SC", "OPPO Sans", "PingFang SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body[data-workbuddy-theme="a-ke"] #root { background: transparent; }
+
+body[data-workbuddy-theme="a-ke"] .conversation-list {
+  color: var(--ak-text);
+  background:
+    radial-gradient(circle at 18% 0%, rgba(63, 217, 198, 0.1), transparent 32%),
+    linear-gradient(180deg, rgba(28, 13, 21, 0.98), rgba(18, 8, 14, 0.97));
+  border-right: 1px solid #542836;
+  box-shadow: 12px 0 34px rgba(10, 0, 6, 0.3);
+}
+
+body[data-workbuddy-theme="a-ke"] .main-content {
+  color: var(--ak-text);
+  background-image:
+    linear-gradient(90deg, rgba(18, 7, 13, 0.97) 0%, rgba(24, 10, 18, 0.88) 37%, rgba(20, 8, 16, 0.24) 66%, rgba(20, 8, 16, 0.05) 100%),
+    url("__WORKBUDDY_THEME_ART__") !important;
+  background-position: center, 62% 42% !important;
+  background-size: cover, cover !important;
+  background-repeat: no-repeat !important;
+  background-color: var(--ak-canvas) !important;
+}
+
+body[data-workbuddy-theme="a-ke"] .conversation-list-tab-button.active {
+  color: #ffd6db !important;
+  background: linear-gradient(90deg, rgba(232, 57, 79, 0.21), rgba(63, 217, 198, 0.08));
+  box-shadow: inset 3px 0 0 var(--ak-crimson);
+}
+
+body[data-workbuddy-theme="a-ke"] .conversation-list-tab-button:hover {
+  color: #ffc4cc !important;
+  background: rgba(63, 217, 198, 0.1);
+}
+
+body[data-workbuddy-theme="a-ke"] .conversation-list :is(button, [role="button"]) {
+  color: #f0dde1 !important;
+}
+
+body[data-workbuddy-theme="a-ke"] .conversation-list :is(button, [role="button"]) :is(span, svg) {
+  color: inherit !important;
+}
+
+body[data-workbuddy-theme="a-ke"] .conversation-list-tab-button.active :is(span, svg) {
+  color: #ffd6db !important;
+}
+
+body[data-workbuddy-theme="a-ke"] :is(.logo-workbuddy-title, .conversation-list-version-badge, .conversation-list-tab-button-sub, .conversation-section-label-text) {
+  color: #9a707c !important;
+}
+
+body[data-workbuddy-theme="a-ke"] .conversation-list :is([class*="_title_"], .collapsible-section-label) {
+  color: #f2e0e4 !important;
+}
+
+body[data-workbuddy-theme="a-ke"] .conversation-list span[class*="_title_"] {
+  color: #f2e0e4 !important;
+}
+
+body[data-workbuddy-theme="a-ke"] #root .conversation-list span[class*="_title_"] {
+  color: #f2e0e4 !important;
+  -webkit-text-fill-color: #f2e0e4 !important;
+}
+
+body[data-workbuddy-theme="a-ke"] .conversation-list [class*="_time_"] {
+  color: #8c6570 !important;
+}
+
+body[data-workbuddy-theme="a-ke"] #root .conversation-list [class*="_time_"] {
+  color: #8c6570 !important;
+  -webkit-text-fill-color: #8c6570 !important;
+}
+
+body[data-workbuddy-theme="a-ke"] .collapsible-section-header {
+  color: #f0dde1 !important;
+  background: linear-gradient(90deg, rgba(50, 22, 36, 0.96), rgba(38, 16, 27, 0.94)) !important;
+  border: 1px solid rgba(110, 58, 74, 0.72) !important;
+  box-shadow: inset 2px 0 0 rgba(232, 57, 79, 0.58);
+}
+
+body[data-workbuddy-theme="a-ke"] .collapsible-section-header :is(span, svg) {
+  color: inherit !important;
+}
+
+body[data-workbuddy-theme="a-ke"] .wb-scene-tabs {
+  color: var(--ak-text);
+  background: rgba(28, 13, 21, 0.9);
+  border: 1px solid rgba(232, 57, 79, 0.38);
+  box-shadow: 0 10px 28px rgba(10, 0, 6, 0.38);
+  backdrop-filter: blur(14px) saturate(116%);
+}
+
+body[data-workbuddy-theme="a-ke"] .wb-scene-tabs__pill--active {
+  color: #1a0a10 !important;
+  background: linear-gradient(135deg, #ff8d9d, #e8394f 72%, #a01e31);
+  box-shadow: 0 4px 14px rgba(232, 57, 79, 0.32);
+}
+
+body[data-workbuddy-theme="a-ke"] .wb-scene-tabs__pill--active :is(span, svg) { color: #1a0a10 !important; }
+
+body[data-workbuddy-theme="a-ke"] .wb-home-page button:not(.wb-scene-tabs__pill--active) {
+  color: #f2e0e4 !important;
+  background: rgba(38, 16, 27, 0.9) !important;
+  border-color: rgba(110, 58, 74, 0.76) !important;
+}
+
+body[data-workbuddy-theme="a-ke"] .wb-home-page button:not(.wb-scene-tabs__pill--active):hover {
+  color: #ffd6db !important;
+  background: rgba(66, 28, 45, 0.95) !important;
+  border-color: rgba(232, 57, 79, 0.64) !important;
+}
+
+body[data-workbuddy-theme="a-ke"] .wb-home-composer {
+  color: var(--ak-text) !important;
+  background: linear-gradient(180deg, rgba(50, 22, 36, 0.97), rgba(28, 13, 21, 0.98)) !important;
+  border-color: transparent !important;
+  border-radius: 16px !important;
+  box-shadow: var(--ak-shadow) !important;
+}
+
+body[data-workbuddy-theme="a-ke"] .wb-home-composer__input-slot,
+body[data-workbuddy-theme="a-ke"] .wb-home-composer [class*="_content_"] {
+  color: var(--ak-text) !important;
+  background: transparent !important;
+}
+
+body[data-workbuddy-theme="a-ke"] .wb-home-composer :is([contenteditable="true"], textarea, input) {
+  color: var(--ak-text) !important;
+  caret-color: var(--ak-crimson-bright) !important;
+}
+
+body[data-workbuddy-theme="a-ke"] .wb-home-composer :is([class*="_placeholder_"], [data-placeholder]) {
+  color: var(--ak-muted) !important;
+}
+
+body[data-workbuddy-theme="a-ke"] .wb-home-composer :is(button, [role="button"], [role="combobox"]) {
+  color: #f2e0e4 !important;
+}
+
+body[data-workbuddy-theme="a-ke"] :is(.growth-plan-entry, [class*="_mainArea_"]) {
+  color: var(--ak-text);
+  background:
+    linear-gradient(135deg, rgba(50, 22, 36, 0.96), rgba(28, 13, 21, 0.94)),
+    radial-gradient(circle at 95% 0%, rgba(232, 57, 79, 0.11), transparent 38%);
+  border-color: transparent;
+  box-shadow: var(--ak-shadow), inset 0 0 0 1px rgba(255, 107, 126, 0.6);
+  backdrop-filter: blur(18px) saturate(118%);
+}
+
+body[data-workbuddy-theme="a-ke"] [class*="_mainArea_"]:focus-within {
+  border-color: transparent;
+  box-shadow: inset 0 0 0 1px var(--ak-crimson-bright), 0 0 0 2px rgba(255, 107, 126, 0.18), 0 20px 46px rgba(10, 0, 6, 0.52);
+}
+
+body[data-workbuddy-theme="a-ke"] :is(.teams-main-content, .cbChat, .claw-agent-chat-pane) {
+  color: var(--ak-text);
+  background:
+    radial-gradient(circle at 86% 12%, rgba(63, 217, 198, 0.07), transparent 32%),
+    linear-gradient(180deg, rgba(28, 13, 21, 0.98), rgba(18, 8, 14, 0.98));
+}
+
+body[data-workbuddy-theme="a-ke"] :is(.detail-layout, .detail-sidebar, .sidebar-next-main-header, .detail-panel-container, .claw-agent-chat-topbar) {
+  color: var(--ak-text);
+  background: rgba(26, 12, 20, 0.96);
+  border-color: var(--ak-border);
+}
+
+body[data-workbuddy-theme="a-ke"] :is(.codebuddy-menu-container, [role="dialog"], [role="menu"]) {
+  color: var(--ak-text);
+  background: #321624;
+  border-color: #6e3a4a;
+  box-shadow: var(--ak-shadow);
+  backdrop-filter: blur(18px) saturate(116%);
+}
+
+body[data-workbuddy-theme="a-ke"] :is(textarea, input, [contenteditable="true"]):focus-visible {
+  outline: 2px solid var(--ak-focus);
+  outline-offset: 1px;
+}
+
+body[data-workbuddy-theme="a-ke"] :is([role="tab"][aria-selected="true"], [aria-current="page"]) { color: var(--ak-crimson-bright); }
+body[data-workbuddy-theme="a-ke"] ::selection { color: #f8e9e4; background: rgba(63, 217, 198, 0.34); }
+
+@media (max-width: 1100px) {
+  body[data-workbuddy-theme="a-ke"] .main-content { background-position: center, 66% 42% !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-workbuddy-theme="a-ke"] *,
+  body[data-workbuddy-theme="a-ke"] *::before,
+  body[data-workbuddy-theme="a-ke"] *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

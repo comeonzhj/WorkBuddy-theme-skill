@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "fushu",
+  "displayName": "负鼠 · 子夜窗语",
+  "description": "安静的午夜蓝负鼠主题，以窗边月光蓝为主色，点缀温暖琥珀高光。",
+  "version": "0.1.0",
+  "mode": "dark",
+  "css": "theme.css",
+  "art": "theme-art.webp",
+  "testedWorkBuddy": [],
+  "design": {
+    "layoutMode": "native-immersive",
+    "backgroundScope": "workspace",
+    "decorDensity": "rich",
+    "modeReason": "The photo is a low-key blue-hour interior; a midnight-blue canvas matches its quiet mood while amber echoes the distant lights.",
+    "artFocalPoint": "75% 55%",
+    "textSafeRegion": "left 55%",
+    "allowedChanges": [
+      "semantic colors",
+      "home and workspace artwork",
+      "surface materials",
+      "borders",
+      "shadows",
+      "interaction states",
+      "non-interactive decoration"
+    ],
+    "preserve": [
+      "native geometry",
+      "native controls",
+      "native visibility",
+      "native hit targets",
+      "native routes",
+      "user data"
+    ],
+    "verificationViewports": [
+      "1600x874",
+      "980x760"
+    ]
+  },
+  "hero": "负鼠",
+  "palette": {
+    "canvas": "#0a1220",
+    "surface": "#0d1626",
+    "raised": "#1c2e49",
+    "input": "#142233",
+    "text": "#eaf2fc",
+    "muted": "#93a9c2",
+    "accent": "#6fa8ff",
+    "secondary": "#e8c26a",
+    "border": "#2d4c6e",
+    "focus": "#8fbeff",
+    "success": "#5fc9a0",
+    "warning": "#e8c26a",
+    "danger": "#ff7a70",
+    "terminalBackground": "#0a1220",
+    "terminalForeground": "#e3edf8"
+  },
+  "noEmbedArt": true
+}

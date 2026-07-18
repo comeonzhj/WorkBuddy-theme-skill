@@ -13,7 +13,16 @@
 
 # Local tooling
 node_modules/
+theme-manager/build/
+theme-manager/dist/
+theme-manager/src/renderer/icon.png
 .env
 .env.*
 !.env.example
 
+# Signing and notarization credentials must never enter the repository.
+*.p12
+*.pfx
+*.cer
+*.provisionprofile
+AuthKey_*.p8

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "xiaoqiao",
+  "displayName": "小乔 · 糖果物语",
+  "description": "以小乔主视觉打造的明亮糖果主题，搭配草莓奶油画布、糖果粉与天空蓝。",
+  "version": "0.1.0",
+  "mode": "light",
+  "css": "theme.css",
+  "art": "theme-art.webp",
+  "testedWorkBuddy": [],
+  "design": {
+    "layoutMode": "native-immersive",
+    "backgroundScope": "workspace",
+    "decorDensity": "rich",
+    "modeReason": "The artwork is a high-key pastel candy world; a light strawberry-cream canvas matches its sweetness while deep berry text keeps everything readable.",
+    "artFocalPoint": "45% 42%",
+    "textSafeRegion": "left 42%",
+    "allowedChanges": [
+      "semantic colors",
+      "home and workspace artwork",
+      "surface materials",
+      "borders",
+      "shadows",
+      "interaction states",
+      "non-interactive decoration"
+    ],
+    "preserve": [
+      "native geometry",
+      "native controls",
+      "native visibility",
+      "native hit targets",
+      "native routes",
+      "user data"
+    ],
+    "verificationViewports": [
+      "1600x874",
+      "980x760"
+    ]
+  },
+  "hero": "小乔",
+  "palette": {
+    "canvas": "#fff3f8",
+    "surface": "#fff0f6",
+    "raised": "#ffffff",
+    "input": "#ffeff5",
+    "text": "#502638",
+    "muted": "#96707e",
+    "accent": "#ff6fa5",
+    "secondary": "#4fb8e8",
+    "border": "#efbbce",
+    "focus": "#ff8fb8",
+    "success": "#3fbf8f",
+    "warning": "#f2b84b",
+    "danger": "#ff5a6e",
+    "terminalBackground": "#fff3f8",
+    "terminalForeground": "#f5e5ec"
+  },
+  "noEmbedArt": true
+}

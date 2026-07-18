@@ -8,7 +8,7 @@
 4. Selector and token strategy
 5. QA matrix
 6. Version-update procedure
-7. Windows portability
+7. Windows adapter status
 
 ## 1. Verified application facts
 
@@ -101,8 +101,10 @@ At desktop and narrow widths require zero horizontal overflow, zero clipped cont
 5. Ask before applying/restarting.
 6. Run the full real-app matrix. Update `testedWorkBuddy` only after it passes.
 
-## 7. Windows portability
+## 7. Windows adapter status
 
-The CSS token, artwork embedding, CDP injection, validation, status, guard, and restore strategy is platform-neutral. The bundled launcher is currently implemented and verified for macOS only because it uses the macOS WorkBuddy bundle path, `plutil`, `osascript`, and `open`.
+The CSS token, artwork embedding, CDP injection, validation, status, guard, and restore strategy is platform-neutral. The legacy CLI launcher remains macOS-only because it uses the macOS WorkBuddy bundle path, `plutil`, `osascript`, and `open`.
 
-A Windows adapter must resolve the installed `WorkBuddy.exe`, read its file version, stop or reuse the existing instance, and relaunch it with `--remote-debugging-address=127.0.0.1 --remote-debugging-port=<port>`. Keep state under the user's profile and use the same renderer URL fragment, owned style id, permission gate, and restore semantics. Do not claim Windows application support until that adapter and the full QA matrix have been tested on an actual Windows WorkBuddy installation.
+Theme Manager implements a separate Windows adapter that resolves common `WorkBuddy.exe` locations or a user-selected executable, reads its file version through PowerShell, reuses a live endpoint, or uses `taskkill.exe` and relaunches WorkBuddy with `--remote-debugging-address=127.0.0.1 --remote-debugging-port=<port>` after confirmation. Manager state and imported themes live under Electron's per-user `userData` directory. The renderer match is case-insensitive so both macOS `Resources` and Windows `resources` paths work.
+
+Windows installers are built on a native Windows GitHub Actions runner. This is implementation and packaging support, not evidence of a completed real-app QA pass: before claiming a specific WorkBuddy Windows version as visually verified, run the full matrix above on that installation and add it to `testedWorkBuddy`.

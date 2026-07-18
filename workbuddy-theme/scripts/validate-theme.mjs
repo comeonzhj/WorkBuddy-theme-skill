@@ -49,7 +49,8 @@ if (css) {
   if (!css.includes(scope)) errors.push(`CSS must be scoped under ${scope}.`);
   if (manifest.art && !css.includes("__WORKBUDDY_THEME_ART__")) errors.push("Theme declares artwork but CSS has no __WORKBUDDY_THEME_ART__ placeholder.");
   if (/\@import\b/i.test(css)) errors.push("Remote or local @import rules are not allowed.");
-  if (/url\(\s*["']?(?:https?:|data:text\/html|javascript:)/i.test(css)) errors.push("External or executable CSS URLs are not allowed.");
+  const urls = [...css.matchAll(/url\(\s*(["']?)(.*?)\1\s*\)/gi)].map((match) => match[2].trim());
+  if (urls.some((url) => url !== "__WORKBUDDY_THEME_ART__")) errors.push("CSS URLs may only use the declared __WORKBUDDY_THEME_ART__ placeholder.");
   if (/(?:aside|main)\s+\*/i.test(css)) errors.push("Broad aside * or main * selectors are not allowed.");
   if (/\b(?:display\s*:\s*none|visibility\s*:\s*hidden)\s*!important/i.test(css)) errors.push("Do not force native controls hidden.");
   if (/\b(?:display|visibility|overflow|opacity)\s*:/i.test(css.replace(/@media\s*\(prefers-reduced-motion:[\s\S]+$/i, ""))) {

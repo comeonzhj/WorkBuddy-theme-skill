@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "angle",
+  "displayName": "安琪拉 · 烈焰魔导",
+  "description": "以安琪拉主视觉打造的烈焰橙深色主题，搭配炭黑画布和温暖火光强调色。",
+  "version": "0.1.0",
+  "mode": "dark",
+  "css": "theme.css",
+  "art": "theme-art.webp",
+  "testedWorkBuddy": [],
+  "design": {
+    "layoutMode": "native-immersive",
+    "backgroundScope": "workspace",
+    "decorDensity": "rich",
+    "modeReason": "The artwork glows with fire against a dark backdrop; a charcoal-ember canvas keeps the flames vivid and text readable.",
+    "artFocalPoint": "68% 40%",
+    "textSafeRegion": "left 38%",
+    "allowedChanges": [
+      "semantic colors",
+      "home and workspace artwork",
+      "surface materials",
+      "borders",
+      "shadows",
+      "interaction states",
+      "non-interactive decoration"
+    ],
+    "preserve": [
+      "native geometry",
+      "native controls",
+      "native visibility",
+      "native hit targets",
+      "native routes",
+      "user data"
+    ],
+    "verificationViewports": [
+      "1600x874",
+      "980x760"
+    ]
+  },
+  "hero": "安琪拉",
+  "palette": {
+    "canvas": "#170b07",
+    "surface": "#1c0d08",
+    "raised": "#3a1d10",
+    "input": "#271409",
+    "text": "#fbefe3",
+    "muted": "#bfa08c",
+    "accent": "#ff8a2a",
+    "secondary": "#ff5c6c",
+    "border": "#63341b",
+    "focus": "#ffb04d",
+    "success": "#4fc99a",
+    "warning": "#ffb04d",
+    "danger": "#ff5c6c",
+    "terminalBackground": "#170b07",
+    "terminalForeground": "#f5e5d5"
+  },
+  "noEmbedArt": true
+}
