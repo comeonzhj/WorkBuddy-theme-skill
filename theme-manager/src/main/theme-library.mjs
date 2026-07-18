@@ -30,6 +30,28 @@ export function compareVersions(left = "0.0.0", right = "0.0.0") {
   return 0;
 }
 
+export function mergeThemeCollections(bundled = [], user = [], hiddenIds = []) {
+  const merged = new Map();
+  for (const theme of [...bundled, ...user]) {
+    const existing = merged.get(theme.id);
+    const comparison = existing ? compareVersions(theme.version, existing.version) : 1;
+    if (!existing || comparison > 0 || (comparison === 0 && theme.source === "user")) merged.set(theme.id, theme);
+  }
+  const hidden = new Set(hiddenIds);
+  return {
+    all: [...merged.values()],
+    visible: [...merged.values()].filter((theme) => !hidden.has(theme.id))
+  };
+}
+
+export async function removeUserThemeDirectory(parentDirectory, id) {
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id || "")) throw new Error("主题 ID 无效");
+  const root = path.resolve(parentDirectory);
+  const destination = path.resolve(root, id);
+  if (!isInside(root, destination) || path.dirname(destination) !== root) throw new Error("主题目录越界");
+  await rm(destination, { recursive: true, force: true });
+}
+
 export async function validateThemeDirectory(themeDirectory) {
   const directory = path.resolve(themeDirectory);
   const errors = [];

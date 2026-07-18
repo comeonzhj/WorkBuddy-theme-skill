@@ -5,7 +5,7 @@ import os from "node:os";
 import path from "node:path";
 import test from "node:test";
 import AdmZip from "adm-zip";
-import { importThemeArchive, scanThemeDirectory, syncThemesFromGitHub, validateThemeDirectory } from "../src/main/theme-library.mjs";
+import { importThemeArchive, mergeThemeCollections, removeUserThemeDirectory, scanThemeDirectory, syncThemesFromGitHub, validateThemeDirectory } from "../src/main/theme-library.mjs";
 
 const repositoryRoot = path.resolve(import.meta.dirname, "../..");
 const canonicalThemes = path.join(repositoryRoot, "workbuddy-theme", "assets");
@@ -18,6 +18,30 @@ test("canonical themes are valid and discoverable", async () => {
   for (const theme of themes) {
     assert.equal((await validateThemeDirectory(theme.directory)).valid, true);
     assert.match(theme.preview, /^data:image\/png;base64,/);
+  }
+});
+
+test("hides bundled themes without modifying their signed files", () => {
+  const bundled = [{ id: "built-in", version: "1.0.0", source: "bundled", name: "Built in" }];
+  const user = [{ id: "built-in", version: "1.1.0", source: "user", name: "Updated" }];
+  const merged = mergeThemeCollections(bundled, user, ["built-in"]);
+  assert.equal(merged.all[0].source, "user");
+  assert.deepEqual(merged.visible, []);
+  assert.deepEqual(mergeThemeCollections(bundled, user).visible, user);
+});
+
+test("removes only an exact user theme directory", async () => {
+  const temporary = await mkdtemp(path.join(os.tmpdir(), "workbuddy-theme-remove-test-"));
+  try {
+    const themes = path.join(temporary, "themes");
+    const theme = path.join(themes, "removable-theme");
+    await mkdir(theme, { recursive: true });
+    await writeFile(path.join(theme, "theme.json"), "{}");
+    await removeUserThemeDirectory(themes, "removable-theme");
+    await assert.rejects(readFile(path.join(theme, "theme.json")));
+    await assert.rejects(removeUserThemeDirectory(themes, "../outside"), /主题 ID 无效/);
+  } finally {
+    await rm(temporary, { recursive: true, force: true });
   }
 });
 

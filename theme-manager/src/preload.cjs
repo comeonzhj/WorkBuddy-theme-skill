@@ -5,6 +5,8 @@ contextBridge.exposeInMainWorld("themeManager", {
   refresh: () => ipcRenderer.invoke("manager:refresh"),
   applyTheme: (id, allowRestart = false) => ipcRenderer.invoke("theme:apply", { id, allowRestart }),
   restoreTheme: () => ipcRenderer.invoke("theme:restore"),
+  removeTheme: (id) => ipcRenderer.invoke("theme:remove", { id }),
+  restoreHiddenThemes: () => ipcRenderer.invoke("theme:restore-hidden"),
   importTheme: () => ipcRenderer.invoke("theme:import"),
   syncThemes: () => ipcRenderer.invoke("theme:sync"),
   chooseWorkBuddy: () => ipcRenderer.invoke("workbuddy:choose"),

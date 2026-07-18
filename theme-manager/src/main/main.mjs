@@ -3,13 +3,15 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { applyTheme, getThemeStatus, inspectWorkBuddy, reapplyTheme, resolveWorkBuddyPath, restoreTheme } from "./runtime.mjs";
-import { compareVersions, importThemeArchive, scanThemeDirectory, syncThemesFromGitHub } from "./theme-library.mjs";
+import { importThemeArchive, mergeThemeCollections, removeUserThemeDirectory, scanThemeDirectory, syncThemesFromGitHub } from "./theme-library.mjs";
 
 const sourceDirectory = path.dirname(fileURLToPath(import.meta.url));
 const rendererDirectory = path.resolve(sourceDirectory, "../renderer");
 const REPOSITORY_URL = "https://github.com/comeonzhj/WorkBuddy-theme-skill";
 let mainWindow = null;
 let themeIndex = new Map();
+let allThemeIndex = new Map();
+let bundledThemeIds = new Set();
 let guardTimer = null;
 let config = {};
 
@@ -35,14 +37,23 @@ async function loadThemes() {
   await mkdir(userThemesDirectory(), { recursive: true });
   const bundled = await scanThemeDirectory(bundledThemesDirectory(), "bundled");
   const user = await scanThemeDirectory(userThemesDirectory(), "user");
-  const merged = new Map();
-  for (const theme of [...bundled, ...user]) {
-    const existing = merged.get(theme.id);
-    const comparison = existing ? compareVersions(theme.version, existing.version) : 1;
-    if (!existing || comparison > 0 || (comparison === 0 && theme.source === "user")) merged.set(theme.id, theme);
-  }
-  themeIndex = merged;
-  return [...merged.values()].sort((left, right) => left.name.localeCompare(right.name, "zh-CN"));
+  bundledThemeIds = new Set(bundled.map((theme) => theme.id));
+  const hiddenIds = Array.isArray(config.hiddenThemeIds) ? config.hiddenThemeIds : [];
+  const merged = mergeThemeCollections(bundled, user, hiddenIds);
+  allThemeIndex = new Map(merged.all.map((theme) => [theme.id, theme]));
+  themeIndex = new Map(merged.visible.map((theme) => [theme.id, theme]));
+  return merged.visible.sort((left, right) => left.name.localeCompare(right.name, "zh-CN"));
+}
+
+function hiddenThemeIds() {
+  return [...new Set((Array.isArray(config.hiddenThemeIds) ? config.hiddenThemeIds : []).filter((id) => typeof id === "string"))];
+}
+
+async function unhideTheme(id) {
+  const next = hiddenThemeIds().filter((hiddenId) => hiddenId !== id);
+  if (next.length === hiddenThemeIds().length) return;
+  config.hiddenThemeIds = next;
+  await saveConfig();
 }
 
 function publicTheme(theme) {
@@ -92,7 +103,8 @@ async function snapshot() {
     activeThemeId: live.active ? live.id : null,
     repositoryUrl: REPOSITORY_URL,
     platform: process.platform,
-    managerVersion: app.getVersion()
+    managerVersion: app.getVersion(),
+    hiddenThemeCount: hiddenThemeIds().length
   };
 }
 
@@ -119,6 +131,23 @@ function registerHandlers() {
     await saveConfig();
     return { ...result, snapshot: await snapshot() };
   });
+  registerTrustedHandler("theme:remove", async (payload) => {
+    const id = payload?.id;
+    const theme = allThemeIndex.get(id);
+    if (!theme) throw new Error("找不到这个主题，请刷新主题列表");
+    const live = await getThemeStatus();
+    if (live.active && live.id === id) throw new Error("请先恢复原生主题或切换到其他主题，再移除当前主题");
+    if (theme.source === "user") await removeUserThemeDirectory(userThemesDirectory(), id);
+    if (config.activeThemeId === id) delete config.activeThemeId;
+    if (bundledThemeIds.has(id)) config.hiddenThemeIds = [...new Set([...hiddenThemeIds(), id])];
+    await saveConfig();
+    return { removed: true, id, source: theme.source, snapshot: await snapshot() };
+  });
+  registerTrustedHandler("theme:restore-hidden", async () => {
+    config.hiddenThemeIds = [];
+    await saveConfig();
+    return { restored: true, snapshot: await snapshot() };
+  });
   registerTrustedHandler("theme:import", async () => {
     const selection = await dialog.showOpenDialog(mainWindow, {
       title: "选择 WorkBuddy 主题压缩包",
@@ -127,10 +156,11 @@ function registerHandlers() {
     });
     if (selection.canceled || !selection.filePaths[0]) return { canceled: true };
     const result = await importThemeArchive(selection.filePaths[0], userThemesDirectory());
+    if (result.id) await unhideTheme(result.id);
     return { ...result, snapshot: await snapshot() };
   });
   registerTrustedHandler("theme:sync", async () => {
-    const knownVersions = Object.fromEntries([...themeIndex].map(([id, theme]) => [id, theme.version]));
+    const knownVersions = Object.fromEntries([...allThemeIndex].map(([id, theme]) => [id, theme.version]));
     const result = await syncThemesFromGitHub(userThemesDirectory(), {
       knownVersions,
       fetchImpl: (url, options) => net.fetch(url, options)

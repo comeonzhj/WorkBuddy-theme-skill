@@ -11,6 +11,7 @@ const elements = {
   import: document.querySelector("#importButton"),
   repository: document.querySelector("#repositoryButton"),
   refresh: document.querySelector("#refreshButton"),
+  restoreHidden: document.querySelector("#restoreHiddenButton"),
   restore: document.querySelector("#restoreButton"),
   footer: document.querySelector("#footerMeta"),
   toast: document.querySelector("#toast"),
@@ -64,9 +65,10 @@ function themeCard(theme) {
     ? `<img src="${theme.preview}" alt="${escapeHtml(theme.name)} 主题预览">`
     : `<div class="preview-placeholder">✦</div>`;
   const activeBadge = state.activeThemeId === theme.id ? `<span class="badge active">正在使用</span>` : `<span></span>`;
+  const removeDisabled = state.activeThemeId === theme.id;
   card.innerHTML = `
     <div class="preview-wrap">${preview}<div class="badge-row"><span class="badge">${theme.mode === "dark" ? "深色" : "浅色"}</span>${activeBadge}</div></div>
-    <div class="theme-body"><div><h3>${escapeHtml(theme.name)}</h3><p>${escapeHtml(theme.description || "一个 WorkBuddy 社区主题")}</p><div class="theme-meta">v${escapeHtml(theme.version)} · ${theme.source === "user" ? "已安装" : "内置"}</div></div><button class="button ${state.activeThemeId === theme.id ? "secondary" : "primary"} apply-button" data-theme-id="${theme.id}">${state.activeThemeId === theme.id ? "重新应用" : "应用"}</button></div>`;
+    <div class="theme-body"><div><h3>${escapeHtml(theme.name)}</h3><p>${escapeHtml(theme.description || "一个 WorkBuddy 社区主题")}</p><div class="theme-meta">v${escapeHtml(theme.version)} · ${theme.source === "user" ? "已安装" : "内置"}</div></div><div class="theme-actions"><button class="button ${state.activeThemeId === theme.id ? "secondary" : "primary"} apply-button" data-theme-id="${theme.id}">${state.activeThemeId === theme.id ? "重新应用" : "应用"}</button><button class="text-button remove-theme-button" data-remove-theme-id="${theme.id}"${removeDisabled ? " disabled" : ""}>${removeDisabled ? "使用中" : "移除"}</button></div></div>`;
   return card;
 }
 
@@ -80,6 +82,8 @@ function render() {
   elements.empty.hidden = state.themes.length > 0;
   elements.grid.hidden = state.themes.length === 0;
   elements.count.textContent = `${state.themes.length} 套可用主题`;
+  elements.restoreHidden.hidden = !state.hiddenThemeCount;
+  elements.restoreHidden.textContent = state.hiddenThemeCount ? `恢复已隐藏主题 (${state.hiddenThemeCount})` : "恢复已隐藏主题";
   elements.footer.textContent = `Theme Manager v${state.managerVersion} · ${state.platform === "darwin" ? "macOS" : "Windows"}`;
   elements.restore.disabled = !state.activeThemeId;
 }
@@ -110,8 +114,39 @@ async function apply(id, allowRestart = false) {
 }
 
 elements.grid.addEventListener("click", (event) => {
+  const removeButton = event.target.closest("[data-remove-theme-id]");
+  if (removeButton) {
+    removeTheme(removeButton.dataset.removeThemeId);
+    return;
+  }
   const button = event.target.closest("[data-theme-id]");
   if (button) apply(button.dataset.themeId);
+});
+
+async function removeTheme(id) {
+  const theme = state.themes.find((item) => item.id === id);
+  if (!theme) return;
+  const description = theme.source === "user"
+    ? "将删除这套主题的本地文件。以后仍可重新导入或从 GitHub 同步。"
+    : "内置主题会在这台电脑上隐藏，不会修改已签名的应用程序。";
+  if (!window.confirm(`确定移除“${theme.name}”吗？\n\n${description}`)) return;
+  try {
+    const result = await api.removeTheme(id);
+    state = result.snapshot;
+    render();
+    toast(theme.source === "user" ? "主题本地副本已删除" : "内置主题已隐藏");
+  } catch (error) { toast(error.message || "移除主题失败", true); }
+}
+
+elements.restoreHidden.addEventListener("click", async () => {
+  setBusy(elements.restoreHidden, true);
+  try {
+    const result = await api.restoreHiddenThemes();
+    state = result.snapshot;
+    render();
+    toast("已恢复隐藏的内置主题");
+  } catch (error) { toast(error.message || "恢复隐藏主题失败", true); }
+  finally { setBusy(elements.restoreHidden, false); }
 });
 elements.sync.addEventListener("click", async () => {
   setBusy(elements.sync, true);

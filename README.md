@@ -2,7 +2,7 @@
 
 给 WorkBuddy 一键换皮肤的跨平台桌面应用，也是一个供 Agent 开发主题、社区共同维护主题库的开放协议。
 
-Theme Manager 提供主题预览、ZIP 导入、GitHub 在线同步、一键应用和恢复原生主题。它只在当前 WorkBuddy 会话中注入一个受控的 `<style>`，不会修改 `WorkBuddy.app`、`WorkBuddy.exe`、`app.asar`、签名、账号或对话数据。
+Theme Manager 提供主题预览、ZIP 导入、GitHub 在线同步、一键应用、主题移除和恢复原生主题。它只在当前 WorkBuddy 会话中注入一个受控的 `<style>`，不会修改 `WorkBuddy.app`、`WorkBuddy.exe`、`app.asar`、签名、账号或对话数据。
 
 ## 已收录主题
 
@@ -32,6 +32,8 @@ Theme Manager 提供主题预览、ZIP 导入、GitHub 在线同步、一键应�
 - Windows 10/11 x64：安装版 `.exe` 或免安装便携版 `.exe`
 
 打开 Theme Manager 后即可预览并应用内置主题。第一次换肤时，应用会解释原因并征得确认，然后重启一次 WorkBuddy；之后在同一会话中可以热切换。点击“恢复原生主题”即可撤销。
+
+主题卡片上的“移除”可以删除用户安装的主题，或在本机隐藏内置主题。隐藏内置主题不会修改已签名的应用包；需要找回时，点击主题库右上角的“恢复已隐藏主题”。正在使用的主题需要先切换到其他主题或恢复原生主题。
 
 macOS 正式发行包使用 Developer ID Application 签名、Hardened Runtime 和 Apple 公证，并把公证票据 Staple 到应用中。Windows 发行包尚未配置代码签名证书，首次下载时仍可能出现 SmartScreen“未知发布者”提示。
 
