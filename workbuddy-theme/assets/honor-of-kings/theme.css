@@ -1,0 +1,327 @@
+/* 王者荣耀 — WorkBuddy immersive theme */
+body[data-workbuddy-theme="honor-of-kings"] {
+  color-scheme: dark;
+  --hok-canvas: #07101f;
+  --hok-surface: rgba(10, 24, 42, 0.91);
+  --hok-raised: rgba(18, 38, 61, 0.96);
+  --hok-input: rgba(12, 29, 49, 0.94);
+  --hok-text: #f4eedc;
+  --hok-muted: #9eb0c5;
+  --hok-gold: #d6af52;
+  --hok-gold-bright: #f0d781;
+  --hok-cyan: #3bb7c7;
+  --hok-violet: #8b5cf6;
+  --hok-border: #3e5570;
+  --hok-focus: #e8c76d;
+  --hok-shadow: 0 18px 44px rgba(0, 5, 16, 0.46);
+
+  --vscode-foreground: var(--hok-text);
+  --vscode-descriptionForeground: var(--hok-muted);
+  --vscode-disabledForeground: rgba(158, 176, 197, 0.5);
+  --vscode-icon-foreground: #c9d6e3;
+  --vscode-focusBorder: var(--hok-focus);
+  --vscode-errorForeground: #ef7b74;
+  --vscode-textLink-foreground: var(--hok-gold-bright);
+  --vscode-textLink-activeForeground: #fff0ad;
+  --vscode-textPreformat-foreground: #e7edf4;
+  --vscode-textPreformat-background: #0a1728;
+  --vscode-textCodeBlock-background: #071321;
+  --vscode-textBlockQuote-background: rgba(14, 35, 57, 0.94);
+  --vscode-textBlockQuote-border: var(--hok-gold);
+
+  --vscode-editor-background: rgba(7, 16, 31, 0.94);
+  --vscode-editor-foreground: #e7edf4;
+  --vscode-editorWidget-background: #14253b;
+  --vscode-editorWidget-foreground: var(--hok-text);
+  --vscode-editorWidget-border: var(--hok-border);
+  --vscode-editorHoverWidget-background: #14253b;
+  --vscode-editorHoverWidget-foreground: var(--hok-text);
+  --vscode-editorHoverWidget-border: var(--hok-border);
+  --vscode-editor-selectionBackground: rgba(59, 183, 199, 0.32);
+  --vscode-editor-inactiveSelectionBackground: rgba(59, 183, 199, 0.18);
+  --vscode-editorCursor-foreground: var(--hok-gold-bright);
+
+  --vscode-input-background: var(--hok-input);
+  --vscode-input-foreground: var(--hok-text);
+  --vscode-input-border: #516984;
+  --vscode-input-placeholderForeground: #8fa2b7;
+  --vscode-inputOption-activeBorder: var(--hok-gold);
+  --vscode-inputOption-activeBackground: rgba(214, 175, 82, 0.16);
+  --vscode-inputOption-activeForeground: #fff0ad;
+
+  --vscode-button-foreground: #07101f;
+  --vscode-button-background: var(--hok-gold);
+  --vscode-button-hoverBackground: #e8c76d;
+  --vscode-button-border: rgba(255, 238, 170, 0.22);
+  --vscode-button-secondaryForeground: #dfe8f1;
+  --vscode-button-secondaryBackground: #1a3551;
+  --vscode-button-secondaryHoverBackground: #244563;
+
+  --vscode-list-activeSelectionBackground: rgba(214, 175, 82, 0.19);
+  --vscode-list-activeSelectionForeground: #fff2bd;
+  --vscode-list-inactiveSelectionBackground: rgba(59, 183, 199, 0.13);
+  --vscode-list-hoverBackground: rgba(59, 183, 199, 0.11);
+  --vscode-list-focusOutline: var(--hok-gold);
+  --vscode-list-highlightForeground: var(--hok-gold-bright);
+  --vscode-tree-indentGuidesStroke: #405772;
+
+  --vscode-menu-background: #14253b;
+  --vscode-menu-foreground: var(--hok-text);
+  --vscode-menu-border: #526a84;
+  --vscode-menu-selectionBackground: rgba(214, 175, 82, 0.2);
+  --vscode-menu-selectionForeground: #fff2bd;
+  --vscode-menu-separatorBackground: #38506a;
+  --vscode-dropdown-background: #12263d;
+  --vscode-dropdown-listBackground: #14253b;
+  --vscode-dropdown-foreground: var(--hok-text);
+  --vscode-dropdown-border: #526a84;
+  --vscode-widget-shadow: rgba(0, 5, 16, 0.58);
+  --vscode-widget-border: #526a84;
+  --vscode-toolbar-hoverBackground: rgba(214, 175, 82, 0.15);
+  --vscode-toolbar-activeBackground: rgba(214, 175, 82, 0.24);
+
+  --vscode-sideBar-background: rgba(7, 18, 32, 0.96);
+  --vscode-sideBar-foreground: var(--hok-text);
+  --vscode-sideBar-border: #344b65;
+  --vscode-sideBarTitle-foreground: var(--hok-gold-bright);
+  --vscode-panel-background: rgba(8, 21, 36, 0.96);
+  --vscode-panel-border: #3e5570;
+  --vscode-panelTitle-activeForeground: var(--hok-gold-bright);
+  --vscode-panelTitle-inactiveForeground: var(--hok-muted);
+  --vscode-tab-activeBackground: #14253b;
+  --vscode-tab-activeForeground: #fff2bd;
+  --vscode-tab-activeBorderTop: var(--hok-gold);
+  --vscode-tab-inactiveBackground: #0c1c2f;
+  --vscode-tab-inactiveForeground: var(--hok-muted);
+  --vscode-titleBar-activeBackground: #0a182a;
+  --vscode-titleBar-activeForeground: var(--hok-text);
+
+  --vscode-badge-background: var(--hok-gold);
+  --vscode-badge-foreground: #07101f;
+  --vscode-progressBar-background: var(--hok-cyan);
+  --vscode-charts-blue: #4c8ed9;
+  --vscode-charts-purple: var(--hok-violet);
+  --vscode-charts-red: #e46b64;
+  --vscode-charts-green: #52c7a5;
+  --vscode-charts-yellow: var(--hok-gold);
+
+  --vscode-diffEditor-insertedTextBackground: rgba(82, 199, 165, 0.22);
+  --vscode-diffEditor-removedTextBackground: rgba(228, 107, 100, 0.2);
+  --vscode-diffEditor-insertedLineBackground: rgba(82, 199, 165, 0.12);
+  --vscode-diffEditor-removedLineBackground: rgba(228, 107, 100, 0.11);
+
+  --vscode-terminal-background: #07101f;
+  --vscode-terminal-foreground: #dde8f3;
+  --vscode-terminal-selectionBackground: rgba(59, 183, 199, 0.32);
+  --vscode-terminalCursor-foreground: var(--hok-gold-bright);
+  --vscode-terminal-ansiBlue: #5a9fe8;
+  --vscode-terminal-ansiMagenta: #b486f4;
+  --vscode-terminal-ansiGreen: #52c7a5;
+  --vscode-terminal-ansiYellow: #e8c76d;
+  --vscode-terminal-ansiRed: #ef7b74;
+
+  --vscode-scrollbar-shadow: rgba(0, 4, 12, 0.22);
+  --vscode-scrollbarSlider-background: rgba(214, 175, 82, 0.22);
+  --vscode-scrollbarSlider-hoverBackground: rgba(214, 175, 82, 0.38);
+  --vscode-scrollbarSlider-activeBackground: rgba(59, 183, 199, 0.5);
+
+  color: var(--hok-text);
+  background: var(--hok-canvas);
+  font-family: "HarmonyOS Sans SC", "OPPO Sans", "PingFang SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body[data-workbuddy-theme="honor-of-kings"] #root { background: transparent; }
+
+body[data-workbuddy-theme="honor-of-kings"] .conversation-list {
+  color: var(--hok-text);
+  background:
+    radial-gradient(circle at 18% 0%, rgba(59, 183, 199, 0.11), transparent 32%),
+    linear-gradient(180deg, rgba(8, 22, 39, 0.98), rgba(5, 14, 27, 0.97));
+  border-right: 1px solid #40566e;
+  box-shadow: 12px 0 34px rgba(0, 5, 16, 0.28);
+}
+
+body[data-workbuddy-theme="honor-of-kings"] .main-content {
+  color: var(--hok-text);
+  background-image:
+    linear-gradient(90deg, rgba(4, 13, 26, 0.97) 0%, rgba(6, 18, 35, 0.88) 37%, rgba(5, 15, 30, 0.26) 66%, rgba(5, 15, 30, 0.05) 100%),
+    url("__WORKBUDDY_THEME_ART__") !important;
+  background-position: center, 78% 48% !important;
+  background-size: cover, cover !important;
+  background-repeat: no-repeat !important;
+  background-color: var(--hok-canvas) !important;
+}
+
+body[data-workbuddy-theme="honor-of-kings"] .conversation-list-tab-button.active {
+  color: #fff2bd !important;
+  background: linear-gradient(90deg, rgba(214, 175, 82, 0.21), rgba(59, 183, 199, 0.08));
+  box-shadow: inset 3px 0 0 var(--hok-gold);
+}
+
+body[data-workbuddy-theme="honor-of-kings"] .conversation-list-tab-button:hover {
+  color: #f7e7b1 !important;
+  background: rgba(59, 183, 199, 0.1);
+}
+
+body[data-workbuddy-theme="honor-of-kings"] .conversation-list :is(button, [role="button"]) {
+  color: #d8e3ec !important;
+}
+
+body[data-workbuddy-theme="honor-of-kings"] .conversation-list :is(button, [role="button"]) :is(span, svg) {
+  color: inherit !important;
+}
+
+body[data-workbuddy-theme="honor-of-kings"] .conversation-list-tab-button.active :is(span, svg) {
+  color: #fff2bd !important;
+}
+
+body[data-workbuddy-theme="honor-of-kings"] :is(.logo-workbuddy-title, .conversation-list-version-badge, .conversation-list-tab-button-sub, .conversation-section-label-text) {
+  color: #8399af !important;
+}
+
+body[data-workbuddy-theme="honor-of-kings"] .conversation-list :is([class*="_title_"], .collapsible-section-label) {
+  color: #dce7f0 !important;
+}
+
+body[data-workbuddy-theme="honor-of-kings"] .conversation-list span[class*="_title_"] {
+  color: #dce7f0 !important;
+}
+
+body[data-workbuddy-theme="honor-of-kings"] #root .conversation-list span[class*="_title_"] {
+  color: #dce7f0 !important;
+  -webkit-text-fill-color: #dce7f0 !important;
+}
+
+body[data-workbuddy-theme="honor-of-kings"] .conversation-list [class*="_time_"] {
+  color: #7890a7 !important;
+}
+
+body[data-workbuddy-theme="honor-of-kings"] #root .conversation-list [class*="_time_"] {
+  color: #7890a7 !important;
+  -webkit-text-fill-color: #7890a7 !important;
+}
+
+body[data-workbuddy-theme="honor-of-kings"] .collapsible-section-header {
+  color: #d8e3ec !important;
+  background: linear-gradient(90deg, rgba(19, 41, 65, 0.96), rgba(12, 29, 49, 0.94)) !important;
+  border: 1px solid rgba(82, 106, 132, 0.72) !important;
+  box-shadow: inset 2px 0 0 rgba(214, 175, 82, 0.58);
+}
+
+body[data-workbuddy-theme="honor-of-kings"] .collapsible-section-header :is(span, svg) {
+  color: inherit !important;
+}
+
+body[data-workbuddy-theme="honor-of-kings"] .wb-scene-tabs {
+  color: var(--hok-text);
+  background: rgba(8, 23, 40, 0.9);
+  border: 1px solid rgba(214, 175, 82, 0.38);
+  box-shadow: 0 10px 28px rgba(0, 5, 16, 0.35);
+  backdrop-filter: blur(14px) saturate(116%);
+}
+
+body[data-workbuddy-theme="honor-of-kings"] .wb-scene-tabs__pill--active {
+  color: #08111e !important;
+  background: linear-gradient(135deg, #f0d781, #c99436 72%, #8c6421);
+  box-shadow: 0 4px 14px rgba(214, 175, 82, 0.3);
+}
+
+body[data-workbuddy-theme="honor-of-kings"] .wb-scene-tabs__pill--active :is(span, svg) { color: #08111e !important; }
+
+body[data-workbuddy-theme="honor-of-kings"] .wb-home-page button:not(.wb-scene-tabs__pill--active) {
+  color: #dce7f0 !important;
+  background: rgba(12, 29, 49, 0.9) !important;
+  border-color: rgba(82, 106, 132, 0.76) !important;
+}
+
+body[data-workbuddy-theme="honor-of-kings"] .wb-home-page button:not(.wb-scene-tabs__pill--active):hover {
+  color: #fff2bd !important;
+  background: rgba(28, 58, 86, 0.95) !important;
+  border-color: rgba(214, 175, 82, 0.64) !important;
+}
+
+body[data-workbuddy-theme="honor-of-kings"] .wb-home-composer {
+  color: var(--hok-text) !important;
+  background: linear-gradient(180deg, rgba(19, 41, 65, 0.97), rgba(9, 25, 43, 0.98)) !important;
+  border-color: transparent !important;
+  border-radius: 16px !important;
+  box-shadow: var(--hok-shadow) !important;
+}
+
+body[data-workbuddy-theme="honor-of-kings"] .wb-home-composer__input-slot,
+body[data-workbuddy-theme="honor-of-kings"] .wb-home-composer [class*="_content_"] {
+  color: var(--hok-text) !important;
+  background: transparent !important;
+}
+
+body[data-workbuddy-theme="honor-of-kings"] .wb-home-composer :is([contenteditable="true"], textarea, input) {
+  color: var(--hok-text) !important;
+  caret-color: var(--hok-gold-bright) !important;
+}
+
+body[data-workbuddy-theme="honor-of-kings"] .wb-home-composer :is([class*="_placeholder_"], [data-placeholder]) {
+  color: var(--hok-muted) !important;
+}
+
+body[data-workbuddy-theme="honor-of-kings"] .wb-home-composer :is(button, [role="button"], [role="combobox"]) {
+  color: #d9e5ee !important;
+}
+
+body[data-workbuddy-theme="honor-of-kings"] :is(.growth-plan-entry, [class*="_mainArea_"]) {
+  color: var(--hok-text);
+  background:
+    linear-gradient(135deg, rgba(19, 41, 65, 0.96), rgba(9, 25, 43, 0.94)),
+    radial-gradient(circle at 95% 0%, rgba(214, 175, 82, 0.11), transparent 38%);
+  border-color: transparent;
+  box-shadow: var(--hok-shadow), inset 0 0 0 1px rgba(232, 199, 109, 0.6);
+  backdrop-filter: blur(18px) saturate(118%);
+}
+
+body[data-workbuddy-theme="honor-of-kings"] [class*="_mainArea_"]:focus-within {
+  border-color: transparent;
+  box-shadow: inset 0 0 0 1px var(--hok-gold-bright), 0 0 0 2px rgba(232, 199, 109, 0.18), 0 20px 46px rgba(0, 5, 16, 0.5);
+}
+
+body[data-workbuddy-theme="honor-of-kings"] :is(.teams-main-content, .cbChat, .claw-agent-chat-pane) {
+  color: var(--hok-text);
+  background:
+    radial-gradient(circle at 86% 12%, rgba(59, 183, 199, 0.08), transparent 32%),
+    linear-gradient(180deg, rgba(8, 22, 38, 0.98), rgba(5, 15, 28, 0.98));
+}
+
+body[data-workbuddy-theme="honor-of-kings"] :is(.detail-layout, .detail-sidebar, .sidebar-next-main-header, .detail-panel-container, .claw-agent-chat-topbar) {
+  color: var(--hok-text);
+  background: rgba(8, 21, 36, 0.96);
+  border-color: var(--hok-border);
+}
+
+body[data-workbuddy-theme="honor-of-kings"] :is(.codebuddy-menu-container, [role="dialog"], [role="menu"]) {
+  color: var(--hok-text);
+  background: #14253b;
+  border-color: #526a84;
+  box-shadow: var(--hok-shadow);
+  backdrop-filter: blur(18px) saturate(116%);
+}
+
+body[data-workbuddy-theme="honor-of-kings"] :is(textarea, input, [contenteditable="true"]):focus-visible {
+  outline: 2px solid var(--hok-focus);
+  outline-offset: 1px;
+}
+
+body[data-workbuddy-theme="honor-of-kings"] :is([role="tab"][aria-selected="true"], [aria-current="page"]) { color: var(--hok-gold-bright); }
+body[data-workbuddy-theme="honor-of-kings"] ::selection { color: #f4eedc; background: rgba(59, 183, 199, 0.34); }
+
+@media (max-width: 1100px) {
+  body[data-workbuddy-theme="honor-of-kings"] .main-content { background-position: center, 72% 48% !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-workbuddy-theme="honor-of-kings"] *,
+  body[data-workbuddy-theme="honor-of-kings"] *::before,
+  body[data-workbuddy-theme="honor-of-kings"] *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

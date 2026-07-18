@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "honor-of-kings",
+  "displayName": "王者荣耀",
+  "description": "A cinematic midnight-blue and royal-gold WorkBuddy theme with a five-hero Honor of Kings ensemble and coordinated immersive surfaces.",
+  "version": "0.1.5",
+  "mode": "dark",
+  "css": "theme.css",
+  "art": "honor-of-kings-bg.png",
+  "testedWorkBuddy": ["5.2.6"],
+  "design": {
+    "layoutMode": "native-immersive",
+    "backgroundScope": "workspace",
+    "decorDensity": "rich",
+    "modeReason": "The battlefield-at-blue-hour artwork needs a deep indigo canvas, while antique gold and cyan preserve readable game-like hierarchy.",
+    "artFocalPoint": "78% 48%",
+    "textSafeRegion": "left 46%",
+    "allowedChanges": ["semantic colors", "home and workspace artwork", "surface materials", "borders", "shadows", "interaction states", "non-interactive decoration"],
+    "preserve": ["native geometry", "native controls", "native visibility", "native hit targets", "native routes", "user data"],
+    "verificationViewports": ["1600x874", "980x760"]
+  },
+  "heroes": ["瑶", "云缨", "朵莉亚", "貂蝉", "孙悟空"],
+  "palette": {
+    "canvas": "#07101F",
+    "surface": "#0D1A2C",
+    "raised": "#14253B",
+    "input": "#101F33",
+    "text": "#F4EEDC",
+    "muted": "#9EB0C5",
+    "accent": "#D6AF52",
+    "cyan": "#3BB7C7",
+    "violet": "#8B5CF6",
+    "border": "#3E5570",
+    "focus": "#E8C76D",
+    "success": "#52C7A5",
+    "warning": "#E0AE4E",
+    "danger": "#E46B64",
+    "terminalBackground": "#07101F",
+    "terminalForeground": "#DDE8F3"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "WorkBuddy Theme"
+  short_description: "Create and safely apply reversible WorkBuddy skins"
+  default_prompt: "Use $workbuddy-theme to create or apply a reversible WorkBuddy desktop skin from this visual reference."

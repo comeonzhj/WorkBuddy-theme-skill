@@ -1,0 +1,301 @@
+/* 2026 AI Product Conference — WorkBuddy broadcast theme */
+body[data-workbuddy-theme="ai-product-conference-2026"] {
+  color-scheme: light;
+  --wb-canvas: #f8f8ff;
+  --wb-surface: rgba(255, 255, 255, 0.90);
+  --wb-raised: rgba(255, 255, 255, 0.96);
+  --wb-input: rgba(255, 255, 255, 0.94);
+  --wb-text: #111426;
+  --wb-muted: #656b86;
+  --wb-blue: #2455f5;
+  --wb-violet: #6a20f4;
+  --wb-magenta: #f228a9;
+  --wb-border: #cdd5fa;
+  --wb-focus: #5b32f4;
+  --wb-shadow: 0 16px 40px rgba(64, 45, 210, 0.14);
+
+  --vscode-foreground: var(--wb-text);
+  --vscode-descriptionForeground: var(--wb-muted);
+  --vscode-disabledForeground: rgba(101, 107, 134, 0.52);
+  --vscode-icon-foreground: #414967;
+  --vscode-focusBorder: var(--wb-focus);
+  --vscode-errorForeground: #c63e61;
+  --vscode-textLink-foreground: var(--wb-violet);
+  --vscode-textLink-activeForeground: #3b26bc;
+  --vscode-textPreformat-foreground: #272b50;
+  --vscode-textPreformat-background: rgba(235, 235, 255, 0.92);
+  --vscode-textBlockQuote-background: rgba(248, 247, 255, 0.94);
+  --vscode-textBlockQuote-border: var(--wb-violet);
+  --vscode-textCodeBlock-background: rgba(247, 247, 255, 0.96);
+
+  --vscode-editor-background: rgba(255, 255, 255, 0.90);
+  --vscode-editor-foreground: var(--wb-text);
+  --vscode-editorWidget-background: var(--wb-raised);
+  --vscode-editorWidget-foreground: var(--wb-text);
+  --vscode-editorWidget-border: var(--wb-border);
+  --vscode-editorHoverWidget-background: var(--wb-raised);
+  --vscode-editorHoverWidget-foreground: var(--wb-text);
+  --vscode-editorHoverWidget-border: var(--wb-border);
+  --vscode-editor-selectionBackground: #d9d7ff;
+  --vscode-editor-inactiveSelectionBackground: #ecebff;
+  --vscode-editorCursor-foreground: var(--wb-magenta);
+
+  --vscode-input-background: var(--wb-input);
+  --vscode-input-foreground: var(--wb-text);
+  --vscode-input-border: #bfc8f5;
+  --vscode-input-placeholderForeground: #777d98;
+  --vscode-inputOption-activeBorder: var(--wb-violet);
+  --vscode-inputOption-activeBackground: #e5e2ff;
+  --vscode-inputOption-activeForeground: #25204f;
+
+  --vscode-button-foreground: #ffffff;
+  --vscode-button-background: var(--wb-violet);
+  --vscode-button-hoverBackground: #5120cf;
+  --vscode-button-border: rgba(53, 34, 155, 0.24);
+  --vscode-button-secondaryForeground: #2b2c55;
+  --vscode-button-secondaryBackground: #ebe9ff;
+  --vscode-button-secondaryHoverBackground: #dfdcff;
+
+  --vscode-list-activeSelectionBackground: #e4e1ff;
+  --vscode-list-activeSelectionForeground: #211d55;
+  --vscode-list-inactiveSelectionBackground: #efedff;
+  --vscode-list-hoverBackground: rgba(235, 233, 255, 0.88);
+  --vscode-list-focusOutline: var(--wb-violet);
+  --vscode-list-highlightForeground: var(--wb-violet);
+  --vscode-tree-indentGuidesStroke: #c0c7ed;
+
+  --vscode-menu-background: var(--wb-raised);
+  --vscode-menu-foreground: var(--wb-text);
+  --vscode-menu-border: var(--wb-border);
+  --vscode-menu-selectionBackground: var(--wb-violet);
+  --vscode-menu-selectionForeground: #ffffff;
+  --vscode-menu-separatorBackground: #e0e3f7;
+  --vscode-dropdown-background: var(--wb-input);
+  --vscode-dropdown-listBackground: var(--wb-raised);
+  --vscode-dropdown-foreground: var(--wb-text);
+  --vscode-dropdown-border: var(--wb-border);
+  --vscode-widget-shadow: rgba(64, 45, 210, 0.18);
+  --vscode-widget-border: var(--wb-border);
+  --vscode-toolbar-hoverBackground: #ebe9ff;
+  --vscode-toolbar-activeBackground: #ddd9ff;
+
+  --vscode-sideBar-background: rgba(249, 249, 255, 0.93);
+  --vscode-sideBar-foreground: var(--wb-text);
+  --vscode-sideBar-border: #cad1f5;
+  --vscode-sideBarTitle-foreground: #2b2d5c;
+  --vscode-panel-background: rgba(255, 255, 255, 0.92);
+  --vscode-panel-border: #cad1f5;
+  --vscode-panelTitle-activeForeground: var(--wb-violet);
+  --vscode-panelTitle-inactiveForeground: var(--wb-muted);
+  --vscode-tab-activeBackground: rgba(255, 255, 255, 0.94);
+  --vscode-tab-activeForeground: #25204f;
+  --vscode-tab-activeBorderTop: var(--wb-magenta);
+  --vscode-tab-inactiveBackground: rgba(247, 247, 255, 0.91);
+  --vscode-tab-inactiveForeground: var(--wb-muted);
+  --vscode-titleBar-activeBackground: rgba(255, 255, 255, 0.90);
+  --vscode-titleBar-activeForeground: var(--wb-text);
+
+  --vscode-badge-background: var(--wb-violet);
+  --vscode-badge-foreground: #ffffff;
+  --vscode-progressBar-background: var(--wb-magenta);
+  --vscode-charts-blue: var(--wb-blue);
+  --vscode-charts-purple: var(--wb-violet);
+  --vscode-charts-red: var(--wb-magenta);
+  --vscode-charts-green: #16865a;
+  --vscode-charts-yellow: #a56700;
+
+  --vscode-diffEditor-insertedTextBackground: rgba(22, 134, 90, 0.18);
+  --vscode-diffEditor-removedTextBackground: rgba(198, 62, 97, 0.16);
+  --vscode-diffEditor-insertedLineBackground: rgba(22, 134, 90, 0.10);
+  --vscode-diffEditor-removedLineBackground: rgba(198, 62, 97, 0.10);
+
+  --vscode-terminal-background: #f8f8ff;
+  --vscode-terminal-foreground: var(--wb-text);
+  --vscode-terminal-selectionBackground: #d9d7ff;
+  --vscode-terminalCursor-foreground: var(--wb-magenta);
+  --vscode-terminal-ansiBlue: var(--wb-blue);
+  --vscode-terminal-ansiMagenta: var(--wb-magenta);
+  --vscode-terminal-ansiGreen: #16865a;
+  --vscode-terminal-ansiYellow: #a56700;
+  --vscode-terminal-ansiRed: #c63e61;
+
+  --vscode-scrollbar-shadow: rgba(64, 45, 210, 0.08);
+  --vscode-scrollbarSlider-background: rgba(106, 32, 244, 0.19);
+  --vscode-scrollbarSlider-hoverBackground: rgba(106, 32, 244, 0.34);
+  --vscode-scrollbarSlider-activeBackground: rgba(242, 40, 169, 0.45);
+
+  color: var(--wb-text);
+  background: #f8f8ff;
+  font-family: "HarmonyOS Sans SC", "OPPO Sans", "PingFang SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body[data-workbuddy-theme="ai-product-conference-2026"] #root {
+  background: transparent;
+}
+
+body[data-workbuddy-theme="ai-product-conference-2026"] .conversation-list {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.97), rgba(241, 241, 255, 0.93)),
+    linear-gradient(135deg, rgba(36, 85, 245, 0.06), rgba(242, 40, 169, 0.05));
+  border-right: 1px solid #c6cef3;
+  box-shadow: 10px 0 28px rgba(63, 52, 185, 0.06);
+}
+
+body[data-workbuddy-theme="ai-product-conference-2026"] .main-content {
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0.74) 47%, rgba(255, 255, 255, 0.18) 78%),
+    url("__WORKBUDDY_THEME_ART__") !important;
+  background-position: center, 82% 58% !important;
+  background-size: cover, cover !important;
+  background-repeat: no-repeat !important;
+  background-color: #f8f8ff !important;
+}
+
+body[data-workbuddy-theme="ai-product-conference-2026"]:has(.main-content--welcome)::before {
+  content: "2026\A AI 产品大会";
+  position: fixed;
+  top: 52px;
+  left: clamp(302px, 21vw, 350px);
+  z-index: 2;
+  width: min(470px, 38vw);
+  pointer-events: none;
+  white-space: pre-line;
+  color: #16172a;
+  font-size: clamp(34px, 3vw, 52px);
+  font-weight: 900;
+  font-style: italic;
+  line-height: 0.92;
+  letter-spacing: -0.045em;
+  text-shadow: 3px 3px 0 rgba(36, 85, 245, 0.12);
+}
+
+body[data-workbuddy-theme="ai-product-conference-2026"]:has(.main-content--welcome)::after {
+  content: "打造 AI 原生组织，重塑产品和商业\A 8月8–9日　·　中国·北京";
+  position: fixed;
+  top: 142px;
+  left: clamp(305px, 21.2vw, 353px);
+  z-index: 2;
+  width: min(560px, 44vw);
+  padding-top: 8px;
+  pointer-events: none;
+  white-space: pre-line;
+  color: #282b49;
+  border-top: 5px solid;
+  border-image: linear-gradient(90deg, #2455f5, #6a20f4, #f228a9) 1;
+  font-size: clamp(13px, 1.05vw, 16px);
+  font-weight: 720;
+  line-height: 1.55;
+  letter-spacing: 0.035em;
+}
+
+body[data-workbuddy-theme="ai-product-conference-2026"] .conversation-list-tab-button.active {
+  color: #211d55;
+  background: linear-gradient(90deg, #e4e1ff, #f8e9fa);
+  box-shadow: inset 4px 0 0 var(--wb-violet);
+}
+
+body[data-workbuddy-theme="ai-product-conference-2026"] .conversation-list-tab-button:hover {
+  color: #211d55;
+  background: #eceaff;
+}
+
+body[data-workbuddy-theme="ai-product-conference-2026"] .wb-scene-tabs {
+  background: rgba(238, 235, 255, 0.94);
+  border: 1px solid #cbc7f5;
+  box-shadow: 0 8px 22px rgba(64, 45, 210, 0.11);
+}
+
+body[data-workbuddy-theme="ai-product-conference-2026"] .wb-scene-tabs__pill--active {
+  color: #ffffff !important;
+  background: linear-gradient(90deg, #2455f5, #6a20f4 58%, #f228a9);
+  box-shadow: 0 5px 15px rgba(106, 32, 244, 0.25);
+}
+
+body[data-workbuddy-theme="ai-product-conference-2026"] .wb-scene-tabs__pill--active :is(span, svg) {
+  color: #ffffff !important;
+}
+
+body[data-workbuddy-theme="ai-product-conference-2026"] :is(.growth-plan-entry, [class*="_mainArea_"]) {
+  background: rgba(255, 255, 255, 0.92);
+  border-color: #bfc8f5;
+  box-shadow: var(--wb-shadow);
+  backdrop-filter: blur(16px) saturate(118%);
+}
+
+body[data-workbuddy-theme="ai-product-conference-2026"] [class*="_mainArea_"]:focus-within {
+  border-color: var(--wb-violet);
+  box-shadow: 0 0 0 2px rgba(106, 32, 244, 0.14), 0 18px 42px rgba(64, 45, 210, 0.17);
+}
+
+body[data-workbuddy-theme="ai-product-conference-2026"] :is(
+  .teams-main-content,
+  .cbChat,
+  .claw-agent-chat-pane
+) {
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.96), rgba(244, 243, 255, 0.90));
+}
+
+body[data-workbuddy-theme="ai-product-conference-2026"] :is(.detail-layout, .detail-sidebar, .sidebar-next-main-header, .detail-panel-container, .claw-agent-chat-topbar) {
+  background: rgba(251, 251, 255, 0.95);
+  border-color: var(--wb-border);
+}
+
+body[data-workbuddy-theme="ai-product-conference-2026"] :is(.codebuddy-menu-container, [role="dialog"], [role="menu"]) {
+  background: var(--wb-raised);
+  border-color: var(--wb-border);
+  box-shadow: var(--wb-shadow);
+  backdrop-filter: blur(18px) saturate(120%);
+}
+
+body[data-workbuddy-theme="ai-product-conference-2026"] :is(textarea, input, [contenteditable="true"]):focus-visible {
+  outline: 2px solid var(--wb-focus);
+  outline-offset: 1px;
+}
+
+body[data-workbuddy-theme="ai-product-conference-2026"] :is([role="tab"][aria-selected="true"], [aria-current="page"]) {
+  color: var(--wb-violet);
+}
+
+body[data-workbuddy-theme="ai-product-conference-2026"] ::selection {
+  color: #111426;
+  background: #ddd9ff;
+}
+
+@media (max-width: 1100px) {
+  body[data-workbuddy-theme="ai-product-conference-2026"] .main-content {
+    background-position: center, 74% 52%;
+  }
+
+  body[data-workbuddy-theme="ai-product-conference-2026"]:has(.main-content--welcome)::before {
+    top: 62px;
+    left: 250px;
+    width: 360px;
+    font-size: 40px;
+  }
+
+  body[data-workbuddy-theme="ai-product-conference-2026"]:has(.main-content--welcome)::after {
+    top: 155px;
+    left: 252px;
+    width: 420px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 820px) {
+  body[data-workbuddy-theme="ai-product-conference-2026"]:has(.main-content--welcome)::before,
+  body[data-workbuddy-theme="ai-product-conference-2026"]:has(.main-content--welcome)::after {
+    content: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-workbuddy-theme="ai-product-conference-2026"] *,
+  body[data-workbuddy-theme="ai-product-conference-2026"] *::before,
+  body[data-workbuddy-theme="ai-product-conference-2026"] *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

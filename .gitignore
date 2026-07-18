@@ -1,0 +1,19 @@
+.DS_Store
+**/.DS_Store
+*.log
+*.tmp
+*.swp
+
+# Local runtime state and real-app captures may contain private task names.
+.workbuddy/
+**/live-preview.*
+**/real-app-*.png
+**/real-app-*.jpg
+**/real-app-*.jpeg
+
+# Local tooling
+node_modules/
+.env
+.env.*
+!.env.example
+

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ai-product-conference-2026",
+  "displayName": "2026 AI 产品大会",
+  "description": "A bright blue-violet-magenta WorkBuddy broadcast theme with a persistent conference key visual and exact event copy on the home stage.",
+  "version": "0.2.2",
+  "mode": "light",
+  "css": "theme.css",
+  "art": "conference-bg.png",
+  "testedWorkBuddy": ["5.2.6"],
+  "design": {
+    "layoutMode": "native-immersive",
+    "decorDensity": "rich",
+    "backgroundScope": "workspace",
+    "modeReason": "The reference is a bright white event poster with saturated electric blue, violet, and magenta technology accents.",
+    "artFocalPoint": "82% 58%",
+    "textSafeRegion": "left 58%",
+    "allowedChanges": ["semantic colors", "home background artwork", "workspace background artwork", "event-copy decoration", "surface materials", "borders", "shadows", "interaction states"],
+    "preserve": ["native geometry", "native controls", "native visibility", "native hit targets", "native routes", "user data"],
+    "verificationViewports": ["1440x900", "980x760"]
+  },
+  "event": {
+    "title": "2026 AI 产品大会",
+    "tagline": "打造 AI 原生组织，重塑产品和商业",
+    "date": "8月8–9日",
+    "location": "中国·北京"
+  },
+  "palette": {
+    "canvas": "#F8F8FF",
+    "surface": "#FFFFFF",
+    "raised": "#FFFFFF",
+    "input": "#FCFBFF",
+    "text": "#111426",
+    "muted": "#656B86",
+    "accent": "#2455F5",
+    "violet": "#6A20F4",
+    "magenta": "#F228A9",
+    "border": "#CDD5FA",
+    "focus": "#5B32F4",
+    "success": "#16865A",
+    "warning": "#A56700",
+    "danger": "#C63E61",
+    "terminalBackground": "#F8F8FF",
+    "terminalForeground": "#111426"
+  }
+}

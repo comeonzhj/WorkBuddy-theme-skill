@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>王者荣耀 — WorkBuddy design preview</title>
+  <link rel="stylesheet" href="theme.css">
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+    body { font-size: 13px; }
+    button { font: inherit; }
+    .preview-label { position: fixed; z-index: 9; top: 12px; right: 16px; padding: 5px 10px; color: #07101f; background: #e8c76d; border-radius: 999px; font-weight: 800; }
+    #root { display: grid; grid-template-columns: 250px 1fr 238px; height: 100%; }
+    .conversation-list { padding: 46px 12px 14px; overflow: hidden; }
+    .brand { padding: 2px 9px 16px; color: #d6af52; font-weight: 800; }
+    .nav { display: grid; gap: 4px; }
+    .nav button, .task { width: 100%; padding: 8px 10px; color: #d8e3ec; text-align: left; border: 0; border-radius: 8px; background: transparent; }
+    .nav button:hover, .task.active { color: #fff2bd; background: linear-gradient(90deg,#d6af5236,#3bb7c71a); box-shadow: inset 3px 0 #d6af52; }
+    .section { margin: 18px 8px 7px; color: #8399af; font-size: 11px; letter-spacing: .08em; }
+    .task { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    body[data-workbuddy-theme="honor-of-kings"] .main-content { display: grid; grid-template-rows: 52px 1fr auto; min-width: 0; background-image: linear-gradient(90deg,#040d1af7 0%,#061223e0 37%,#050f1e42 66%,#050f1e0d),url("honor-of-kings-bg.png") !important; background-position:center,78% 48%!important; background-size:cover!important; }
+    .topbar { display:flex; align-items:center; justify-content:space-between; padding:0 26px; color:#f4eedc; border-bottom:1px solid #3e5570; background:#0a182af0; }
+    .home-stage { position:relative; min-height:0; }
+    .event-title { position:absolute; top:16px; left:34px; color:#f4e2a0; font:900 50px/1 "Kaiti SC",serif; letter-spacing:.12em; text-shadow:0 2px #704d16; }
+    .event-title small { display:block; margin-top:12px; padding-top:8px; color:#a9cbd3; border-top:1px solid #d6af52aa; font:650 14px/1.5 sans-serif; letter-spacing:.3em; }
+    .native { position:absolute; left:20%; top:38%; width:660px; }
+    .native h1 { margin:0 0 12px; color:#f4eedc; font-size:32px; line-height:1.15; }
+    .wb-scene-tabs { display:inline-flex; gap:4px; padding:3px; border-radius:10px; }
+    .wb-scene-tabs__pill--active,.pill { padding:8px 15px; border:0; border-radius:8px; }
+    .pill { color:#dce7f0; background:transparent; }
+    .suggestions { display:flex; gap:9px; margin-top:34px; }
+    .suggestions button { padding:9px 15px; color:#dce7f0; border:1px solid #526a84; border-radius:9px; background:#0c1d31e8; }
+    .composer-wrap { padding:0 8vw 24px; }
+    .composer { min-height:106px; padding:16px; color:#9eb0c5; border:1px solid #e8c76d99; border-radius:12px; background:linear-gradient(180deg,#132941f7,#09192bfa); box-shadow:0 18px 44px #00051075; }
+    .composer-row { display:flex; justify-content:space-between; margin-top:40px; color:#9eb0c5; }
+    .send { display:inline-grid; width:31px; height:31px; place-items:center; color:#07101f; border-radius:50%; background:#d6af52; }
+    .detail-panel-container { padding:52px 12px 16px; color:#d8e3ec; border-left:1px solid #3e5570; }
+    .panel-title { padding:11px 9px; color:#f0d781; border-bottom:1px solid #d6af52; font-weight:750; }
+    .file { padding:7px 9px; color:#9eb0c5; }
+    @media (max-width:1100px) { #root{grid-template-columns:215px 1fr}.detail-panel-container{display:none}.native{left:18%;width:600px}.event-title{left:35px;font-size:40px} }
+  </style>
+</head>
+<body data-workbuddy-theme="honor-of-kings" data-workbuddy-theme-version="0.1.5">
+  <div class="preview-label">DESIGN PREVIEW · 非真实截图</div>
+  <div id="root">
+    <aside class="conversation-list"><div class="brand">WorkBuddy <small>v5.2.6</small></div><nav class="nav"><button>＋ 新建任务</button><button>◉ 助理</button><button>◇ 项目</button><button>⌘ 专家 · 技能 · 连接器</button><button>◷ 自动化</button></nav><div class="section">任务</div><button class="task active">王者荣耀主题设计</button><button class="task">峡谷英雄视觉素材</button><div class="section">空间</div><button class="task">▱ Honor-of-Kings</button><button class="task">　主题切换器</button></aside>
+    <main class="main-content main-content--welcome"><header class="topbar"><strong>WorkBuddy</strong><span>⌕　↗　◷　▣</span></header><section class="home-stage"><div class="native"><h1>WorkBuddy<br>你的职场超能力</h1><div class="wb-scene-tabs"><button class="wb-scene-tabs__pill--active">日常办公</button><button class="pill">代码开发</button><button class="pill">设计创意</button></div><div class="suggestions"><button>文档处理</button><button>金融服务</button><button>数据分析及可视化</button></div></div></section><div class="composer-wrap"><div class="composer">今天帮你做些什么？ @ 引用对话文件，/ 调用技能与指令<div class="composer-row"><span>＋　默认权限⌄</span><span>Auto　<span class="send">↑</span></span></div></div></div></main>
+    <aside class="detail-panel-container"><div class="panel-title">工作空间文件</div><div class="file">⌄ honor-of-kings</div><div class="file">　◇ honor-of-kings-bg.png</div><div class="file">　◇ theme.css</div><div class="file">　◇ theme.json</div></aside>
+  </div>
+</body>
+</html>

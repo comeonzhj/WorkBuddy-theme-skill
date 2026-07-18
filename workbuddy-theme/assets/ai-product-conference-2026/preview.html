@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026 AI 产品大会 — WorkBuddy design preview</title>
+  <link rel="stylesheet" href="theme.css">
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+    body { --wb-conference-art: url("conference-bg.png") !important; font-size: 13px; }
+    button { font: inherit; }
+    .preview-label { position: fixed; z-index: 9; top: 12px; right: 16px; padding: 5px 10px; color: #fff; background: linear-gradient(90deg,#2455f5,#6a20f4,#f228a9); border-radius: 999px; }
+    #root { display: grid; grid-template-columns: 250px 1fr 238px; height: 100%; }
+    .conversation-list { padding: 46px 12px 14px; overflow: hidden; }
+    .brand { padding: 2px 9px 16px; color: #6a20f4; font-weight: 800; }
+    .nav { display: grid; gap: 4px; }
+    .nav button, .task { width: 100%; padding: 8px 10px; color: #343752; text-align: left; border: 0; border-radius: 8px; background: transparent; }
+    .nav button:hover, .task.active { color: #211d55; background: linear-gradient(90deg,#e4e1ff,#f8e9fa); box-shadow: inset 4px 0 #6a20f4; }
+    .section { margin: 18px 8px 7px; color: #7c819a; font-size: 11px; letter-spacing: .08em; }
+    .task { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .main-content { display: grid; grid-template-rows: 52px 1fr auto; min-width: 0; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; padding: 0 26px; border-bottom: 1px solid #d7dcf6; background: #ffffffd9; }
+    .home-stage { position: relative; min-height: 0; }
+    .native { position: absolute; left: 20%; top: 42%; width: 660px; }
+    .native h1 { margin: 0 0 12px; font-size: 32px; line-height: 1.15; }
+    .wb-scene-tabs { display: inline-flex; gap: 4px; padding: 3px; border-radius: 10px; }
+    .wb-scene-tabs__pill--active, .pill { padding: 8px 15px; border: 0; border-radius: 8px; }
+    .pill { background: transparent; }
+    .suggestions { display: flex; gap: 9px; margin-top: 34px; }
+    .suggestions button { padding: 9px 15px; border: 1px solid #dddff1; border-radius: 9px; background: #ffffffdd; }
+    .composer-wrap { padding: 0 8vw 24px; }
+    .composer { min-height: 106px; padding: 16px; border: 1px solid #bfc8f5; border-radius: 12px; background: #fffffff0; box-shadow: 0 18px 42px #402dd22b; }
+    .composer-row { display: flex; justify-content: space-between; margin-top: 40px; color: #656b86; }
+    .send { display: inline-grid; width: 31px; height: 31px; place-items: center; color: #fff; border-radius: 50%; background: linear-gradient(135deg,#2455f5,#6a20f4,#f228a9); }
+    .detail-panel-container { padding: 52px 12px 16px; border-left: 1px solid #cdd5fa; }
+    .panel-title { padding: 11px 9px; color: #6a20f4; font-weight: 750; border-bottom: 4px solid; border-image: linear-gradient(90deg,#2455f5,#f228a9) 1; }
+    .file { padding: 7px 9px; color: #555b78; }
+    @media (max-width: 1100px) { #root { grid-template-columns: 215px 1fr; } .detail-panel-container { display:none; } .native { left: 18%; width: 600px; } }
+  </style>
+</head>
+<body data-workbuddy-theme="ai-product-conference-2026" data-workbuddy-theme-version="0.1.0">
+  <div class="preview-label">DESIGN PREVIEW · 非真实截图</div>
+  <div id="root">
+    <aside class="conversation-list"><div class="brand">WorkBuddy <small>v5.2.6</small></div><nav class="nav"><button>＋ 新建任务</button><button>◉ 助理</button><button>◇ 项目</button><button>⌘ 专家 · 技能 · 连接器</button><button>◷ 自动化</button></nav><div class="section">任务</div><button class="task active">2026 AI 产品大会直播主题</button><button class="task">准备 WorkBuddy 教学演示</button><div class="section">空间</div><button class="task">▱ AI-Conference</button><button class="task">　直播课程素材</button></aside>
+    <main class="main-content main-content--welcome"><header class="topbar"><strong>WorkBuddy</strong><span>⌕　↗　◷　▣</span></header><section class="home-stage"><div class="native"><h1>WorkBuddy<br>你的职场超能力</h1><div class="wb-scene-tabs"><button class="wb-scene-tabs__pill--active">日常办公</button><button class="pill">代码开发</button><button class="pill">设计创意</button></div><div class="suggestions"><button>文档处理</button><button>金融服务</button><button>数据分析及可视化</button></div></div></section><div class="composer-wrap"><div class="composer"><span>今天帮你做些什么？ @ 引用对话文件，/ 调用技能与指令</span><div class="composer-row"><span>＋　默认权限⌄</span><span>Auto　<span class="send">↑</span></span></div></div></div></main>
+    <aside class="detail-panel-container"><div class="panel-title">工作空间文件</div><div class="file">⌄ ai-product-conference-2026</div><div class="file">　◇ conference-bg.png</div><div class="file">　◇ theme.css</div><div class="file">　◇ theme.json</div></aside>
+  </div>
+</body>
+</html>

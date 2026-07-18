@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.command text eol=lf
+*.mjs text eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+
