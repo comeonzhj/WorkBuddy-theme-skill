@@ -170,3 +170,7 @@ node workbuddy-theme/scripts/build-registry.mjs --check
 ## 声明
 
 本项目是社区实验项目，与 WorkBuddy、腾讯或相关游戏品牌不存在官方关联。软件代码采用 [MIT License](LICENSE)。示例主题中的品牌名称、角色概念和商标归各自权利人所有；投稿和再发布素材前请自行确认适用权限。
+
+## 致谢
+- 感谢 [Codexthemes](https://github.com/codexthemes/skills) 
+- 感谢 [Linux DO](https://linux.do) 社区对本项目的推广
