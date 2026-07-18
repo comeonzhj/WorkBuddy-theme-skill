@@ -66,11 +66,15 @@
       "icon": "build/icon.png"
     },
     "nsis": {
+      "artifactName": "${productName}-${version}-Windows-${arch}-Setup.${ext}",
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
       "shortcutName": "WorkBuddy Theme Manager"
+    },
+    "portable": {
+      "artifactName": "${productName}-${version}-Windows-${arch}-Portable.${ext}"
     },
     "artifactName": "${productName}-${version}-${os}-${arch}.${ext}"
   }
