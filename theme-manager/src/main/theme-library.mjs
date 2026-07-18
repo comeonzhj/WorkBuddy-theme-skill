@@ -167,7 +167,7 @@ export async function importThemeArchive(archivePath, userThemesDirectory, { rep
 }
 
 async function fetchBuffer(url, expectedSize, fetchImpl) {
-  const response = await fetchImpl(url, { headers: { "User-Agent": "WorkBuddy-Theme-Manager" }, signal: AbortSignal.timeout(20000) });
+  const response = await fetchImpl(url, { headers: { "User-Agent": "WorkBuddy-Theme-Manager" }, signal: AbortSignal.timeout(60000) });
   if (!response.ok) throw new Error(`下载失败：HTTP ${response.status}`);
   const buffer = Buffer.from(await response.arrayBuffer());
   if (buffer.length > MAX_FILE_BYTES || (expectedSize !== undefined && buffer.length !== expectedSize)) throw new Error("下载文件大小校验失败");
@@ -175,7 +175,7 @@ async function fetchBuffer(url, expectedSize, fetchImpl) {
 }
 
 export async function syncThemesFromGitHub(userThemesDirectory, { registryUrl = DEFAULT_REGISTRY_URL, knownVersions = {}, fetchImpl = fetch } = {}) {
-  const registryResponse = await fetchImpl(registryUrl, { headers: { "User-Agent": "WorkBuddy-Theme-Manager" }, signal: AbortSignal.timeout(15000) });
+  const registryResponse = await fetchImpl(registryUrl, { headers: { "User-Agent": "WorkBuddy-Theme-Manager" }, signal: AbortSignal.timeout(30000) });
   if (!registryResponse.ok) throw new Error(`主题索引同步失败：HTTP ${registryResponse.status}`);
   const registryText = await registryResponse.text();
   if (Buffer.byteLength(registryText) > MAX_REGISTRY_BYTES) throw new Error("远端主题索引过大");

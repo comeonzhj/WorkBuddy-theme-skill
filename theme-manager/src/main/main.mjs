@@ -1,4 +1,4 @@
-import { app, BrowserWindow, dialog, ipcMain, shell } from "electron";
+import { app, BrowserWindow, dialog, ipcMain, net, shell } from "electron";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -131,7 +131,10 @@ function registerHandlers() {
   });
   registerTrustedHandler("theme:sync", async () => {
     const knownVersions = Object.fromEntries([...themeIndex].map(([id, theme]) => [id, theme.version]));
-    const result = await syncThemesFromGitHub(userThemesDirectory(), { knownVersions });
+    const result = await syncThemesFromGitHub(userThemesDirectory(), {
+      knownVersions,
+      fetchImpl: (url, options) => net.fetch(url, options)
+    });
     return { ...result, snapshot: await snapshot() };
   });
   registerTrustedHandler("workbuddy:choose", async () => {
