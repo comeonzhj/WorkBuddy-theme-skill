@@ -1,4 +1,5 @@
 import { app, BrowserWindow, dialog, ipcMain, net, shell } from "electron";
+import { existsSync } from "node:fs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -6,7 +7,20 @@ import { applyTheme, getThemeStatus, inspectWorkBuddy, reapplyTheme, resolveWork
 import { importThemeArchive, mergeThemeCollections, removeUserThemeDirectory, scanThemeDirectory, syncThemesFromGitHub } from "./theme-library.mjs";
 
 const sourceDirectory = path.dirname(fileURLToPath(import.meta.url));
-const rendererDirectory = path.resolve(sourceDirectory, "../renderer");
+// Resolve the renderer directory defensively: main.mjs may live inside app.asar
+// while the renderer is unpacked outside it (asarUnpack), or vice versa.
+function resolveRendererDirectory() {
+  const candidates = [
+    path.resolve(sourceDirectory, "../renderer"),
+    path.resolve(process.resourcesPath, "app/src/renderer"),
+    path.resolve(process.resourcesPath, "src/renderer")
+  ];
+  for (const candidate of candidates) {
+    try { if (candidate && existsSync(path.join(candidate, "index.html"))) return candidate; } catch { /* keep looking */ }
+  }
+  return candidates[0];
+}
+const rendererDirectory = resolveRendererDirectory();
 const REPOSITORY_URL = "https://github.com/comeonzhj/WorkBuddy-theme-skill";
 let mainWindow = null;
 let themeIndex = new Map();
@@ -68,11 +82,27 @@ function publicTheme(theme) {
   };
 }
 
+// Normalize a file:// URL for comparison: decode percent-encoding (e.g. %3A),
+// normalize path separators, lowercase, and drop a trailing slash.
+function normalizeFileUrl(value) {
+  let text = String(value || "");
+  try { text = decodeURIComponent(text); } catch { /* keep raw */ }
+  return text.replace(/\\/g, "/").toLowerCase().replace(/\/+$/, "");
+}
+
 function registerTrustedHandler(channel, handler) {
   ipcMain.handle(channel, (event, ...args) => {
-    const senderUrl = event.senderFrame?.url || "";
+    // Primary, robust check: the IPC must come from our own renderer window.
+    const senderIsOwnWindow = Boolean(mainWindow) && event.sender === mainWindow.webContents;
+    // Fallback check: the caller's URL points at our own local index.html
+    // (compared after normalization so drive-letter case / %-encoding differences don't matter).
     const trustedUrl = pathToFileURL(path.join(rendererDirectory, "index.html")).href;
-    if (senderUrl !== trustedUrl) throw new Error("拒绝来自非本地页面的请求");
+    const senderUrl =
+      (event.senderFrame && event.senderFrame.url) ||
+      (event.sender && typeof event.sender.getURL === "function" && event.sender.getURL()) ||
+      "";
+    const urlMatches = normalizeFileUrl(senderUrl) === normalizeFileUrl(trustedUrl);
+    if (!senderIsOwnWindow && !urlMatches) throw new Error("拒绝来自非本地页面的请求");
     return handler(...args);
   });
 }

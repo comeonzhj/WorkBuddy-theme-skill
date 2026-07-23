@@ -50,6 +50,15 @@ function windowsCandidates() {
     process.env.ProgramFiles && path.join(process.env.ProgramFiles, "WorkBuddy", "WorkBuddy.exe"),
     process.env["ProgramFiles(x86)"] && path.join(process.env["ProgramFiles(x86)"], "WorkBuddy", "WorkBuddy.exe")
   ];
+  // Scan all drive letters for custom / portable installs such as
+  // G:\WKBD\WorkBuddy\WorkBuddy.exe or D:\WorkBuddy\WorkBuddy.exe.
+  for (let code = 67; code <= 90; code += 1) {
+    const letter = `${String.fromCharCode(code)}:`;
+    roots.push(
+      path.join(letter, "WKBD", "WorkBuddy", "WorkBuddy.exe"),
+      path.join(letter, "WorkBuddy", "WorkBuddy.exe")
+    );
+  }
   return roots.filter(Boolean);
 }
 
