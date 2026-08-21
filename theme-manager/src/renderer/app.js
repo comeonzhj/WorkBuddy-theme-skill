@@ -189,4 +189,4 @@ elements.confirmRestart.addEventListener("click", async () => {
   if (id) await apply(id, true);
 });
 
-api.bootstrap().then((snapshot) => { state = snapshot; render(); }).catch((error) => toast(error.message || "应用初始化失败", true));
+api.refresh().then((snapshot) => { state = snapshot; render(); }).catch((error) => toast(error.message || "应用初始化失败", true));
